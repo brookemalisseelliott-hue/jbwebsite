@@ -330,3 +330,4 @@ Plain English for Brooke, no jargon, no em dashes:
 | 2026-11-09 | blog-when-to-stain-deck-fence-austin.html | When to Stain a New Fence or Deck in Texas (2026) |
 | 2026-11-16 | blog-deck-boards-texas-heat.html | Best Decking for Texas Heat: Wood vs Composite (2026) |
 | 2026-11-23 | blog-deck-permit-austin.html | Do You Need a Permit for a Deck in Austin? (2026) |
+| 2026-11-30 | blog-fence-permit-austin.html | Do You Need a Permit for a Fence in Austin? (2026) |
