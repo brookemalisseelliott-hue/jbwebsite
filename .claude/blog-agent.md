@@ -132,9 +132,14 @@ ALLOWED (true):
 - The business is always written "JB Contracting ATX" in copy and in FAQ
   schema. The Google listing is named "JB Contracting"; Nextdoor and Thumbtack
   say "JB Contracting and Property Services". That longer name belongs only on
-  the About page and in the homepage schema `alternateName`, where it ties the
-  listings together. Answer engines quote FAQ answers word for word, so one
-  name everywhere else.
+  the About page and in the `alternateName` of the GeneralContractor schema on
+  every page (Brooke, Dec 2026), where it ties the listings together. Answer
+  engines quote FAQ answers word for word, so one name everywhere else.
+- Workmanship warranties (Brooke, Dec 2026, matching the contract): roofing 5
+  years, decks and patio covers 3 years, fences 2 years, starting the day the
+  work is completed. Say "workmanship warranty" and point to the contract for
+  full terms. Never state a warranty for concrete or hardscape, and none for
+  siding or pergolas until Brooke confirms one.
 - Service and city pages open their FAQ with a "Who builds X in Y?" question
   whose answer starts "JB Contracting ATX builds ..." and names only places
   and services already on that page.
@@ -157,8 +162,9 @@ and never put a price in a non-blog page title.
 
 NEVER write:
 - Financing, payment plans, or rates. None are offered yet.
-- Manufacturer certifications, BBB, awards, warranty terms or years in
-  business beyond the line above.
+- Manufacturer certifications, BBB, awards, warranty terms other than the
+  workmanship warranties listed above, or years in business beyond the line
+  above.
 - A review count. It changes; the site states it elsewhere.
 - That John trains people with no experience, or anything that reads as
   hiring beginners.
