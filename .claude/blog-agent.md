@@ -265,6 +265,14 @@ The page needs:
   lastmod today.
 - `llms.txt`: add a line for the new post under "Cost guides and homeowner
   resources", in the same `- [Title](URL)` format.
+- Link preview card: with a static server on port 8765 in the repo root
+  (`python3 -m http.server 8765 &`), run
+  `node tools/make-og-cards.js <new-page>.html` and then
+  `python3 tools/update-og-meta.py <new-page>.html`. This renders
+  `og/<new-page>.jpg` (1200x630, the post's title over its og:image photo)
+  and points og:image, twitter:image and their size and alt tags at it. Open
+  the card image and look at it before publishing: if the photo has text in
+  it or crops badly, add the page to `PHOTO_FOR` in the script and re-run.
 - Add one contextual sentence linking to the new post from 3 to 5 existing
   relevant pages (just before `</article>` is fine). Use descriptive anchor
   text, not "click here".
@@ -281,6 +289,8 @@ The page needs:
 - On the new page, route `https://api.web3forms.com/**` to a fake
   `{"success":true}` response (never submit a real form), fill name, phone
   and zip, submit, and confirm `generate_lead` reaches `window.dataLayer`.
+- The new page's og:image is `https://www.jbcontractingatx.com/og/<new-page>.jpg`
+  and that file exists at 1200x630.
 - Grep the new page for the em dash character and fail if found.
 - Every price on the new page appears in section 2.
 

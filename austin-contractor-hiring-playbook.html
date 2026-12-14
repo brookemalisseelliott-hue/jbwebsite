@@ -9,10 +9,19 @@
 <meta name="description" content="Free guide to hiring an Austin contractor: what to ask, what to watch for, and how to avoid the common scams. From a local family-owned crew.">
 <meta property="og:title" content="Austin Contractor Hiring Playbook (Free Guide)">
 <meta property="og:description" content="Free guide to hiring an Austin contractor: what to ask, what to watch for, and how to avoid the common scams. From a local family-owned crew.">
-<meta property="og:image" content="https://www.jbcontractingatx.com/about-john.jpg">
+<meta property="og:image" content="https://www.jbcontractingatx.com/og/austin-contractor-hiring-playbook.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Austin Contractor Hiring Playbook (Free Guide), from JB Contracting ATX">
 <meta property="og:url" content="https://www.jbcontractingatx.com/austin-contractor-hiring-playbook.html">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="JB Contracting ATX">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.jbcontractingatx.com/og/austin-contractor-hiring-playbook.jpg">
+<meta name="twitter:image:alt" content="Austin Contractor Hiring Playbook (Free Guide), from JB Contracting ATX">
+<meta name="twitter:title" content="Austin Contractor Hiring Playbook (Free Guide)">
+<meta name="twitter:description" content="Free guide to hiring an Austin contractor: what to ask, what to watch for, and how to avoid the common scams. From a local family-owned crew.">
 <link rel="canonical" href="https://www.jbcontractingatx.com/austin-contractor-hiring-playbook.html">
 <script type="application/ld+json">
 {
@@ -53,7 +62,7 @@
 <link rel="stylesheet" href="blog.css">
 <style>
 .guide-cover {
-  background: linear-gradient(135deg, #0b1826 0%, #2c3f52 100%);
+  background: linear-gradient(135deg, rgb(11, 24, 38) 0%, rgb(12, 26, 40) 14.29%, rgb(17, 31, 45) 28.57%, rgb(23, 39, 55) 42.86%, rgb(32, 48, 65) 57.14%, rgb(38, 56, 75) 71.43%, rgb(43, 61, 80) 85.71%, rgb(44, 63, 82) 100%);
   color: white;
   padding: 80px 32px 70px;
   text-align: center;
@@ -64,7 +73,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 75% 25%, rgba(184, 196, 212, 0.18), transparent 50%);
+  background: radial-gradient(ellipse at 75% 25%, rgba(185, 195, 204, 0.18) 0%, rgba(185, 195, 204, 0.173) 7.143%, rgba(185, 195, 204, 0.149) 14.29%, rgba(185, 195, 204, 0.112) 21.43%, rgba(185, 195, 204, 0.068) 28.57%, rgba(185, 195, 204, 0.031) 35.71%, rgba(185, 195, 204, 0.007) 42.86%, rgba(185, 195, 204, 0.0) 50%);
   pointer-events: none;
 }
 .guide-cover-inner { max-width: 760px; margin: 0 auto; position: relative; }
@@ -133,9 +142,9 @@
 .guide-toc a:hover { text-decoration: underline; }
 
 .guide-body {
-  max-width: 760px;
+  max-width: 768px;
   margin: 0 auto;
-  padding: 50px 28px 70px;
+  padding: 50px var(--gutter) 70px;
   font-size: 16px;
   color: var(--slate);
   line-height: 1.75;
@@ -188,8 +197,8 @@
 .checklist-box .check-content { font-size: 14.5px; line-height: 1.55; }
 
 .flag-box {
-  background: #fef6f6;
-  border: 1px solid #f3d4d4;
+  background: #fef6f7;
+  border: 1px solid #f3d3d6;
   border-radius: 8px;
   padding: 20px 24px;
   margin: 16px 0;
@@ -211,6 +220,9 @@
 }
 .flag-box .flag-content strong { color: #b91c2c; display: block; margin-bottom: 4px; font-size: 15px; }
 .flag-box .flag-content { font-size: 14.5px; line-height: 1.55; }
+/* Say it in words, not only in red: the label carries the warning for anyone
+   who can't tell the color apart or is using a screen reader. */
+.flag-box .flag-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #b91c2c; margin-bottom: 2px; }
 
 .cost-box {
   background: var(--paper);
@@ -255,7 +267,7 @@
 }
 
 .guide-cta {
-  background: linear-gradient(180deg, #0b1826 0%, #2c3f52 100%);
+  background: linear-gradient(180deg, rgb(11, 24, 38) 0%, rgb(12, 26, 40) 14.29%, rgb(17, 31, 45) 28.57%, rgb(23, 39, 55) 42.86%, rgb(32, 48, 65) 57.14%, rgb(38, 56, 75) 71.43%, rgb(43, 61, 80) 85.71%, rgb(44, 63, 82) 100%);
   color: white;
   text-align: center;
   padding: 60px 30px;
@@ -573,36 +585,36 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
 <p>If you see any of these, the smart move is "no, thanks", even if the price looks great.</p>
 
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>Door-knocking after a storm.</strong> Reputable Austin contractors don't drive around chasing hail damage. The companies that do are out-of-state outfits who'll be gone before your warranty matters.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>Door-knocking after a storm.</strong> Reputable Austin contractors don't drive around chasing hail damage. The companies that do are out-of-state outfits who'll be gone before your warranty matters.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>"No permit needed" for a project that needs one.</strong> Most decks, patio covers, and structural work in Austin require permits. A contractor offering to skip them is either inexperienced or willing to put your home and resale at risk.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong><span class="hq">“</span>No permit needed” for a project that needs one.</strong> Most decks, patio covers, and structural work in Austin require permits. A contractor offering to skip them is either inexperienced or willing to put your home and resale at risk.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>50%+ down payment.</strong> Standard is 10-30% to get on the schedule and lock in materials. If they're asking for half upfront, ask why. If they need it to "buy materials," that's a cash-flow problem. Their problem, not yours.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>50%+ down payment.</strong> Standard is 10-30% to get on the schedule and lock in materials. If they're asking for half upfront, ask why. If they need it to "buy materials," that's a cash-flow problem. Their problem, not yours.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>Won't put changes in writing.</strong> Almost every project has at least one mid-stream change: added scope, a material substitution, a surprise repair under the old deck. A trustworthy contractor writes up every change order with the new cost, gets your signature, and only then does the work. Verbal-only changes are how a $14,000 project quietly becomes a $22,000 project with no paper trail.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>Won't put changes in writing.</strong> Almost every project has at least one mid-stream change: added scope, a material substitution, a surprise repair under the old deck. A trustworthy contractor writes up every change order with the new cost, gets your signature, and only then does the work. Verbal-only changes are how a $14,000 project quietly becomes a $22,000 project with no paper trail.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>Pressure to sign today.</strong> "This price is only good until Friday." Real contractors don't run flash sales on roofs and decks. If they're pressuring you, walk.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>Pressure to sign today.</strong> "This price is only good until Friday." Real contractors don't run flash sales on roofs and decks. If they're pressuring you, walk.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>Cash-only or "off the books" pricing.</strong> A contractor who won't write up a real invoice is a contractor who can't be insured, can't be permitted, and can't be held accountable when something goes wrong.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>Cash-only or "off the books" pricing.</strong> A contractor who won't write up a real invoice is a contractor who can't be insured, can't be permitted, and can't be held accountable when something goes wrong.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>Refusing to itemize the quote.</strong> "It's just $X total" with no breakdown protects them and exposes you. Insist on materials, labor, dump fees, and permits separated.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong>Refusing to itemize the quote.</strong> "It's just $X total" with no breakdown protects them and exposes you. Insist on materials, labor, dump fees, and permits separated.</div>
 </div>
 <div class="flag-box">
-  <div class="flag-icon">!</div>
-  <div class="flag-content"><strong>"Insurance will pay for everything, sign here."</strong> Some storm-chasers offer to file your insurance claim with you and waive the deductible. That's insurance fraud and it's <em>your</em> name on the claim. Walk.</div>
+  <div class="flag-icon" aria-hidden="true">!</div>
+  <div class="flag-content"><span class="flag-label">Red flag</span><strong><span class="hq">“</span>Insurance will pay for everything, sign here.”</strong> Some storm-chasers offer to file your insurance claim with you and waive the deductible. That's insurance fraud and it's <em>your</em> name on the claim. Walk.</div>
 </div>
 
 <h2 id="compare-quotes">How to Compare 3 Quotes Apples to Apples</h2>
@@ -856,7 +868,7 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
   .jb-mobile-cta {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999;
     display: none; gap: 0;
-    background: #16293d; box-shadow: 0 -4px 18px rgba(0,0,0,0.22);
+    background: #16293d; box-shadow: 0 -4px 18px rgba(11,24,38,0.22);
     padding-bottom: env(safe-area-inset-bottom, 0);
   }
   .jb-mobile-cta a {

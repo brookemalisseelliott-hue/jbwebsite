@@ -1,0 +1,410 @@
+{
+ "blog-deck-cost-austin.html": {
+  "title": "Cost of a New Deck in Austin (2026 Pricing)",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-deck-cost-austin.jpg"
+ },
+ "index.html": {
+  "title": "Austin Contractor: Decks, Roofing & Outdoor Living",
+  "photo": "hero-pergola-hill-country.jpg",
+  "eyebrow": "Austin Contractor",
+  "card": "og/index.jpg"
+ },
+ "careers.html": {
+  "title": "Work With Us",
+  "photo": "hero-pergola-hill-country.jpg",
+  "eyebrow": "Careers · JB Contracting ATX",
+  "card": "og/careers.jpg"
+ },
+ "blog-trex-vs-timbertech-vs-fiberon.html": {
+  "title": "Trex vs TimberTech vs Fiberon: Best Decking for Texas",
+  "photo": "gallery-deck-sunset.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-trex-vs-timbertech-vs-fiberon.jpg"
+ },
+ "404.html": {
+  "title": "Page Not Found",
+  "photo": "hero-pergola-hill-country.jpg",
+  "eyebrow": "Page not found",
+  "card": "og/404.jpg"
+ },
+ "about.html": {
+  "title": "About JB Contracting ATX: Family-Owned Austin Contractor",
+  "photo": "about-john-brooke.jpg",
+  "eyebrow": "About Us · Austin, Texas",
+  "card": "og/about.jpg"
+ },
+ "austin-contractor-hiring-playbook.html": {
+  "title": "Austin Contractor Hiring Playbook (Free Guide)",
+  "photo": "about-john.jpg",
+  "eyebrow": "JB Contracting ATX",
+  "card": "og/austin-contractor-hiring-playbook.jpg"
+ },
+ "austin-outdoor-living-cost-guide.html": {
+  "title": "Austin Outdoor Living Cost Guide",
+  "photo": "gallery-pergola-hill-country.jpg",
+  "eyebrow": "JB Contracting ATX",
+  "card": "og/austin-outdoor-living-cost-guide.jpg"
+ },
+ "blog-adding-roof-to-pergola.html": {
+  "title": "Adding a Roof to a Pergola in Austin: Options and Cost",
+  "photo": "gallery-pergola-cedar-beams.jpg",
+  "eyebrow": "Pergolas & Covers",
+  "card": "og/blog-adding-roof-to-pergola.jpg"
+ },
+ "blog-backyard-budget-austin.html": {
+  "title": "What $10,000 to $30,000 Builds in an Austin Backyard",
+  "photo": "new-fence-cedar-paver-combo.jpg",
+  "eyebrow": "Planning",
+  "card": "og/blog-backyard-budget-austin.jpg"
+ },
+ "blog-best-privacy-fence-austin.html": {
+  "title": "Best Privacy Fence for Austin: Cedar vs Pine vs Horizontal",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "Fences",
+  "card": "og/blog-best-privacy-fence-austin.jpg"
+ },
+ "blog-best-time-to-build-austin.html": {
+  "title": "Best Time of Year to Build a Deck or Fence in Austin",
+  "photo": "new-deck-cattle-rail.jpg",
+  "eyebrow": "Planning & Process",
+  "card": "og/blog-best-time-to-build-austin.jpg"
+ },
+ "blog-cedar-fence-cost-austin.html": {
+  "title": "Cedar Fence Cost in Austin (2026 Pricing)",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "Fences",
+  "card": "og/blog-cedar-fence-cost-austin.jpg"
+ },
+ "blog-concrete-patio-cost-austin.html": {
+  "title": "Concrete Patio Cost in Austin (2026 Pricing)",
+  "photo": "gallery-hardscape-concrete-pad.jpg",
+  "eyebrow": "Hardscape",
+  "card": "og/blog-concrete-patio-cost-austin.jpg"
+ },
+ "blog-deck-boards-texas-heat.html": {
+  "title": "Best Decking for Texas Heat: Wood vs Composite (2026)",
+  "photo": "new-deck-pt-metal-rail.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-deck-boards-texas-heat.jpg"
+ },
+ "blog-deck-design-ideas-austin.html": {
+  "title": "Deck Design Ideas for Austin Backyards (2026)",
+  "photo": "new-deck-covered-hillcountry.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-deck-design-ideas-austin.jpg"
+ },
+ "blog-deck-permit-austin.html": {
+  "title": "Do You Need a Permit for a Deck in Austin? (2026)",
+  "photo": "gallery-deck-hill.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-deck-permit-austin.jpg"
+ },
+ "blog-deck-repair-cost-austin.html": {
+  "title": "Deck Repair Cost in Austin: $1,800 to $7,000 (2026)",
+  "photo": "new-deck-ground-level-wood-rail.jpg",
+  "eyebrow": "Decks & Patios",
+  "card": "og/blog-deck-repair-cost-austin.jpg"
+ },
+ "blog-deck-resale-value-austin.html": {
+  "title": "Does a New Deck Add Value to Your Austin Home?",
+  "photo": "gallery-deck-sunset.jpg",
+  "eyebrow": "Resale & ROI",
+  "card": "og/blog-deck-resale-value-austin.jpg"
+ },
+ "blog-deck-vs-patio-vs-pergola-austin.html": {
+  "title": "Deck vs. Patio vs. Pergola: Which Does Your Austin Backyard Need?",
+  "photo": "new-fence-cedar-paver-combo.jpg",
+  "eyebrow": "Planning & Process",
+  "card": "og/blog-deck-vs-patio-vs-pergola-austin.jpg"
+ },
+ "blog-fence-permit-austin.html": {
+  "title": "Do You Need a Permit for a Fence in Austin? (2026)",
+  "photo": "new-fence-cedar-long-run-oaks.jpg",
+  "eyebrow": "Fences",
+  "card": "og/blog-fence-permit-austin.jpg"
+ },
+ "blog-fence-repair-cost-austin.html": {
+  "title": "Fence Repair Cost in Austin (2026)",
+  "photo": "gallery-fence-gate.jpg",
+  "eyebrow": "Fences",
+  "card": "og/blog-fence-repair-cost-austin.jpg"
+ },
+ "blog-gazebo-vs-pavilion-vs-pergola.html": {
+  "title": "Gazebo vs Pavilion vs Pergola: Differences and 2026 Costs",
+  "photo": "new-pavilion-cedar-metal-roof-poolside.jpg",
+  "eyebrow": "Pergolas & Patio Covers",
+  "card": "og/blog-gazebo-vs-pavilion-vs-pergola.jpg"
+ },
+ "blog-hardie-siding-cost-austin.html": {
+  "title": "Hardie Siding Cost in Austin (2026 Pricing)",
+  "photo": "inspo-siding.jpg",
+  "eyebrow": "Siding",
+  "card": "og/blog-hardie-siding-cost-austin.jpg"
+ },
+ "blog-hardie-vs-lp-smartside.html": {
+  "title": "Hardie vs LP SmartSide: Best Siding for Austin Homes",
+  "photo": "db-siding-1.jpg",
+  "eyebrow": "Siding",
+  "card": "og/blog-hardie-vs-lp-smartside.jpg"
+ },
+ "blog-hoa-approval-austin.html": {
+  "title": "Austin HOA Approval for Fences, Decks & Pergolas",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "Process",
+  "card": "og/blog-hoa-approval-austin.jpg"
+ },
+ "blog-how-long-decks-fences-pergolas-last.html": {
+  "title": "How Long Do Decks, Fences and Pergolas Last in Texas?",
+  "photo": "gallery-pergola-cedar-stained.jpg",
+  "eyebrow": "Maintenance",
+  "card": "og/blog-how-long-decks-fences-pergolas-last.jpg"
+ },
+ "blog-impact-resistant-shingles-texas.html": {
+  "title": "Class 4 Shingles in Texas: Cost, Hail and Insurance",
+  "photo": "new-roof-ridge-vent-shingle-install.jpg",
+  "eyebrow": "Roofing",
+  "card": "og/blog-impact-resistant-shingles-texas.jpg"
+ },
+ "blog-metal-vs-shingle-roof-austin.html": {
+  "title": "Metal Roof vs Shingles in Austin: Cost, Hail & Heat",
+  "photo": "hero-metal-roof-solar.jpg",
+  "eyebrow": "Roofing",
+  "card": "og/blog-metal-vs-shingle-roof-austin.jpg"
+ },
+ "blog-outdoor-kitchen-cost-austin.html": {
+  "title": "Outdoor Kitchen Cost in Austin",
+  "photo": "gallery-hardscape-concrete-pad.jpg",
+  "eyebrow": "Outdoor Living",
+  "card": "og/blog-outdoor-kitchen-cost-austin.jpg"
+ },
+ "blog-pergola-cost-austin.html": {
+  "title": "How Much Does a Pergola Cost? From $8,500 (2026 Austin)",
+  "photo": "new-pergola-pavilion-golden.jpg",
+  "eyebrow": "Pergolas & Patio Covers",
+  "card": "og/blog-pergola-cost-austin.jpg"
+ },
+ "blog-pool-deck-cost-austin.html": {
+  "title": "Pool Deck Cost in Austin (2026 Pricing)",
+  "photo": "gallery-hardscape-concrete-pad.jpg",
+  "eyebrow": "Pool Decks & Hardscape",
+  "card": "og/blog-pool-deck-cost-austin.jpg"
+ },
+ "blog-retaining-wall-cost-austin.html": {
+  "title": "Retaining Wall Cost in Austin (2026)",
+  "photo": "new-hardscape-stamped-patio-slab.jpg",
+  "eyebrow": "Hardscape",
+  "card": "og/blog-retaining-wall-cost-austin.jpg"
+ },
+ "blog-roof-replacement-cost-austin.html": {
+  "title": "Roof Replacement Cost in Austin (2026 Pricing)",
+  "photo": "gallery-roof-golden.jpg",
+  "eyebrow": "Roofing",
+  "card": "og/blog-roof-replacement-cost-austin.jpg"
+ },
+ "blog-screened-porch-cost-austin.html": {
+  "title": "Screened Porch Cost in Austin (2026)",
+  "photo": "new-screened-porch-pine-ceiling-wide.jpg",
+  "eyebrow": "Porches & Patio Covers",
+  "card": "og/blog-screened-porch-cost-austin.jpg"
+ },
+ "blog-siding-repair-cost-austin.html": {
+  "title": "Siding Repair Cost in Austin: $450 to $2,800 (2026)",
+  "photo": "inspo-siding.jpg",
+  "eyebrow": "Siding",
+  "card": "og/blog-siding-repair-cost-austin.jpg"
+ },
+ "blog-storm-damage-roof-austin.html": {
+  "title": "Storm & Hail Damage Roof Repair in Austin (2026)",
+  "photo": "gallery-roof-golden.jpg",
+  "eyebrow": "Roofing",
+  "card": "og/blog-storm-damage-roof-austin.jpg"
+ },
+ "blog-when-to-stain-deck-fence-austin.html": {
+  "title": "When to Stain a New Fence or Deck in Texas (2026)",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "Fences",
+  "card": "og/blog-when-to-stain-deck-fence-austin.jpg"
+ },
+ "blog.html": {
+  "title": "Austin Deck, Fence & Roofing Cost Guides (2026)",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "JB Contracting ATX",
+  "card": "og/blog.jpg"
+ },
+ "buda-contractor.html": {
+  "title": "Deck Installation in Buda, TX: Free On-Site Quote",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "Buda, TX · Hays County",
+  "card": "og/buda-contractor.jpg"
+ },
+ "cedar-park-contractor.html": {
+  "title": "Cedar Park Contractor: Decks, Patio Covers, Fences & Siding",
+  "photo": "new-pavilion-cedar-metal-roof-poolside.jpg",
+  "eyebrow": "Cedar Park, TX",
+  "card": "og/cedar-park-contractor.jpg"
+ },
+ "deck-builder-buda.html": {
+  "title": "Deck Builder in Buda, TX: Custom Deck Installation",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "Deck Installation · Buda, TX",
+  "card": "og/deck-builder-buda.jpg"
+ },
+ "deck-builder-cedar-park.html": {
+  "title": "Deck Builder in Cedar Park, TX",
+  "photo": "new-deck-covered-hillcountry.jpg",
+  "eyebrow": "Deck Building · Cedar Park, TX",
+  "card": "og/deck-builder-cedar-park.jpg"
+ },
+ "deck-builder-round-rock.html": {
+  "title": "Deck Builders in Round Rock, TX",
+  "photo": "new-deck-pt-metal-rail.jpg",
+  "eyebrow": "Deck Building · Round Rock, TX",
+  "card": "og/deck-builder-round-rock.jpg"
+ },
+ "decks-austin.html": {
+  "title": "Austin Deck Builders: Pine, Cedar & Composite Decks",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "Decks",
+  "card": "og/decks-austin.jpg"
+ },
+ "dripping-springs-contractor.html": {
+  "title": "Dripping Springs Contractor: Decks, Fences & Pergolas",
+  "photo": "gallery-fence-splitrail.jpg",
+  "eyebrow": "Dripping Springs, TX",
+  "card": "og/dripping-springs-contractor.jpg"
+ },
+ "fences-austin.html": {
+  "title": "Austin Fence Builder: Cedar Privacy Fences & Gates",
+  "photo": "gallery-fence-sunset.jpg",
+  "eyebrow": "Fences",
+  "card": "og/fences-austin.jpg"
+ },
+ "free-backyard-idea-book.html": {
+  "title": "Free Austin Backyard Style Guide",
+  "photo": "gallery-pergola-hill-country.jpg",
+  "eyebrow": "JB Contracting ATX",
+  "card": "og/free-backyard-idea-book.jpg"
+ },
+ "georgetown-contractor.html": {
+  "title": "Georgetown TX Contractor: Patio Covers, Decks & Fences",
+  "photo": "new-patio-cover-polycarb.jpg",
+  "eyebrow": "Georgetown, TX · Williamson County",
+  "card": "og/georgetown-contractor.jpg"
+ },
+ "glossary.html": {
+  "title": "Deck, Fence & Roof Terms in Plain English",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "Homeowner Glossary",
+  "card": "og/glossary.jpg"
+ },
+ "hardscape-austin.html": {
+  "title": "Concrete Patios in Austin: Standard, Stamped & Stained",
+  "photo": "new-fence-cedar-paver-combo.jpg",
+  "eyebrow": "Concrete & Hardscape",
+  "card": "og/hardscape-austin.jpg"
+ },
+ "hoa-property-managers.html": {
+  "title": "HOA Contractor Austin: Fences, Pavilions & ARC Help",
+  "photo": "gallery-fence-stained.jpg",
+  "eyebrow": "For HOA Boards & Community Managers · Greater Austin",
+  "card": "og/hoa-property-managers.jpg"
+ },
+ "kyle-contractor.html": {
+  "title": "Kyle Contractor: Decks, Roofing & Fences",
+  "photo": "gallery-fence-sunset.jpg",
+  "eyebrow": "Kyle, TX · Hays County",
+  "card": "og/kyle-contractor.jpg"
+ },
+ "lakeway-contractor.html": {
+  "title": "Lakeway Contractor: Hill Country Decks & Outdoor Living",
+  "photo": "gallery-pergola-hill-country.jpg",
+  "eyebrow": "Lakeway, TX",
+  "card": "og/lakeway-contractor.jpg"
+ },
+ "leander-contractor.html": {
+  "title": "Leander Contractor: Decks, Fences & Patio Covers",
+  "photo": "new-deck-covered-hillcountry.jpg",
+  "eyebrow": "Leander, TX · Williamson County",
+  "card": "og/leander-contractor.jpg"
+ },
+ "manchaca-contractor.html": {
+  "title": "Manchaca Contractor: South Austin Decks & Fences",
+  "photo": "gallery-pergola-cedar-stained.jpg",
+  "eyebrow": "Manchaca / Menchaca · South Austin",
+  "card": "og/manchaca-contractor.jpg"
+ },
+ "outdoor-living-austin.html": {
+  "title": "Outdoor Living Contractor in Austin, TX",
+  "photo": "new-pavilion-cedar-metal-roof-poolside.jpg",
+  "eyebrow": "Outdoor Living · Greater Austin",
+  "card": "og/outdoor-living-austin.jpg"
+ },
+ "patio-covers-austin.html": {
+  "title": "Patio Covers in Austin, TX",
+  "photo": "new-pavilion-cedar-metal-roof-poolside.jpg",
+  "eyebrow": "Patio Covers · Greater Austin",
+  "card": "og/patio-covers-austin.jpg"
+ },
+ "pergolas-austin.html": {
+  "title": "Austin Pergola Builder: Custom Cedar Pergolas",
+  "photo": "gallery-pergola-tg-ceiling.jpg",
+  "eyebrow": "Pergolas · Greater Austin",
+  "card": "og/pergolas-austin.jpg"
+ },
+ "pergolas-cedar-park.html": {
+  "title": "Patio Covers & Pergolas in Cedar Park, TX",
+  "photo": "gallery-pergola-tg-ceiling.jpg",
+  "eyebrow": "Pergolas & Patio Covers · Cedar Park, TX",
+  "card": "og/pergolas-cedar-park.jpg"
+ },
+ "pflugerville-contractor.html": {
+  "title": "Pflugerville Contractor: Fences, Decks & Patio Covers",
+  "photo": "new-fence-cedar-paver-combo.jpg",
+  "eyebrow": "Pflugerville, TX · Travis County",
+  "card": "og/pflugerville-contractor.jpg"
+ },
+ "privacy.html": {
+  "title": "Privacy Policy",
+  "photo": "hero-pergola-hill-country.jpg",
+  "eyebrow": "Legal",
+  "card": "og/privacy.jpg"
+ },
+ "realtors.html": {
+  "title": "For Austin Realtors: Pre-Listing Repairs",
+  "photo": "new-fence-cedar-dogear-sunny.jpg",
+  "eyebrow": "For Real Estate Agents · Greater Austin",
+  "card": "og/realtors.jpg"
+ },
+ "roofing-austin.html": {
+  "title": "Austin Roofing: Replacement, Repair & Storm Damage",
+  "photo": "gallery-roof-golden.jpg",
+  "eyebrow": "Roofing",
+  "card": "og/roofing-austin.jpg"
+ },
+ "round-rock-contractor.html": {
+  "title": "Patio Roofs & Covers in Round Rock & Brushy Creek",
+  "photo": "gallery-deck-build.jpg",
+  "eyebrow": "Round Rock, TX",
+  "card": "og/round-rock-contractor.jpg"
+ },
+ "siding-austin.html": {
+  "title": "Austin Siding Contractor: Hardie & Fiber Cement",
+  "photo": "inspo-siding.jpg",
+  "eyebrow": "Siding",
+  "card": "og/siding-austin.jpg"
+ },
+ "siding-cedar-park.html": {
+  "title": "Siding Installation in Cedar Park, TX",
+  "photo": "inspo-siding.jpg",
+  "eyebrow": "Siding · Cedar Park, TX",
+  "card": "og/siding-cedar-park.jpg"
+ },
+ "south-austin-contractor.html": {
+  "title": "South Austin Contractor: Decks, Fences & Outdoor Living",
+  "photo": "new-deck-covered-hillcountry.jpg",
+  "eyebrow": "South Austin · 78748 · 78745 · 78749",
+  "card": "og/south-austin-contractor.jpg"
+ }
+}

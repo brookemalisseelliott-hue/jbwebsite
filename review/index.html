@@ -19,9 +19,12 @@
 <meta property="og:url" content="https://www.jbcontractingatx.com/review/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JB Contracting ATX">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How did we do? Leave JB Contracting ATX a review">
+<meta name="twitter:description" content="Thanks for choosing JB Contracting ATX. Tap to leave a quick Google review. It takes about a minute.">
 <meta name="twitter:image" content="https://www.jbcontractingatx.com/review-preview.jpg">
+<meta name="twitter:image:alt" content="How did we do? Tap to leave JB Contracting ATX a Google review.">
 <meta name="theme-color" content="#16293d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +32,8 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEZESKC3B6"></script>
 <script src="/analytics.js" defer></script>
 <style>
-  :root { --navy: #16293d; --green: #3d7a63; --green-dark: #2f6250; --grey: #5c6876; --line: #e1ddd4; --paper: #faf7f0; }
+  /* Same tokens as the main site design system. */
+  :root { --navy: #16293d; --accent: #3d7a63; --accent-dark: #2f6150; --slate-soft: #5b6b7c; --line: #e4e2dd; --paper: #f7f6f3; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
   body {
@@ -39,6 +43,7 @@
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -52,27 +57,28 @@
     border-radius: 18px;
     padding: 36px 28px 28px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(22, 41, 61, 0.08);
+    box-shadow: 0 10px 30px rgba(74, 58, 24, 0.10);
   }
   .mark { width: 128px; height: auto; display: block; margin: 0 auto 10px; }
   .name { font-family: 'Bitter', Georgia, serif; font-weight: 600; font-size: 19px; margin: 0 0 26px; }
   h1 { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 40px; line-height: 1.1; margin: 0 0 14px; }
-  .lede { color: var(--grey); font-size: 17px; margin: 0 0 26px; }
+  .lede { color: var(--slate-soft); font-size: 17px; margin: 0 0 26px; }
   .btn {
     display: block;
-    background: var(--green);
+    background: var(--accent);
     color: #fff;
     text-decoration: none;
     font-weight: 600;
     font-size: 19px;
     padding: 17px 20px;
     border-radius: 12px;
+    white-space: nowrap;
   }
-  .btn:hover, .btn:focus-visible { background: var(--green-dark); }
+  .btn:hover, .btn:focus-visible { background: var(--accent-dark); }
   .btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
-  .help { color: var(--grey); font-size: 14px; margin: 12px 0 0; }
+  .help { color: var(--slate-soft); font-size: 14px; margin: 12px 0 0; }
   .tip { font-size: 15px; margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--line); }
-  .foot { color: var(--grey); font-size: 14px; margin: 18px 0 0; }
+  .foot { color: var(--slate-soft); font-size: 14px; margin: 18px 0 0; }
   .foot a { color: var(--navy); }
   /* Small phones: keep the button on one line and on the first screen */
   @media (max-width: 380px), (max-height: 600px) {

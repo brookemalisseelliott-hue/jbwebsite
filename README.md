@@ -104,6 +104,8 @@ Every reference in those files points directly at the filename (no `images/` pre
 - **Lead email** — search `jbconstructionatx@gmail.com` in `index.html`. Both the Web3Forms config and the mailto fallback use it.
 - **Social links** — search `social-row` in `index.html` to update Facebook / Nextdoor / Google / Instagram URLs.
 - **Add a new blog post** — copy any `blog-*.html` file, change the slug, edit the body, and add a card to `blog.html`.
+- **Link preview cards** (the image a text message or social post shows for a link): each page has one in `og/`, built from the page's title and photo. After adding or retitling a page, start a local server in the repo (`python3 -m http.server 8765`), then run `node tools/make-og-cards.js page.html` and `python3 tools/update-og-meta.py page.html`. Run both with no page name to rebuild every card, for example after changing the phone number, which is printed on them.
+- **Page gutter** is one token, `--gutter` (32px, 20px on phones), in `blog.css` and `index.html`. Use it for the side padding of any new full-width section so its left edge lines up with the logo.
 
 ## What's in the Designer
 
