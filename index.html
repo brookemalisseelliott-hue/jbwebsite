@@ -1657,6 +1657,205 @@
   }
   .section-header.left p { margin-left: 0; margin-right: 0; }
 
+  /* ===== HOW WE BUILD (deck cutaway) ===== */
+  .build { background: var(--white); }
+  .build-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .build-figure {
+    margin: 0;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 14px 12px;
+    box-shadow: var(--shadow-warm-sm);
+  }
+  .build-svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .build-svg .cw-gridline { fill: none; stroke: rgba(22, 41, 61, 0.06); stroke-width: 1; }
+  .build-svg .cw-lines path { fill: none; stroke: var(--navy); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  .build-svg .cw-lines .cw-thin { stroke: var(--steel); stroke-width: 1; }
+  .build-svg .cw-lines .cw-board { stroke-width: 1.3; }
+  .build-svg .cw-hatch { stroke: rgba(22, 41, 61, 0.16); stroke-width: 1.2; }
+  .build-svg .cw-dot { fill: rgba(22, 41, 61, 0.3); }
+  .build-svg .cw-tape { fill: var(--navy); transition: fill 0.2s; }
+  .build-svg .cw-part { fill: none; stroke: var(--accent); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+  .build-svg .cw-dim { fill: none; stroke: var(--slate-soft); stroke-width: 1.2; }
+  .build-svg .cw-label { font: 500 13px 'Archivo', system-ui, sans-serif; fill: var(--slate-soft); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+  .build-svg .cw-em { font-style: italic; }
+  .build-svg .cw-leader { fill: none; stroke: var(--accent); stroke-width: 1.4; }
+  .build-svg .cw-call circle { fill: var(--accent); stroke: var(--paper); stroke-width: 3; }
+  .build-svg .cw-call text { font: 700 15px 'Archivo', system-ui, sans-serif; fill: #fff; }
+  .build-svg .cw-call { transform-box: fill-box; transform-origin: center; transition: opacity 0.2s; }
+
+  /* Drawn in once: structure first, then the details John cares about, then the numbers. */
+  .build-svg .cw-lines path, .build-svg .cw-part { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .build-svg .cw-fill, .build-svg .cw-notes { opacity: 0; }
+  .build-svg .cw-call { opacity: 0; }
+  .reveal.in .build-svg .cw-lines path { stroke-dashoffset: 0; transition: stroke-dashoffset 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.15s; }
+  .reveal.in .build-svg .cw-fill { opacity: 1; transition: opacity 0.6s cubic-bezier(0, 0, 0.2, 1) 0.9s; }
+  .reveal.in .build-svg .cw-part { stroke-dashoffset: 0; transition: stroke-dashoffset 0.6s cubic-bezier(0.65, 0, 0.35, 1) 1.1s; }
+  .reveal.in .build-svg .cw-notes { opacity: 1; transition: opacity 0.5s ease-out 1.3s; }
+  .reveal.in .build-svg .cw-call { opacity: 1; animation: cw-pop 0.4s cubic-bezier(0.34, 1.4, 0.64, 1) calc(1.3s + var(--i) * 0.12s) backwards; }
+  @keyframes cw-pop { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: none; } }
+
+  /* Hovering a line of the list lights up its spot in the drawing. */
+  .reveal.in .build-figure[data-active] .cw-call { opacity: 0.25; }
+  .reveal.in .build-figure[data-active="1"] .cw-call[data-part="1"],
+  .reveal.in .build-figure[data-active="2"] .cw-call[data-part="2"],
+  .reveal.in .build-figure[data-active="3"] .cw-call[data-part="3"],
+  .reveal.in .build-figure[data-active="4"] .cw-call[data-part="4"] { opacity: 1; }
+  .build-figure[data-active="2"] .cw-tape { fill: var(--accent); }
+
+  .build-copy h2 {
+    font-size: clamp(38px, 4.4vw, 58px);
+    color: var(--navy);
+    letter-spacing: -0.016em;
+    margin-bottom: 18px;
+  }
+  .build-lede { font-size: 17.5px; color: var(--slate-soft); line-height: 1.6; margin: 0 0 30px; }
+  .build-list { list-style: none; counter-reset: build; margin: 0 0 28px; padding: 0; }
+  .build-list li {
+    counter-increment: build;
+    position: relative;
+    padding: 14px 12px 14px 50px;
+    margin: 0 -12px;
+    border-radius: 10px;
+    font-size: 15.5px;
+    line-height: 1.55;
+    color: var(--slate-soft);
+    transition: background 0.2s;
+  }
+  .build-list li::before {
+    content: counter(build);
+    position: absolute;
+    left: 12px; top: 14px;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .build-list li:hover { background: var(--paper); }
+  .build-list strong { display: block; color: var(--navy); font-size: 16.5px; margin-bottom: 2px; }
+  .build-more { font-weight: 600; color: var(--accent); text-decoration: none; }
+  .build-more::after { content: '→'; content: '→' / ''; display: inline-block; margin-left: 6px; transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.3, 1); }
+  .build-more:hover::after, .build-more:focus-visible::after { transform: translateX(4px); }
+  .build-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 920px) {
+    /* One column: heading and intro, then the drawing, then the list. */
+    .build-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .build-copy { display: contents; }
+    .build-copy .section-eyebrow, .build-copy h2, .build-lede { order: -1; justify-self: start; }
+    .build-figure { margin: 4px 0 28px; }
+  }
+  @media (max-width: 620px) {
+    .build-figure { padding: 12px 6px 6px; border-radius: 12px; }
+    /* Too small to read on a phone; the numbered list says the same thing. */
+    .build-svg .cw-notes text { display: none; }
+    .build-svg .cw-call circle { r: 19px; }
+    .build-svg .cw-call text { font-size: 20px; transform: translateY(2px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .build-svg .cw-lines path, .build-svg .cw-part { stroke-dashoffset: 0 !important; transition: none !important; }
+    .build-svg .cw-fill, .build-svg .cw-notes, .build-svg .cw-call { opacity: 1 !important; transition: none !important; animation: none !important; }
+  }
+
+  /* ===== WHERE WE BUILD (map) ===== */
+  .areas { background: var(--navy-deep); color: var(--mist); overflow: hidden; }
+  .areas-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 64px;
+    align-items: center;
+  }
+  .areas .section-eyebrow { color: var(--gold); }
+  .areas-copy h2 {
+    font-size: clamp(38px, 4.4vw, 58px);
+    color: #fff;
+    letter-spacing: -0.016em;
+    margin-bottom: 20px;
+  }
+  .areas-copy p { font-size: 17.5px; line-height: 1.6; color: var(--fog); margin: 0 0 16px; max-width: 480px; }
+  .areas-ask a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .areas-map { position: relative; max-width: 560px; width: 100%; justify-self: center; }
+  .am-svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .am-ring { fill: none; stroke: rgba(185, 195, 204, 0.22); stroke-width: 1.2; stroke-dasharray: 2 5; }
+  .am-ringlabel { font: 600 12px 'Archivo', system-ui, sans-serif; fill: rgba(185, 195, 204, 0.6); letter-spacing: 0.06em; }
+  .am-road { fill: none; stroke: rgba(201, 162, 39, 0.45); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .am-roadlabel { font: 700 12px 'Archivo', system-ui, sans-serif; fill: rgba(201, 162, 39, 0.8); letter-spacing: 0.08em; }
+
+  .am-towns { list-style: none; margin: 0; padding: 0; }
+  .am-town, .am-home { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; }
+  .am-town a, .am-home-label {
+    position: absolute;
+    top: 0;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+  }
+  /* The pin is drawn on the link itself, so the whole thing is one tap target. */
+  .am-town a::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 11px; height: 11px;
+    margin-top: -5.5px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.22);
+    transition: transform 0.2s cubic-bezier(0.34, 1.4, 0.64, 1), box-shadow 0.2s;
+  }
+  .am-right a { left: -13.5px; padding-left: 22px; }
+  .am-right a::before { left: 8px; }
+  .am-left a { right: -13.5px; padding-right: 22px; }
+  .am-left a::before { right: 8px; }
+  .am-below a { left: -13.5px; padding-left: 22px; }
+  .am-below a::before { left: 8px; }
+  .am-town a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .am-town a:hover::before, .am-town a:focus-visible::before { transform: scale(1.35); box-shadow: 0 0 0 6px rgba(201, 162, 39, 0.3); }
+  .am-town a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .am-home::before {
+    content: '';
+    position: absolute;
+    left: -9px; top: -9px;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.16);
+  }
+  .am-home-label { left: 12px; font-family: 'Bitter', Georgia, serif; font-size: 17px; }
+
+  /* Pins ripple outward from Austin, nearest first. */
+  .am-ring { opacity: 0; transform-box: fill-box; transform-origin: center; }
+  .am-town { opacity: 0; }
+  .reveal.in .am-ring { animation: am-ring 0.9s cubic-bezier(0.2, 0.8, 0.3, 1) calc(0.2s + var(--i) * 0.18s) both; }
+  .reveal.in .am-town { animation: am-pin 0.45s cubic-bezier(0.34, 1.4, 0.64, 1) calc(0.35s + var(--d) * 0.045s) both; }
+  @keyframes am-ring { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+  @keyframes am-pin { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  @media (max-width: 920px) {
+    .areas-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  }
+  @media (max-width: 520px) {
+    .am-town a { font-size: 13px; padding-top: 5px; padding-bottom: 5px; }
+    .am-ringlabel, .am-roadlabel { font-size: 15px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .am-ring, .am-town { opacity: 1 !important; animation: none !important; }
+  }
+
   /* ===== INSPIRATION (BEFORE DESIGNER) ===== */
   .inspo {
     background: var(--white);
@@ -2609,8 +2808,14 @@
   .gallery-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+    grid-auto-flow: row dense;
     gap: 12px;
   }
+  /* layoutGallery() picks these. Their size comes from the grid, not the photo. */
+  .gallery-item.is-lead { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .gallery-item.is-wide { grid-column: span 2; aspect-ratio: auto; }
+  .gallery-item.is-lead img, .gallery-item.is-wide img { position: absolute; inset: 0; }
+  .gallery-item.is-lead .label { opacity: 1; transform: none; font-size: 19px; padding: 60px 22px 18px; }
   .gallery-item {
     position: relative;
     overflow: hidden;
@@ -4316,6 +4521,126 @@
   </div>
 </section>
 
+<!-- HOW WE BUILD: a cutaway of a deck, labeled with what goes where you
+     can't see it. Every label comes from what the site already says about
+     how John builds (deck cost guide, how-long-things-last guide). Lines draw
+     in once, when the section scrolls into view (.reveal.in). -->
+<section class="build" id="how-we-build" aria-labelledby="build-title">
+  <div class="container build-grid reveal">
+    <figure class="build-figure" id="build-figure">
+      <svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="build-svg-title">
+        <title id="build-svg-title">Cutaway drawing of a deck: flashing where the ledger meets the house, joist tape on the framing, galvanized joist hangers, and a post set in a concrete footing in clay soil.</title>
+<defs>
+<pattern id="cw-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" class="cw-gridline"/></pattern>
+<pattern id="cw-clay" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><line x1="0" y1="7" x2="7" y2="7" class="cw-hatch"/></pattern>
+<pattern id="cw-conc" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" class="cw-dot"/><circle cx="9" cy="8" r=".8" class="cw-dot"/><circle cx="5" cy="10" r=".6" class="cw-dot"/></pattern>
+</defs>
+<rect x="0" y="20" width="720" height="420" fill="url(#cw-grid)"/>
+<g class="cw-fill">
+<rect x="0" y="300" width="720" height="160" fill="url(#cw-clay)"/>
+<rect x="0" y="300" width="100" height="34" fill="url(#cw-conc)"/>
+<path d="M540 296 H608 V380 Q608 404 574 404 Q540 404 540 380 Z" fill="#fff"/>
+<path d="M540 296 H608 V380 Q608 404 574 404 Q540 404 540 380 Z" fill="url(#cw-conc)"/>
+<rect x="112" y="146" width="528" height="4" class="cw-tape" data-part="2"/>
+</g>
+<g class="cw-lines">
+<path pathLength="1" d="M100 20 V300"/>
+<path pathLength="1" class="cw-thin" d="M0 38 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 56 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 74 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 92 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 110 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 128 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 182 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 200 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 218 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 236 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 254 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 272 H100"/>
+<path pathLength="1" class="cw-thin" d="M0 290 H100"/>
+<path pathLength="1" d="M0 300 H720"/>
+<path pathLength="1" d="M0 334 H100 V300"/>
+<path pathLength="1" d="M100 150 H112 V176 H100"/>
+<path pathLength="1" d="M112 150 H640 V176 H112 Z"/>
+<path pathLength="1" class="cw-board" d="M104 146 V134 H122 V146"/>
+<path pathLength="1" class="cw-board" d="M125 146 V134 H143 V146"/>
+<path pathLength="1" class="cw-board" d="M146 146 V134 H164 V146"/>
+<path pathLength="1" class="cw-board" d="M167 146 V134 H185 V146"/>
+<path pathLength="1" class="cw-board" d="M188 146 V134 H206 V146"/>
+<path pathLength="1" class="cw-board" d="M209 146 V134 H227 V146"/>
+<path pathLength="1" class="cw-board" d="M230 146 V134 H248 V146"/>
+<path pathLength="1" class="cw-board" d="M251 146 V134 H269 V146"/>
+<path pathLength="1" class="cw-board" d="M272 146 V134 H290 V146"/>
+<path pathLength="1" class="cw-board" d="M293 146 V134 H311 V146"/>
+<path pathLength="1" class="cw-board" d="M314 146 V134 H332 V146"/>
+<path pathLength="1" class="cw-board" d="M335 146 V134 H353 V146"/>
+<path pathLength="1" class="cw-board" d="M356 146 V134 H374 V146"/>
+<path pathLength="1" class="cw-board" d="M377 146 V134 H395 V146"/>
+<path pathLength="1" class="cw-board" d="M398 146 V134 H416 V146"/>
+<path pathLength="1" class="cw-board" d="M419 146 V134 H437 V146"/>
+<path pathLength="1" class="cw-board" d="M440 146 V134 H458 V146"/>
+<path pathLength="1" class="cw-board" d="M461 146 V134 H479 V146"/>
+<path pathLength="1" class="cw-board" d="M482 146 V134 H500 V146"/>
+<path pathLength="1" class="cw-board" d="M503 146 V134 H521 V146"/>
+<path pathLength="1" class="cw-board" d="M524 146 V134 H542 V146"/>
+<path pathLength="1" class="cw-board" d="M545 146 V134 H563 V146"/>
+<path pathLength="1" class="cw-board" d="M566 146 V134 H584 V146"/>
+<path pathLength="1" class="cw-board" d="M587 146 V134 H605 V146"/>
+<path pathLength="1" class="cw-board" d="M608 146 V134 H626 V146"/>
+<path pathLength="1" class="cw-board" d="M629 146 V134 H647 V146"/>
+<path pathLength="1" d="M548 176 H600 V214 H548 Z M574 176 V214"/>
+<path pathLength="1" d="M561 214 H587 V388 H561 Z"/>
+<path pathLength="1" d="M540 296 V380 Q540 404 574 404 Q608 404 608 380 V296"/>
+<path pathLength="1" class="cw-thin" d="M468 134 V64 M640 134 V64 M462 64 H646 M462 72 H646"/>
+<path pathLength="1" class="cw-thin" d="M484 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M498 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M512 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M526 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M540 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M554 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M568 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M582 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M596 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M610 72 V134"/>
+<path pathLength="1" class="cw-thin" d="M624 72 V134"/>
+</g>
+<g class="cw-parts">
+<path pathLength="1" class="cw-part" data-part="1" d="M100 112 V141 H118 V156"/>
+<path pathLength="1" class="cw-part" data-part="3" d="M104 152 V184 H130 V170 M116 162 h.01 M116 174 h.01"/>
+<path pathLength="1" class="cw-part" data-part="4" d="M540 296 V380 Q540 404 574 404 Q608 404 608 380 V296"/>
+</g>
+<g class="cw-notes">
+<path class="cw-dim" d="M626 300 V404 M620 300 H632 M620 404 H632"/>
+<text x="638" y="348" class="cw-label">Sized for</text><text x="638" y="364" class="cw-label">the soil</text>
+<text x="688" y="294" class="cw-label" text-anchor="end">Grade</text>
+<text x="160" y="388" class="cw-label cw-em">Expansive clay: swells when wet,</text>
+<text x="160" y="406" class="cw-label cw-em">shrinks in drought</text>
+<text x="50" y="320" class="cw-label" text-anchor="middle" dy="2">Slab</text>
+<text x="50" y="92" class="cw-label" text-anchor="middle">House</text>
+</g>
+<g class="cw-calls">
+<g class="cw-call" data-part="1" style="--i:1"><path class="cw-leader" d="M110 132 L168 96"/><circle cx="168" cy="96" r="13"/><text x="168" y="96" dy="4.5" text-anchor="middle">1</text></g>
+<g class="cw-call" data-part="2" style="--i:2"><path class="cw-leader" d="M300 148 L300 104"/><circle cx="300" cy="104" r="13"/><text x="300" y="104" dy="4.5" text-anchor="middle">2</text></g>
+<g class="cw-call" data-part="3" style="--i:3"><path class="cw-leader" d="M124 184 L182 236"/><circle cx="182" cy="236" r="13"/><text x="182" y="236" dy="4.5" text-anchor="middle">3</text></g>
+<g class="cw-call" data-part="4" style="--i:4"><path class="cw-leader" d="M540 340 L470 340"/><circle cx="470" cy="340" r="13"/><text x="470" y="340" dy="4.5" text-anchor="middle">4</text></g>
+</g>
+      </svg>
+    </figure>
+    <div class="build-copy">
+      <span class="section-eyebrow">How John builds a deck</span>
+      <h2 id="build-title">What&rsquo;s under the boards</h2>
+      <p class="build-lede">Most failed decks in Austin go at the ledger and the posts first, not at the boards you see from the back door. Here&rsquo;s what goes where you can&rsquo;t see it.</p>
+      <ol class="build-list">
+        <li data-part="1"><strong>Flashing where the deck meets the house</strong> So water doesn&rsquo;t rot the band board behind it.</li>
+        <li data-part="2"><strong>Joist tape on top of the framing</strong> The boards can last decades. The tape helps the frame underneath keep up.</li>
+        <li data-part="3"><strong>Hot-dipped galvanized hangers</strong> Hardware touching treated lumber has to be rated for it, or it corrodes.</li>
+        <li data-part="4"><strong>Footings sized for our soil</strong> Austin clay swells when it&rsquo;s wet and shrinks in drought, so John plans footings around what&rsquo;s actually under your yard. That&rsquo;s why he measures on site.</li>
+      </ol>
+      <a class="build-more" href="decks-austin.html">More on how we build decks</a>
+    </div>
+  </div>
+</section>
+
 <!-- REVIEWS -->
 <section class="reviews" id="reviews">
   <div class="container reveal">
@@ -4401,6 +4726,43 @@
           <div class="review-project">Roof</div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHERE WE BUILD: towns placed by their real latitude and longitude
+     (equirectangular, scaled for 30.3 N), rings at 10, 20 and 30 miles from
+     downtown Austin, I-35 traced through its towns. Pins ripple out from
+     Austin by distance when the section scrolls into view. -->
+<section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="container areas-grid reveal">
+    <div class="areas-copy">
+      <span class="section-eyebrow">Where we build</span>
+      <h2 id="areas-title">Austin and the towns around it</h2>
+      <p>Family-owned and based in Austin. We build across Travis, Hays and Williamson counties, and every pin on this map is a town we work in. Tap one to see what we do there.</p>
+      <p class="areas-ask">Don&rsquo;t see yours? <a href="tel:5125873914">Call or text (512) 587-3914</a> and ask.</p>
+    </div>
+    <div class="areas-map">
+      <svg class="am-svg" viewBox="0 0 600 695" aria-hidden="true" focusable="false">
+          <circle class="am-ring" cx="351.5" cy="394.5" r="129.1" style="--i:0"/><circle class="am-ring" cx="351.5" cy="394.5" r="258.2" style="--i:1"/><circle class="am-ring" cx="351.5" cy="394.5" r="387.4" style="--i:2"/>
+          <text class="am-ringlabel" x="351.5" y="258.4" text-anchor="middle">10 mi</text><text class="am-ringlabel" x="351.5" y="129.3" text-anchor="middle">20 mi</text><text class="am-ringlabel" x="351.5" y="0.1" text-anchor="middle">30 mi</text>
+          <path class="am-road" d="M413.8 0.0 L409.2 68.6 L397.7 178.2 L388.5 276.2 L375.4 338.6 L357.7 392.0 L340.8 436.6 L315.4 490.0 L288.5 561.3 L260.0 641.5 L240.0 694.9"/>
+          <text class="am-roadlabel" x="365.5" y="282.5">I-35</text>
+        </svg>
+      <span class="am-home" style="--x:58.58%;--y:56.76%"><span class="am-home-label">Austin</span></span>
+      <ul class="am-towns" aria-label="Towns we build in">
+          <li class="am-town am-right" style="--x:67.05%;--y:9.83%;--d:25.6"><a href="georgetown-contractor.html">Georgetown</a></li>
+          <li class="am-town am-left" style="--x:44.47%;--y:16.82%;--d:22.5"><a href="leander-contractor.html">Leander</a></li>
+          <li class="am-town am-left" style="--x:48.68%;--y:26.25%;--d:17.1"><a href="cedar-park-contractor.html">Cedar Park</a></li>
+          <li class="am-town am-right" style="--x:66.81%;--y:25.86%;--d:17.1"><a href="round-rock-contractor.html">Round Rock</a></li>
+          <li class="am-town am-right" style="--x:74.36%;--y:34.69%;--d:14.0"><a href="pflugerville-contractor.html">Pflugerville</a></li>
+          <li class="am-town am-left" style="--x:28.24%;--y:44.38%;--d:15.6"><a href="lakeway-contractor.html">Lakeway</a></li>
+          <li class="am-town am-right" style="--x:53.85%;--y:64.1%;--d:4.5"><a href="south-austin-contractor.html">South Austin</a></li>
+          <li class="am-town am-below" style="--x:14.53%;--y:66.63%;--d:21.1"><a href="dripping-springs-contractor.html">Dripping Springs</a></li>
+          <li class="am-town am-right" style="--x:47.04%;--y:72.9%;--d:10.2"><a href="manchaca-contractor.html">Manchaca</a></li>
+          <li class="am-town am-right" style="--x:46.12%;--y:80.09%;--d:13.8"><a href="buda-contractor.html">Buda</a></li>
+          <li class="am-town am-right" style="--x:41.38%;--y:92.41%;--d:20.8"><a href="kyle-contractor.html">Kyle</a></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -5320,7 +5682,39 @@ function filterGallery(category) {
       countEl.textContent = visible + (visible === 1 ? ' project' : ' projects');
     }
   }
+  layoutGallery();
 }
+
+/* Editorial layout: the first photo leads at double size with its caption
+   showing, and just enough tiles go double-wide that every row ends full,
+   whatever the filter and however many columns the screen has. */
+function layoutGallery() {
+  const grid = document.getElementById('gallery-grid');
+  if (!grid) return;
+  const items = [...grid.querySelectorAll('.gallery-item:not(.is-hidden)')];
+  grid.querySelectorAll('.is-lead, .is-wide').forEach(el => el.classList.remove('is-lead', 'is-wide'));
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+  const n = items.length;
+  if (!n || cols < 2) return;
+  const lead = n >= 4;
+  if (lead) items[0].classList.add('is-lead');    // takes 4 cells
+  const cells = lead ? n + 3 : n;
+  let gap = (cols - (cells % cols)) % cols;        // empty cells left in the last row
+  // Each double-wide tile fills one gap. Spread them evenly, never on the lead.
+  const first = lead ? 1 : 0;
+  const step = Math.max(2, Math.floor((n - first) / (gap + 1)));
+  for (let i = n - 1 - (lead ? 1 : 0); gap > 0 && i >= first; i -= step) { items[i].classList.add('is-wide'); gap--; }
+  for (let i = first; gap > 0 && i < n; i++) {     // short lists: whatever is left
+    if (!items[i].classList.contains('is-wide')) { items[i].classList.add('is-wide'); gap--; }
+  }
+}
+let galleryCols = 0;
+window.addEventListener('resize', () => {
+  const grid = document.getElementById('gallery-grid');
+  if (!grid) return;
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+  if (cols !== galleryCols) { galleryCols = cols; layoutGallery(); }
+});
 document.addEventListener('DOMContentLoaded', () => {
   if (document.getElementById('gallery-grid')) filterGallery('all');
 });
@@ -7508,5 +7902,17 @@ async function submitPopupQuote(e) {
 }
 </script>
 
+
+<script>
+/* How-we-build cutaway: hovering a line of the list lights up its spot. */
+(function () {
+  var fig = document.getElementById('build-figure');
+  if (!fig) return;
+  document.querySelectorAll('.build-list li').forEach(function (li) {
+    li.addEventListener('mouseenter', function () { fig.setAttribute('data-active', li.getAttribute('data-part')); });
+    li.addEventListener('mouseleave', function () { fig.removeAttribute('data-active'); });
+  });
+})();
+</script>
 </body>
 </html>
