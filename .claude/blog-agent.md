@@ -210,8 +210,10 @@ Before writing the file, ASSERT all of these, and stop if any fail:
   the form heading, selected service and SMS text match the topic. (Four
   posts once shipped asking "What would your screened porch cost?" because
   the template's form was copied unchanged.)
-- `googletagmanager.com/gtag/js?id=G-QEZESKC3B6` and `analytics.js` are in the
-  head. (A template without them shipped three untracked pages once.)
+- `googletagmanager.com/gtag/js?id=G-QEZESKC3B6`, `analytics.js` and `ui.js`
+  are in the head. (A template without them shipped three untracked pages
+  once. Without `ui.js` the quote form still works but shows no error
+  messages.)
 - The file ends with `</html>`.
 
 The page needs:

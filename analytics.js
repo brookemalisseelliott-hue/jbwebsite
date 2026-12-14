@@ -40,6 +40,18 @@
     if (a) { window.jbTrack('phone_call_click', { phone: a.getAttribute('href') }); }
   }, true);
 
+  // Required-field check shared by both handlers below. ui.js (loaded on every
+  // page) shows a plain-words message under each missing field; if it ever
+  // fails to load, we still stop the send and focus the first gap.
+  function jbCheckRequired(form, names) {
+    if (window.jbValidate) { return window.jbValidate(form, names); }
+    for (var i = 0; i < names.length; i++) {
+      var field = form.querySelector('[name="' + names[i] + '"]');
+      if (field && !String(field.value || '').trim()) { field.focus(); return false; }
+    }
+    return true;
+  }
+
   // jbSubmitQuote: the shared handler behind every subpage quote form
   // (onsubmit="return jbSubmitQuote(event)"). Posts to Web3Forms, fires the
   // generate_lead conversion, then swaps the form for its success block.
@@ -52,15 +64,9 @@
     var leadSource = form.getAttribute('data-source') || 'subpage_quote_form';
 
     // We set novalidate on the form so we own the error UX.
+    // ui.js writes a message under each missing field; the loop is a fallback.
     var required = ['name', 'phone', 'project', 'zip'];
-    for (var i = 0; i < required.length; i++) {
-      var field = form.querySelector('[name="' + required[i] + '"]');
-      if (field && !String(field.value || '').trim()) {
-        field.focus();
-        field.style.borderColor = '#3d7a63';
-        return false;
-      }
-    }
+    if (!jbCheckRequired(form, required)) { return false; }
 
     var original = btn ? btn.textContent : '';
     if (btn) { btn.disabled = true; btn.textContent = 'Sending\u2026'; }
@@ -113,15 +119,7 @@
     var btn = form.querySelector('.quote-form-submit');
     var successEl = form.querySelector('.quote-form-success');
 
-    var required = ['name', 'phone'];
-    for (var i = 0; i < required.length; i++) {
-      var field = form.querySelector('[name="' + required[i] + '"]');
-      if (field && !String(field.value || '').trim()) {
-        field.focus();
-        field.style.borderColor = '#3d7a63';
-        return false;
-      }
-    }
+    if (!jbCheckRequired(form, ['name', 'phone'])) { return false; }
 
     var original = btn ? btn.textContent : '';
     if (btn) { btn.disabled = true; btn.textContent = 'Sending\u2026'; }

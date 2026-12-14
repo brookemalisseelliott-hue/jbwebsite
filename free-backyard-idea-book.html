@@ -71,6 +71,7 @@
 <!-- Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEZESKC3B6"></script>
 <script src="analytics.js" defer></script>
+<script src="ui.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -234,7 +235,7 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
     <input type="hidden" name="from_name" value="JB Website: style guide">
     <input type="checkbox" name="botcheck" style="display:none !important" tabindex="-1" autocomplete="off">
       <label for="ib-name">First name</label>
-      <input type="text" id="ib-name" name="name" required autocomplete="given-name">
+      <input type="text" id="ib-name" name="name" data-error="Add your first name so we know what to call you." required autocomplete="given-name">
       <label for="ib-email">Email</label>
       <input type="email" id="ib-email" name="email" required autocomplete="email">
       <button type="submit" class="ib-btn">Send me the style guide</button>
@@ -267,14 +268,14 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
     <input type="hidden" name="from_name" value="JB Website: style guide">
     <input type="checkbox" name="botcheck" style="display:none !important" tabindex="-1" autocomplete="off">
       <div class="ib-two">
-        <div><label for="ib2-name">Name</label><input type="text" id="ib2-name" name="name" required autocomplete="name"></div>
+        <div><label for="ib2-name">Name</label><input type="text" id="ib2-name" name="name" data-error="Add your first name so we know what to call you." required autocomplete="name"></div>
         <div><label for="ib2-email">Email</label><input type="email" id="ib2-email" name="email" required autocomplete="email"></div>
       </div>
       <label for="ib-street">Street address</label>
       <input type="text" id="ib-street" name="street" required autocomplete="street-address">
       <div class="ib-two">
         <div><label for="ib-city">City</label><input type="text" id="ib-city" name="city" required autocomplete="address-level2"></div>
-        <div><label for="ib-zip">Zip</label><input type="text" id="ib-zip" name="zip" required autocomplete="postal-code" inputmode="numeric" maxlength="10"></div>
+        <div><label for="ib-zip">Zip</label><input type="text" id="ib-zip" name="zip" data-error="Add your ZIP code so the seeds find the right mailbox." required autocomplete="postal-code" inputmode="numeric" maxlength="10"></div>
       </div>
       <button type="submit" class="ib-btn">Mail my seeds</button>
       <p class="ib-fine">Travis, Hays and Williamson counties, while supplies last.</p>
@@ -381,6 +382,7 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
 </style>
 <script>
 function ibValid(form, names) {
+  if (window.jbValidate) return window.jbValidate(form, names); // messages under each field
   for (var i = 0; i < names.length; i++) {
     var f = form.querySelector('[name="' + names[i] + '"]');
     var v = String(f.value || '').trim();
