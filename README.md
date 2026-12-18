@@ -90,6 +90,7 @@ Every reference in those files points directly at the filename (no `images/` pre
 ├── index.html                              # Home (hero, reviews, gallery, deck cutaway, map, cost estimator, FAQ)
 ├── project-designer.html                   # Project Designer (moved off the homepage; old /#designer links forward here)
 ├── estimator.js                            # Ballpark cost estimator (homepage, deck/fence/patio pages and guides)
+├── blueprint.css / blueprint.js            # Interactive build drawings (homepage tabs; deck, fence, roof, pergola pages)
 ├── blog.html                               # Resources / blog index
 ├── blog-deck-cost-austin.html              # SEO post: Austin deck pricing
 ├── blog-storm-damage-roof-austin.html      # SEO post: storm-damage roof guide
@@ -135,3 +136,5 @@ Each post has internal CTAs that link straight back to the Designer.
 ## The cost estimator
 
 `estimator.js` builds the "What will it cost?" tool wherever a page has `<div data-jb-estimator></div>` (add `data-projects="deck"`, `fence` or `patio` to show one project). Its prices are copied from the deck, cedar fence and concrete patio cost guides, including their small-job and large-job rules. **When you change prices in one of those guides, change them in `estimator.js` too**, or the tool and the guide will disagree. When a visitor clicks "Get my free quote", it picks the project in the quote form and puts the ballpark in the notes box, so John sees what they priced.
+
+`blueprint.js` runs the "What goes where you can't see it" drawings: the tabbed one on the homepage and the single drawings on the deck, fence, roof and pergola pages. Each numbered part in a list (`<li data-part="n">`) matches a callout and a highlighted part in its drawing (`data-part="n"`). Every label is taken from what those service pages already say, so if a page's build details change, change the matching list item too.

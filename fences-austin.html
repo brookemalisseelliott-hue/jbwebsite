@@ -169,6 +169,8 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEZESKC3B6"></script>
 <script src="analytics.js" defer></script>
 <script src="ui.js" defer></script>
+<script src="blueprint.js" defer></script>
+<link rel="stylesheet" href="blueprint.css">
 <script src="estimator.js" defer></script>
 
 <script type="application/ld+json">
@@ -408,7 +410,11 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
 
 <h2>The parts of a fence that decide how long it lasts</h2>
 <p>Nearly every fence failure we get called out to is the same failure, and it is never the pickets. Here is one section of a fence built the way we recommend, seen from the back, with the parts that decide how long it lasts.</p>
-<figure class="build-figure fence-cut" id="fence-figure">
+<div class="bp-single" data-bp>
+  <div class="bp-panel">
+   <div class="build-grid">
+    <div>
+     <figure class="build-figure">
 <svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="fence-svg-title">
 <title id="fence-svg-title">Cutaway drawing of one 8 foot section of a 6 foot cedar fence, seen from the rail side: steel posts set at least 30 inches deep in concrete that is crowned to shed water, three rails, and galvanized ring-shank nails, in Austin clay.</title>
 <defs>
@@ -454,34 +460,23 @@ document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM
 <g class="cw-call" data-part="5" style="--i:5"><path class="cw-leader" d="M300 81 L300 38"/><circle cx="300" cy="38" r="13"/><text x="300" y="38" dy="4.5" text-anchor="middle">5</text></g>
 </g>
 </svg>
-</figure>
-<ol class="build-list" id="fence-list">
-  <li data-part="1"><strong>Posts.</strong> This is the whole ballgame. Wood posts set in concrete eventually rot at the soil line, which is why old fences lean before they look worn out. Galvanized steel posts cost more up front and routinely outlast two sets of pickets. On a fence you intend to keep, they are the single best upgrade on the list.</li>
-  <li data-part="2"><strong>Post depth.</strong> Austin's clay swells and shrinks through the year and will heave a shallow post. Depth is not the place to save money.</li>
-  <li data-part="3"><strong>Concrete, and how it is finished.</strong> A footing that dishes inward holds water against the post. Crowned so it sheds, it does not.</li>
-  <li data-part="4"><strong>Fasteners.</strong> Cedar's natural tannins corrode the wrong fastener and bleed black streaks down a brand new fence. Stainless or properly coated only.</li>
-  <li data-part="5"><strong>Rails.</strong> Two rails is builder-grade. Three keeps a 6-foot fence flat for far longer.</li>
-</ol>
-<p><strong>Gates.</strong> The gate is the part that gets used ten times a day and it is the first thing to sag. Proper bracing and heavy hinges are the difference between a gate that works in year five and one you have to lift.</p>
-<script>
-/* Draw the fence cutaway in when it scrolls into view; hovering a list item lights up its spot. */
-(function () {
-  var fig = document.getElementById('fence-figure');
-  if (!fig) return;
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    fig.classList.add('armed');
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { fig.classList.add('in'); io.disconnect(); } });
-    }, { threshold: 0.3 });
-    io.observe(fig);
-  }
-  document.querySelectorAll('#fence-list li').forEach(function (li) {
-    li.addEventListener('mouseenter', function () { fig.setAttribute('data-active', li.getAttribute('data-part')); });
-    li.addEventListener('mouseleave', function () { fig.removeAttribute('data-active'); });
-  });
-})();
-</script>
+     </figure>
+     <p class="bp-detail" aria-live="polite"><span class="bp-hint">Tap a number to see what it does.</span></p>
+    </div>
+    <div class="build-copy">
+      <ol class="build-list">
+        <li data-part="1"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 1: Galvanized steel posts">1</button><strong>Galvanized steel posts</strong> Wood posts rot at the soil line, which is why old fences lean. Steel routinely outlasts two sets of pickets, and it&rsquo;s the best upgrade on a fence you plan to keep.</li>
+        <li data-part="2"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 2: At least 30 inches deep">2</button><strong>At least 30 inches deep</strong> Austin&rsquo;s clay swells and shrinks through the year and will heave a shallow post.</li>
+        <li data-part="3"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 3: Concrete crowned to shed water">3</button><strong>Concrete crowned to shed water</strong> A footing that dishes inward holds water against the post. Crowned, it doesn&rsquo;t.</li>
+        <li data-part="4"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 4: Galvanized ring-shank nails">4</button><strong>Galvanized ring-shank nails</strong> Cedar&rsquo;s tannins corrode the wrong fastener and bleed black streaks down a new fence.</li>
+        <li data-part="5"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 5: Three rails, not two">5</button><strong>Three rails, not two</strong> Two rails is builder-grade. Three keeps a 6-foot fence flat for far longer.</li>
+      </ol>
+    </div>
+   </div>
+  </div>
+</div>
 
+<p><strong>Gates.</strong> The gate is the part that gets used ten times a day and it is the first thing to sag. Proper bracing and heavy hinges are the difference between a gate that works in year five and one you have to lift.</p>
 <h2>Austin-specific things worth knowing</h2>
 
 <h3>Permits and height</h3>

@@ -1678,115 +1678,6 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   }
   .section-header.left p { margin-left: 0; margin-right: 0; }
 
-  /* ===== HOW WE BUILD (deck cutaway) ===== */
-  .build { background: var(--white); }
-  .build-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-    gap: 64px;
-    align-items: center;
-  }
-  .build-figure {
-    margin: 0;
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 20px 14px 12px;
-    box-shadow: var(--shadow-warm-sm);
-  }
-  .build-svg { display: block; width: 100%; height: auto; overflow: visible; }
-  .build-svg .cw-gridline { fill: none; stroke: rgba(22, 41, 61, 0.06); stroke-width: 1; }
-  .build-svg .cw-lines path { fill: none; stroke: var(--navy); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
-  .build-svg .cw-lines .cw-thin { stroke: var(--steel); stroke-width: 1; }
-  .build-svg .cw-lines .cw-board { stroke-width: 1.3; }
-  .build-svg .cw-hatch { stroke: rgba(22, 41, 61, 0.16); stroke-width: 1.2; }
-  .build-svg .cw-dot { fill: rgba(22, 41, 61, 0.3); }
-  .build-svg .cw-tape { fill: var(--navy); transition: fill 0.2s; }
-  .build-svg .cw-part { fill: none; stroke: var(--accent); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
-  .build-svg .cw-dim { fill: none; stroke: var(--slate-soft); stroke-width: 1.2; }
-  .build-svg .cw-label { font: 500 13px 'Archivo', system-ui, sans-serif; fill: var(--slate-soft); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
-  .build-svg .cw-em { font-style: italic; }
-  .build-svg .cw-leader { fill: none; stroke: var(--accent); stroke-width: 1.4; }
-  .build-svg .cw-call circle { fill: var(--accent); stroke: var(--paper); stroke-width: 3; }
-  .build-svg .cw-call text { font: 700 15px 'Archivo', system-ui, sans-serif; fill: #fff; }
-  .build-svg .cw-call { transform-box: fill-box; transform-origin: center; transition: opacity 0.2s; }
-
-  /* Drawn in once: structure first, then the details John cares about, then the numbers. */
-  .build-svg .cw-lines path, .build-svg .cw-part { stroke-dasharray: 1; stroke-dashoffset: 1; }
-  .build-svg .cw-fill, .build-svg .cw-notes { opacity: 0; }
-  .build-svg .cw-call { opacity: 0; }
-  .reveal.in .build-svg .cw-lines path { stroke-dashoffset: 0; transition: stroke-dashoffset 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.15s; }
-  .reveal.in .build-svg .cw-fill { opacity: 1; transition: opacity 0.6s cubic-bezier(0, 0, 0.2, 1) 0.9s; }
-  .reveal.in .build-svg .cw-part { stroke-dashoffset: 0; transition: stroke-dashoffset 0.6s cubic-bezier(0.65, 0, 0.35, 1) 1.1s; }
-  .reveal.in .build-svg .cw-notes { opacity: 1; transition: opacity 0.5s ease-out 1.3s; }
-  .reveal.in .build-svg .cw-call { opacity: 1; animation: cw-pop 0.4s cubic-bezier(0.34, 1.4, 0.64, 1) calc(1.3s + var(--i) * 0.12s) backwards; }
-  @keyframes cw-pop { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: none; } }
-
-  /* Hovering a line of the list lights up its spot in the drawing. */
-  .reveal.in .build-figure[data-active] .cw-call { opacity: 0.25; }
-  .reveal.in .build-figure[data-active="1"] .cw-call[data-part="1"],
-  .reveal.in .build-figure[data-active="2"] .cw-call[data-part="2"],
-  .reveal.in .build-figure[data-active="3"] .cw-call[data-part="3"],
-  .reveal.in .build-figure[data-active="4"] .cw-call[data-part="4"] { opacity: 1; }
-  .build-figure[data-active="2"] .cw-tape { fill: var(--accent); }
-
-  .build-copy h2 {
-    font-size: clamp(38px, 4.4vw, 58px);
-    color: var(--navy);
-    letter-spacing: -0.016em;
-    margin-bottom: 18px;
-  }
-  .build-lede { font-size: 17.5px; color: var(--slate-soft); line-height: 1.6; margin: 0 0 30px; }
-  .build-list { list-style: none; counter-reset: build; margin: 0 0 28px; padding: 0; }
-  .build-list li {
-    counter-increment: build;
-    position: relative;
-    padding: 14px 12px 14px 50px;
-    margin: 0 -12px;
-    border-radius: 10px;
-    font-size: 15.5px;
-    line-height: 1.55;
-    color: var(--slate-soft);
-    transition: background 0.2s;
-  }
-  .build-list li::before {
-    content: counter(build);
-    position: absolute;
-    left: 12px; top: 14px;
-    width: 26px; height: 26px;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
-    font-size: 13.5px;
-    font-weight: 700;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .build-list li:hover { background: var(--paper); }
-  .build-list strong { display: block; color: var(--navy); font-size: 16.5px; margin-bottom: 2px; }
-  .build-more { font-weight: 600; color: var(--accent); text-decoration: none; }
-  .build-more::after { content: '→'; content: '→' / ''; display: inline-block; margin-left: 6px; transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.3, 1); }
-  .build-more:hover::after, .build-more:focus-visible::after { transform: translateX(4px); }
-  .build-more:hover { text-decoration: underline; text-underline-offset: 3px; }
-
-  @media (max-width: 920px) {
-    /* One column: heading and intro, then the drawing, then the list. */
-    .build-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
-    .build-copy { display: contents; }
-    .build-copy .section-eyebrow, .build-copy h2, .build-lede { order: -1; justify-self: start; }
-    .build-figure { margin: 4px 0 28px; }
-  }
-  @media (max-width: 620px) {
-    .build-figure { padding: 12px 6px 6px; border-radius: 12px; }
-    /* Too small to read on a phone; the numbered list says the same thing. */
-    .build-svg .cw-notes text { display: none; }
-    .build-svg .cw-call circle { r: 19px; }
-    .build-svg .cw-call text { font-size: 20px; transform: translateY(2px); }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .build-svg .cw-lines path, .build-svg .cw-part { stroke-dashoffset: 0 !important; transition: none !important; }
-    .build-svg .cw-fill, .build-svg .cw-notes, .build-svg .cw-call { opacity: 1 !important; transition: none !important; animation: none !important; }
-  }
-
   /* ===== WHERE WE BUILD (map) ===== */
   .areas { background: var(--navy-deep); color: var(--mist); overflow: hidden; }
   .areas-grid {
@@ -2739,6 +2630,8 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEZESKC3B6"></script>
 <script src="ui.js" defer></script>
 <script src="estimator.js" defer></script>
+<script src="blueprint.js" defer></script>
+<link rel="stylesheet" href="blueprint.css">
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -3560,14 +3453,28 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   }
 </style>
 
-<!-- HOW WE BUILD: a cutaway of a deck, labeled with what goes where you
-     can't see it. Every label comes from what the site already says about
-     how John builds (deck cost guide, how-long-things-last guide). Lines draw
-     in once, when the section scrolls into view (.reveal.in). -->
+<!-- HOW WE BUILD: interactive blueprints of a deck, fence, roof and pergola.
+     Every label comes from what the site already says about how John builds
+     (service pages and cost guides). blueprint.js handles tabs, tap-to-describe
+     and the draw-in; blueprint.css styles them. -->
 <section class="build" id="how-we-build" aria-labelledby="build-title">
-  <div class="container build-grid reveal">
-    <figure class="build-figure" id="build-figure">
-      <svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="build-svg-title">
+  <div class="container reveal">
+   <div class="build-head">
+    <h2 id="build-title">What goes where you can&rsquo;t see it</h2>
+    <p>Pick a project and tap any number to see what it does and why we build it that way.</p>
+   </div>
+   <div data-bp>
+    <div class="bp-tabs" role="tablist" aria-label="Blueprints">
+    <button type="button" class="bp-tab" role="tab" id="bp-tab-deck" data-bp-name="deck" aria-controls="bp-deck" aria-selected="true">Deck</button>
+    <button type="button" class="bp-tab" role="tab" id="bp-tab-fence" data-bp-name="fence" aria-controls="bp-fence" aria-selected="false" tabindex="-1">Fence</button>
+    <button type="button" class="bp-tab" role="tab" id="bp-tab-roof" data-bp-name="roof" aria-controls="bp-roof" aria-selected="false" tabindex="-1">Roof</button>
+    <button type="button" class="bp-tab" role="tab" id="bp-tab-pergola" data-bp-name="pergola" aria-controls="bp-pergola" aria-selected="false" tabindex="-1">Pergola</button>
+    </div>
+  <div class="bp-panel" id="bp-deck" role="tabpanel" aria-labelledby="bp-tab-deck">
+   <div class="build-grid">
+    <div>
+     <figure class="build-figure">
+<svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="build-svg-title">
         <title id="build-svg-title">Cutaway drawing of a deck: flashing where the ledger meets the house, joist tape on the framing, galvanized joist hangers, and a post set in a concrete footing in clay soil.</title>
 <defs>
 <pattern id="cw-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" class="cw-gridline"/></pattern>
@@ -3664,18 +3571,194 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
 <g class="cw-call" data-part="4" style="--i:4"><path class="cw-leader" d="M540 340 L470 340"/><circle cx="470" cy="340" r="13"/><text x="470" y="340" dy="4.5" text-anchor="middle">4</text></g>
 </g>
       </svg>
-    </figure>
+     </figure>
+     <p class="bp-detail" aria-live="polite"><span class="bp-hint">Tap a number to see what it does.</span></p>
+    </div>
     <div class="build-copy">
-      <h2 id="build-title">What&rsquo;s under one of our decks</h2>
-      <p class="build-lede">Most failed decks in Austin go at the ledger and the posts first, not at the boards you see from the back door. Here&rsquo;s what goes where you can&rsquo;t see it.</p>
+      <h3>What&rsquo;s under one of our decks</h3>
+      <p class="build-lede">Most failed decks in Austin go at the ledger and the posts first, not at the boards you see from the back door.</p>
       <ol class="build-list">
-        <li data-part="1"><strong>Flashing where the deck meets the house</strong> So water doesn&rsquo;t rot the band board behind it.</li>
-        <li data-part="2"><strong>Joist tape on top of the framing</strong> The boards can last decades. The tape helps the frame underneath keep up.</li>
-        <li data-part="3"><strong>Hot-dipped galvanized hangers</strong> Hardware touching treated lumber has to be rated for it, or it corrodes.</li>
-        <li data-part="4"><strong>Footings sized for our soil</strong> Austin clay swells when it&rsquo;s wet and shrinks in drought, so John plans footings around what&rsquo;s actually under your yard. That&rsquo;s why he measures on site.</li>
+        <li data-part="1"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 1: Flashing where the deck meets the house">1</button><strong>Flashing where the deck meets the house</strong> So water doesn&rsquo;t rot the band board behind it.</li>
+        <li data-part="2"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 2: Joist tape on top of the framing">2</button><strong>Joist tape on top of the framing</strong> The boards can last decades. The tape helps the frame underneath keep up.</li>
+        <li data-part="3"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 3: Hot-dipped galvanized hangers">3</button><strong>Hot-dipped galvanized hangers</strong> Hardware touching treated lumber has to be rated for it, or it corrodes.</li>
+        <li data-part="4"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 4: Footings sized for our soil">4</button><strong>Footings sized for our soil</strong> Austin clay swells when it&rsquo;s wet and shrinks in drought, so John plans footings around what&rsquo;s actually under your yard. That&rsquo;s why he measures on site.</li>
       </ol>
       <a class="build-more" href="decks-austin.html">More on how we build decks</a>
     </div>
+   </div>
+  </div>
+  <div class="bp-panel" id="bp-fence" role="tabpanel" aria-labelledby="bp-tab-fence" hidden>
+   <div class="build-grid">
+    <div>
+     <figure class="build-figure">
+<svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="fence-svg-title">
+<title id="fence-svg-title">Cutaway drawing of one 8 foot section of a 6 foot cedar fence, seen from the rail side: steel posts set at least 30 inches deep in concrete that is crowned to shed water, three rails, and galvanized ring-shank nails, in Austin clay.</title>
+<defs>
+<pattern id="fx-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" class="cw-gridline"/></pattern>
+<pattern id="fx-clay" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><line x1="0" y1="7" x2="7" y2="7" class="cw-hatch"/></pattern>
+<pattern id="fx-conc" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" class="cw-dot"/><circle cx="9" cy="8" r=".8" class="cw-dot"/><circle cx="5" cy="10" r=".6" class="cw-dot"/></pattern>
+</defs>
+<rect x="0" y="20" width="720" height="420" fill="url(#fx-grid)"/>
+<g class="cw-fill">
+<rect x="0" y="290" width="720" height="150" fill="url(#fx-clay)"/>
+<path d="M166 290 V374 Q166 386 186 386 Q206 386 206 374 V290 Q186 276 166 290 Z" fill="#fff"/><path d="M166 290 V374 Q166 386 186 386 Q206 386 206 374 V290 Q186 276 166 290 Z" fill="url(#fx-conc)"/>
+<path d="M474 290 V374 Q474 386 494 386 Q514 386 514 374 V290 Q494 276 474 290 Z" fill="#fff"/><path d="M474 290 V374 Q474 386 494 386 Q514 386 514 374 V290 Q494 276 474 290 Z" fill="url(#fx-conc)"/>
+</g>
+<g class="cw-lines">
+<path pathLength="1" class="cw-thin" d="M110 60 V284"/><path pathLength="1" class="cw-thin" d="M128 60 V284"/><path pathLength="1" class="cw-thin" d="M145 60 V284"/><path pathLength="1" class="cw-thin" d="M163 60 V284"/><path pathLength="1" class="cw-thin" d="M180 60 V284"/><path pathLength="1" class="cw-thin" d="M198 60 V284"/><path pathLength="1" class="cw-thin" d="M216 60 V284"/><path pathLength="1" class="cw-thin" d="M233 60 V284"/><path pathLength="1" class="cw-thin" d="M251 60 V284"/><path pathLength="1" class="cw-thin" d="M268 60 V284"/><path pathLength="1" class="cw-thin" d="M286 60 V284"/><path pathLength="1" class="cw-thin" d="M304 60 V284"/><path pathLength="1" class="cw-thin" d="M321 60 V284"/><path pathLength="1" class="cw-thin" d="M339 60 V284"/><path pathLength="1" class="cw-thin" d="M356 60 V284"/><path pathLength="1" class="cw-thin" d="M374 60 V284"/><path pathLength="1" class="cw-thin" d="M392 60 V284"/><path pathLength="1" class="cw-thin" d="M409 60 V284"/><path pathLength="1" class="cw-thin" d="M427 60 V284"/><path pathLength="1" class="cw-thin" d="M444 60 V284"/><path pathLength="1" class="cw-thin" d="M462 60 V284"/><path pathLength="1" class="cw-thin" d="M480 60 V284"/><path pathLength="1" class="cw-thin" d="M497 60 V284"/><path pathLength="1" class="cw-thin" d="M515 60 V284"/><path pathLength="1" class="cw-thin" d="M532 60 V284"/><path pathLength="1" class="cw-thin" d="M550 60 V284"/><path pathLength="1" class="cw-thin" d="M568 60 V284"/>
+<path pathLength="1" d="M0 290 H164 M208 290 H472 M516 290 H720"/>
+<path pathLength="1" d="M166 290 V374 Q166 386 186 386 Q206 386 206 374 V290"/><path pathLength="1" d="M474 290 V374 Q474 386 494 386 Q514 386 514 374 V290"/>
+<path pathLength="1" d="M108 76 H574 V87 H108 Z"/><path pathLength="1" d="M108 170 H574 V181 H108 Z"/><path pathLength="1" d="M108 258 H574 V269 H108 Z"/>
+<path pathLength="1" d="M180 66 H192 V382 H180 Z"/>
+<path pathLength="1" d="M488 66 H500 V382 H488 Z"/>
+<path pathLength="1" class="cw-thin" d="M104 54 l8 10 l-8 10 l8 10 M576 54 l-8 10 l8 10 l-8 10"/>
+</g>
+<g class="cw-parts">
+<path pathLength="1" class="cw-part" data-part="1" d="M180 66 H192 V382 H180 Z"/>
+<path pathLength="1" class="cw-part" data-part="3" d="M472 290 Q494 276 516 290"/>
+<path pathLength="1" class="cw-part" data-part="3" d="M164 290 Q186 276 208 290"/>
+<path pathLength="1" class="cw-part fx-nail" data-part="4" d="M383 82 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M400 82 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M418 82 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M436 82 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M453 82 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M383 176 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M400 176 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M418 176 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M436 176 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M453 176 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M383 264 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M400 264 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M418 264 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M436 264 h.01"/><path pathLength="1" class="cw-part fx-nail" data-part="4" d="M453 264 h.01"/>
+</g>
+<g class="cw-notes">
+<path class="cw-dim" d="M84 60 V290 M78 60 H90 M78 290 H90"/>
+<text x="74" y="179" class="cw-label" text-anchor="end">6 ft</text>
+<path class="cw-dim fx-depth" d="M548 290 V386 M542 290 H554 M542 386 H554"/>
+<text x="562" y="334" class="cw-label">At least</text><text x="562" y="350" class="cw-label">30 in.</text>
+<text x="704" y="282" class="cw-label" text-anchor="end">Grade</text>
+<text x="230" y="416" class="cw-label cw-em">Clay swells and shrinks through the year</text>
+<text x="340" y="314" class="cw-label" text-anchor="middle">One 8 ft section</text>
+</g>
+<g class="cw-calls">
+<g class="cw-call" data-part="1" style="--i:1"><path class="cw-leader" d="M186 66 L150 38"/><circle cx="150" cy="38" r="13"/><text x="150" y="38" dy="4.5" text-anchor="middle">1</text></g>
+<g class="cw-call" data-part="2" style="--i:2"><path class="cw-leader" d="M548 370 L600 370"/><circle cx="614" cy="370" r="13"/><text x="614" y="370" dy="4.5" text-anchor="middle">2</text></g>
+<g class="cw-call" data-part="3" style="--i:3"><path class="cw-leader" d="M482 284 L430 334"/><circle cx="430" cy="334" r="13"/><text x="430" y="334" dy="4.5" text-anchor="middle">3</text></g>
+<g class="cw-call" data-part="4" style="--i:4"><path class="cw-leader" d="M418 175 L418 38"/><circle cx="418" cy="38" r="13"/><text x="418" y="38" dy="4.5" text-anchor="middle">4</text></g>
+<g class="cw-call" data-part="5" style="--i:5"><path class="cw-leader" d="M300 81 L300 38"/><circle cx="300" cy="38" r="13"/><text x="300" y="38" dy="4.5" text-anchor="middle">5</text></g>
+</g>
+</svg>
+     </figure>
+     <p class="bp-detail" aria-live="polite"><span class="bp-hint">Tap a number to see what it does.</span></p>
+    </div>
+    <div class="build-copy">
+      <h3>What holds one of our fences up</h3>
+      <p class="build-lede">Nearly every fence failure we get called out to is the same failure, and it is never the pickets.</p>
+      <ol class="build-list">
+        <li data-part="1"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 1: Galvanized steel posts">1</button><strong>Galvanized steel posts</strong> Wood posts rot at the soil line, which is why old fences lean. Steel routinely outlasts two sets of pickets, and it&rsquo;s the best upgrade on a fence you plan to keep.</li>
+        <li data-part="2"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 2: At least 30 inches deep">2</button><strong>At least 30 inches deep</strong> Austin&rsquo;s clay swells and shrinks through the year and will heave a shallow post.</li>
+        <li data-part="3"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 3: Concrete crowned to shed water">3</button><strong>Concrete crowned to shed water</strong> A footing that dishes inward holds water against the post. Crowned, it doesn&rsquo;t.</li>
+        <li data-part="4"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 4: Galvanized ring-shank nails">4</button><strong>Galvanized ring-shank nails</strong> Cedar&rsquo;s tannins corrode the wrong fastener and bleed black streaks down a new fence.</li>
+        <li data-part="5"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 5: Three rails, not two">5</button><strong>Three rails, not two</strong> Two rails is builder-grade. Three keeps a 6-foot fence flat for far longer.</li>
+      </ol>
+      <a class="build-more" href="fences-austin.html">More on how we build fences</a>
+    </div>
+   </div>
+  </div>
+  <div class="bp-panel" id="bp-roof" role="tabpanel" aria-labelledby="bp-tab-roof" hidden>
+   <div class="build-grid">
+    <div>
+     <figure class="build-figure">
+<svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="rf-svg-title">
+<title id="rf-svg-title">Cutaway drawing of a shingle roof at the eave: roof decking, synthetic underlayment, drip edge, flashing around a vent pipe, soffit and ridge vents, and impact-rated shingles.</title>
+<defs><pattern id="rf-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" class="cw-gridline"/></pattern></defs>
+<rect x="0" y="20" width="720" height="420" fill="url(#rf-grid)"/>
+<g class="cw-fill"><path d="M96.0 336.0 L560.0 116.0 L557.4 110.6 L93.4 330.6 Z" fill="rgba(22,41,61,0.08)"/><path class="bp-flow" d="M113.4 366.1 L113.4 352.1 L180.2 333.7 L528.2 168.7 L560 75.0"/></g>
+<g class="cw-lines">
+<path pathLength="1" d="M104.6 354.1 L568.6 134.1"/>
+<path pathLength="1" class="cw-thin" d="M96.0 336.0 L560.0 116.0"/>
+<path pathLength="1" d="M93.4 330.6 L93.4 360.1"/>
+<path pathLength="1" d="M93.4 360.1 H158"/>
+<path pathLength="1" d="M158 324.7 V440 M174 317.1 V440"/>
+<path pathLength="1" d="M560 101 L712 173.7 M560 116 L712 188.7"/>
+<path pathLength="1" class="cw-thin" d="M158 364.7 H712"/>
+<path pathLength="1" class="cw-thin" d="M101.4 323.5 L98.9 318.0"/><path pathLength="1" class="cw-thin" d="M122.3 313.6 L119.7 308.1"/><path pathLength="1" class="cw-thin" d="M143.2 303.7 L140.6 298.2"/><path pathLength="1" class="cw-thin" d="M164.1 293.8 L161.5 288.3"/><path pathLength="1" class="cw-thin" d="M184.9 283.9 L182.4 278.4"/><path pathLength="1" class="cw-thin" d="M205.8 274.0 L203.3 268.5"/><path pathLength="1" class="cw-thin" d="M226.7 264.1 L224.1 258.6"/><path pathLength="1" class="cw-thin" d="M247.6 254.2 L245.0 248.7"/><path pathLength="1" class="cw-thin" d="M268.5 244.3 L265.9 238.8"/><path pathLength="1" class="cw-thin" d="M289.3 234.4 L286.8 228.9"/><path pathLength="1" class="cw-thin" d="M310.2 224.5 L307.7 219.0"/><path pathLength="1" class="cw-thin" d="M331.1 214.6 L328.5 209.1"/><path pathLength="1" class="cw-thin" d="M352.0 204.7 L349.4 199.2"/><path pathLength="1" class="cw-thin" d="M372.9 194.8 L370.3 189.3"/><path pathLength="1" class="cw-thin" d="M393.7 184.9 L391.2 179.4"/><path pathLength="1" class="cw-thin" d="M414.6 175.0 L412.1 169.5"/><path pathLength="1" class="cw-thin" d="M435.5 165.1 L432.9 159.6"/><path pathLength="1" class="cw-thin" d="M456.4 155.2 L453.8 149.7"/><path pathLength="1" class="cw-thin" d="M477.3 145.3 L474.7 139.8"/><path pathLength="1" class="cw-thin" d="M498.1 135.4 L495.6 129.9"/><path pathLength="1" class="cw-thin" d="M519.0 125.5 L516.5 120.0"/><path pathLength="1" class="cw-thin" d="M539.9 115.6 L537.3 110.1"/>
+<path pathLength="1" d="M89.6 322.4 L546.6 105.7"/>
+<path pathLength="1" d="M337.8 155.4 V263.1 M351.8 155.4 V263.1"/>
+</g>
+<g class="cw-parts"><path pathLength="1" class="cw-part" data-part="1" d="M108.6 326.7 L544.8 119.9"/><path pathLength="1" class="cw-part bp-thin" data-part="2" d="M106.5 322.2 L542.7 115.4"/><path pathLength="1" class="cw-part" data-part="3" d="M106.7 316.6 L89.1 321.5 L86.1 346.6"/><path pathLength="1" class="cw-part" data-part="4" d="M321.1 211.5 L367.5 189.5 M335.8 185.4 L335.8 200.5 M353.8 183.4 L353.8 200.5"/><path pathLength="1" class="cw-part" data-part="5" d="M526 117.0 L538 93.0 H582 L594 117.0"/><path pathLength="1" class="cw-part" data-part="5" d="M101 360.1 h8"/><path pathLength="1" class="cw-part" data-part="5" d="M115 360.1 h8"/><path pathLength="1" class="cw-part" data-part="5" d="M129 360.1 h8"/><path pathLength="1" class="cw-part" data-part="5" d="M143 360.1 h8"/><path pathLength="1" class="cw-part" data-part="6" d="M376.4 184.2 L506.3 122.6"/></g>
+<g class="cw-notes"><text x="184" y="420" class="cw-label">Wall</text>
+<text x="420" y="355" class="cw-label" text-anchor="middle">Attic</text>
+<text x="126" y="382" class="cw-label" text-anchor="middle">Soffit vent</text>
+<text x="560" y="65" class="cw-label" text-anchor="middle">Ridge vent</text>
+</g>
+<g class="cw-calls"><g class="cw-call" data-part="1" style="--i:1"><path class="cw-leader" d="M247.8 260.7 L236 330"/><circle cx="236" cy="330" r="13"/><text x="236" y="330" dy="4.5" text-anchor="middle">1</text></g><g class="cw-call" data-part="2" style="--i:2"><path class="cw-leader" d="M287.5 236.4 L312 150"/><circle cx="312" cy="150" r="13"/><text x="312" y="150" dy="4.5" text-anchor="middle">2</text></g><g class="cw-call" data-part="3" style="--i:3"><path class="cw-leader" d="M90.4 324.3 L60 300"/><circle cx="60" cy="300" r="13"/><text x="60" y="300" dy="4.5" text-anchor="middle">3</text></g><g class="cw-call" data-part="4" style="--i:4"><path class="cw-leader" d="M353.8 185.4 L390.7736826440001 141.4463124855273"/><circle cx="390.7736826440001" cy="141.4463124855273" r="13"/><text x="390.7736826440001" y="141.4463124855273" dy="4.5" text-anchor="middle">4</text></g><g class="cw-call" data-part="5" style="--i:5"><path class="cw-leader" d="M582.0 93.0 L630 52"/><circle cx="630" cy="52" r="13"/><text x="630" y="52" dy="4.5" text-anchor="middle">5</text></g><g class="cw-call" data-part="6" style="--i:6"><path class="cw-leader" d="M441.4 153.4 L481.35684032986666 97.43915415026427"/><circle cx="481.35684032986666" cy="97.43915415026427" r="13"/><text x="481.35684032986666" y="97.43915415026427" dy="4.5" text-anchor="middle">6</text></g></g>
+</svg>
+     </figure>
+     <p class="bp-detail" aria-live="polite"><span class="bp-hint">Tap a number to see what it does.</span></p>
+    </div>
+    <div class="build-copy">
+      <h3>What&rsquo;s under one of our roofs</h3>
+      <p class="build-lede">The parts that decide whether a roof leaks are the ones you never see from the street.</p>
+      <ol class="build-list">
+        <li data-part="1"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 1: Decking checked at tear-off">1</button><strong>Decking checked at tear-off</strong> Once the old roof is off, soft sheets get replaced. Ask for a written per-sheet price before tear-off, so there are no surprises.</li>
+        <li data-part="2"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 2: Synthetic underlayment, not felt">2</button><strong>Synthetic underlayment, not felt</strong> The second line of defense when wind drives rain under the shingles.</li>
+        <li data-part="3"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 3: Drip edge at the eaves">3</button><strong>Drip edge at the eaves</strong> It belongs in every roof scope. When an insurance scope leaves it out, it gets supplemented.</li>
+        <li data-part="4"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 4: New flashing at walls and vents">4</button><strong>New flashing at walls and vents</strong> Flashing is where roofs leak first. Old flashing comes off with the old roof.</li>
+        <li data-part="5"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 5: Air in at the eaves, out at the ridge">5</button><strong>Air in at the eaves, out at the ridge</strong> A poorly ventilated roof ages 25 to 40 percent faster and makes the house harder to cool.</li>
+        <li data-part="6"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 6: Class 4 impact-rated shingles">6</button><strong>Class 4 impact-rated shingles</strong> The highest rating on the UL 2218 hail test. Many insurers give a discount, so ask yours what it would be.</li>
+      </ol>
+      <a class="build-more" href="roofing-austin.html">More on how we do roofs</a>
+    </div>
+   </div>
+  </div>
+  <div class="bp-panel" id="bp-pergola" role="tabpanel" aria-labelledby="bp-tab-pergola" hidden>
+   <div class="build-grid">
+    <div>
+     <figure class="build-figure">
+<svg class="build-svg" viewBox="0 20 720 420" role="img" aria-labelledby="pg-svg-title">
+<title id="pg-svg-title">Cutaway drawing of a cedar pergola: cedar posts set in concrete footings below grade, a beam sized for the span, and rafters spaced for shade.</title>
+<defs>
+<pattern id="pg-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" class="cw-gridline"/></pattern>
+<pattern id="pg-clay" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><line x1="0" y1="7" x2="7" y2="7" class="cw-hatch"/></pattern>
+<pattern id="pg-conc" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" class="cw-dot"/><circle cx="9" cy="8" r=".8" class="cw-dot"/><circle cx="5" cy="10" r=".6" class="cw-dot"/></pattern>
+</defs>
+<rect x="0" y="20" width="720" height="420" fill="url(#pg-grid)"/>
+<g class="cw-fill">
+<rect x="0" y="330" width="720" height="110" fill="url(#pg-clay)"/>
+<path d="M182 330 V400 Q182 414 206 414 Q230 414 230 400 V330 Q206 318 182 330 Z" fill="#fff"/><path d="M182 330 V400 Q182 414 206 414 Q230 414 230 400 V330 Q206 318 182 330 Z" fill="url(#pg-conc)"/>
+<path d="M490 330 V400 Q490 414 514 414 Q538 414 538 400 V330 Q514 318 490 330 Z" fill="#fff"/><path d="M490 330 V400 Q490 414 514 414 Q538 414 538 400 V330 Q514 318 490 330 Z" fill="url(#pg-conc)"/>
+</g>
+<g class="cw-lines">
+<path pathLength="1" d="M0 330 H180 M232 330 H488 M540 330 H720"/>
+<path pathLength="1" d="M182 330 V400 Q182 414 206 414 Q230 414 230 400 V330"/><path pathLength="1" d="M490 330 V400 Q490 414 514 414 Q538 414 538 400 V330"/>
+<path pathLength="1" d="M198.0 148 V400 H214.0 V148"/><path pathLength="1" d="M506.0 148 V400 H522.0 V148"/>
+<path pathLength="1" d="M132 118 H600 L590 148 H142 Z"/><path pathLength="1" d="M150 92 h6 V118 h-6 Z"/><path pathLength="1" d="M188 92 h6 V118 h-6 Z"/><path pathLength="1" d="M226 92 h6 V118 h-6 Z"/><path pathLength="1" d="M264 92 h6 V118 h-6 Z"/><path pathLength="1" d="M302 92 h6 V118 h-6 Z"/><path pathLength="1" d="M340 92 h6 V118 h-6 Z"/><path pathLength="1" d="M378 92 h6 V118 h-6 Z"/><path pathLength="1" d="M416 92 h6 V118 h-6 Z"/><path pathLength="1" d="M454 92 h6 V118 h-6 Z"/><path pathLength="1" d="M492 92 h6 V118 h-6 Z"/><path pathLength="1" d="M530 92 h6 V118 h-6 Z"/><path pathLength="1" d="M568 92 h6 V118 h-6 Z"/><path pathLength="1" d="M128 84 H604 V92 H128 Z"/>
+</g>
+<g class="cw-parts">
+<path pathLength="1" class="cw-part" data-part="1" d="M506.0 148 V400 H522.0 V148 Z"/>
+<path pathLength="1" class="cw-part" data-part="2" d="M182 330 V400 Q182 414 206 414 Q230 414 230 400 V330"/>
+<path pathLength="1" class="cw-part" data-part="2" d="M180 330 Q206 318 232 330"/>
+<path pathLength="1" class="cw-part" data-part="3" d="M214.0 162 H506.0 M214.0 156 v12 M506.0 156 v12"/>
+<path pathLength="1" class="cw-part" data-part="4" d="M153 94 V116 M191 94 V116 M229 94 V116 M267 94 V116 M305 94 V116 M343 94 V116 M381 94 V116 M419 94 V116 M457 94 V116 M495 94 V116 M533 94 V116 M571 94 V116 "/>
+</g>
+<g class="cw-notes">
+<text x="360.0" y="182" class="cw-label" text-anchor="middle">Span</text>
+<text x="704" y="322" class="cw-label" text-anchor="end">Grade</text>
+<text x="300" y="394" class="cw-label cw-em">Clay and caliche</text>
+</g>
+<g class="cw-calls">
+<g class="cw-call" data-part="1" style="--i:1"><path class="cw-leader" d="M522.0 240 L590 240"/><circle cx="604" cy="240" r="13"/><text x="604" y="240" dy="4.5" text-anchor="middle">1</text></g>
+<g class="cw-call" data-part="2" style="--i:2"><path class="cw-leader" d="M182 370 L120 370"/><circle cx="106" cy="370" r="13"/><text x="106" y="370" dy="4.5" text-anchor="middle">2</text></g>
+<g class="cw-call" data-part="3" style="--i:3"><path class="cw-leader" d="M420 162 L420 210"/><circle cx="420" cy="222" r="13"/><text x="420" y="222" dy="4.5" text-anchor="middle">3</text></g>
+<g class="cw-call" data-part="4" style="--i:4"><path class="cw-leader" d="M381 92 L381 46"/><circle cx="381" cy="40" r="13"/><text x="381" y="40" dy="4.5" text-anchor="middle">4</text></g>
+</g>
+</svg>
+     </figure>
+     <p class="bp-detail" aria-live="polite"><span class="bp-hint">Tap a number to see what it does.</span></p>
+    </div>
+    <div class="build-copy">
+      <h3>What holds one of our pergolas up</h3>
+      <p class="build-lede">Beam size, post depth and hardware are the parts nobody sees, and the parts that fail first.</p>
+      <ol class="build-list">
+        <li data-part="1"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 1: Western red cedar">1</button><strong>Western red cedar</strong> Naturally rot and insect resistant, takes stain well, and holds its shape through our wet-dry swings better than pine.</li>
+        <li data-part="2"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 2: Posts in concrete footings">2</button><strong>Posts in concrete footings</strong> Dug to depth, set plumb and braced, not bolted to surface brackets.</li>
+        <li data-part="3"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 3: Beams sized for the span">3</button><strong>Beams sized for the span</strong> So they carry the rafters, and a roof later if you want one, without sagging.</li>
+        <li data-part="4"><button type="button" class="bp-num" aria-pressed="false" aria-label="Show part 4: Rafters set for your sun">4</button><strong>Rafters set for your sun</strong> How much shade you get depends on rafter depth, spacing and which way they run relative to your sun.</li>
+      </ol>
+      <a class="build-more" href="pergolas-austin.html">More on how we build pergolas</a>
+    </div>
+   </div>
+  </div>
+   </div>
   </div>
 </section>
 
@@ -4646,16 +4729,5 @@ async function submitPopupQuote(e) {
 </script>
 
 
-<script>
-/* How-we-build cutaway: hovering a line of the list lights up its spot. */
-(function () {
-  var fig = document.getElementById('build-figure');
-  if (!fig) return;
-  document.querySelectorAll('.build-list li').forEach(function (li) {
-    li.addEventListener('mouseenter', function () { fig.setAttribute('data-active', li.getAttribute('data-part')); });
-    li.addEventListener('mouseleave', function () { fig.removeAttribute('data-active'); });
-  });
-})();
-</script>
 </body>
 </html>
