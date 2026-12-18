@@ -30,7 +30,7 @@ competing with it.
 |---|------|---------------|-----|
 | 1 | blog-trex-vs-timbertech-vs-fiberon.html | trex vs timbertech, fiberon vs trex, best composite decking texas | Comparison format ranks for competitors; "fiberon" 5.4K/mo |
 | 2 | blog-deck-repair-cost-austin.html | deck repair cost, deck repair austin | Repair guides rank fast here (siding repair hit 5.5 in week one) |
-| 3 | blog-deck-design-ideas-austin.html | deck design austin, austin deck design, deck design austin tx | About 90 impressions in 90 days at 33 to 44 with no page; link to the homepage Design Builder (/#designer) |
+| 3 | blog-deck-design-ideas-austin.html | deck design austin, austin deck design, deck design austin tx | About 90 impressions in 90 days at 33 to 44 with no page; link to the Project Designer (/project-designer.html?service=deck) |
 | 4 | blog-hardie-vs-lp-smartside.html | hardie vs lp smartside, fiber cement vs engineered wood siding | Comparison format; complements the Hardie cost guide |
 | 5 | blog-impact-resistant-shingles-texas.html | class 4 shingles texas, impact resistant roof insurance discount | Storm/hail cluster already ranks 12 to 20 |
 | 6 | blog-metal-vs-shingle-roof-austin.html | metal roof vs shingles texas | Pairs with the roof replacement cost guide |
@@ -215,6 +215,9 @@ Before writing the file, ASSERT all of these, and stop if any fail:
   once. Without `ui.js` the quote form still works but shows no error
   messages.)
 - The file ends with `</html>`.
+- If you change any price in the deck, cedar fence or concrete patio cost
+  guide, change the same number in `estimator.js`, which copies those rates
+  for the interactive estimator. If they differ, the site contradicts itself.
 
 The page needs:
 - `<title>` 45 to 60 characters, the main search phrase near the front. For

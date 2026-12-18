@@ -6,7 +6,7 @@ Static HTML / CSS / JS — no build step, no dependencies. Drop into any static 
 
 ## ⭐ One thing to set up: the Designer email
 
-The Design Builder collects all the visitor's selections, contact info, **and any photos they upload**, then emails everything (with attachments) to John. To make that work, you need a free Web3Forms access key. It takes about 60 seconds.
+The Project Designer (`project-designer.html`) collects all the visitor's selections, contact info, **and any photos they upload**, then emails everything (with attachments) to John. To make that work, you need a free Web3Forms access key. It takes about 60 seconds.
 
 ### Setup
 
@@ -14,7 +14,7 @@ The Design Builder collects all the visitor's selections, contact info, **and an
 2. Enter John's email: `jbconstructionatx@gmail.com`
 3. Click **Create Access Key**. Web3Forms will email John a link to confirm the address. Click it.
 4. Copy the access key (looks like `a1b2c3d4-e5f6-7890-abcd-1234567890ef`).
-5. Open `index.html` in any text editor. Search for `WEB3FORMS_ACCESS_KEY` (it's near the top of the `<script>`). Paste the key between the quotes:
+5. Open `project-designer.html` in any text editor. Search for `WEB3FORMS_ACCESS_KEY` (it's near the top of the `<script>`). Paste the key between the quotes:
 
    ```js
    const WEB3FORMS_ACCESS_KEY = 'a1b2c3d4-e5f6-7890-abcd-1234567890ef';
@@ -87,7 +87,9 @@ Every reference in those files points directly at the filename (no `images/` pre
 
 ```
 .
-├── index.html                              # Home (hero + designer + reviews + gallery + about)
+├── index.html                              # Home (hero, reviews, gallery, deck cutaway, map, cost estimator, FAQ)
+├── project-designer.html                   # Project Designer (moved off the homepage; old /#designer links forward here)
+├── estimator.js                            # Ballpark cost estimator (homepage, deck/fence/patio pages and guides)
 ├── blog.html                               # Resources / blog index
 ├── blog-deck-cost-austin.html              # SEO post: Austin deck pricing
 ├── blog-storm-damage-roof-austin.html      # SEO post: storm-damage roof guide
@@ -111,6 +113,9 @@ Every reference in those files points directly at the filename (no `images/` pre
 
 ## What's in the Designer
 
+It lives on its own page, `project-designer.html`. Old links to `/#designer` or `/#designer-card` forward there automatically (a small script at the top of `index.html`). To open it on one project, link to `project-designer.html?service=deck` (or `fence`, `roof`, `siding`, `pergola`, `hardscape`).
+
+
 - 7-step flow: project → lifestyle (for outdoor projects) → size → 3 question steps → contact + photos
 - Live SVG preview that looks like an architectural rendering (wood grain, shadows, hill country, lighting)
 - "Mood Board" for saving designs locally and submitting them all at once
@@ -126,3 +131,7 @@ Three SEO + conversion-focused posts targeting high-intent Austin keywords:
 - **Best privacy fence for Austin backyards (cedar vs. PT)**
 
 Each post has internal CTAs that link straight back to the Designer.
+
+## The cost estimator
+
+`estimator.js` builds the "What will it cost?" tool wherever a page has `<div data-jb-estimator></div>` (add `data-projects="deck"`, `fence` or `patio` to show one project). Its prices are copied from the deck, cedar fence and concrete patio cost guides, including their small-job and large-job rules. **When you change prices in one of those guides, change them in `estimator.js` too**, or the tool and the guide will disagree. When a visitor clicks "Get my free quote", it picks the project in the quote form and puts the ballpark in the notes box, so John sees what they priced.
