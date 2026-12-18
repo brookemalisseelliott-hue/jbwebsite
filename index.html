@@ -2786,7 +2786,9 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   .hero-shots-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
   .hero-shots-row img { width: 100%; height: 76px; object-fit: cover; border-radius: 8px; display: block; border: 2px solid rgba(255,255,255,0.25); transition: transform .2s, border-color .2s; }
   .hero-shots:hover .hero-shots-row img { border-color: rgba(255,255,255,0.6); }
-  .hero-shots-label { display: inline-block; margin-top: 10px; color: #fff; font-weight: 700; font-size: 14px; border-bottom: 1px dashed rgba(255,255,255,0.4); }
+  .hero-shots-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 10px; max-width: 520px; }
+  .hero-shots-label { display: inline-block; color: #fff; font-weight: 700; font-size: 14px; white-space: nowrap; text-decoration: none; border-bottom: 1px dashed rgba(255,255,255,0.4); transition: border-color .2s; }
+  .hero-shots-label:hover { border-bottom-color: #fff; }
   @media (max-width: 760px) {
     .hero-proof { gap: 10px; margin-bottom: 18px; }
     .hero-proof-nd img, .hero-proof-g { height: 50px; }
@@ -2982,10 +2984,13 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
         </a>
         <span class="hero-phone-sub">Available anytime, day or night.</span>
       </div>
-      <a href="#work" class="hero-shots" onclick="if(window.jbTrack)jbTrack('hero_see_work_click');">
+      <a href="#work" class="hero-shots" tabindex="-1" aria-hidden="true" onclick="if(window.jbTrack)jbTrack('hero_see_work_click');">
         <span class="hero-shots-row"><img src="new-pergola-pavilion-golden-640.webp" alt="Cedar pavilion built by JB Contracting ATX" width="640" height="533" loading="lazy" decoding="async"><img src="gallery-fence-stained-640.webp" alt="Horizontal cedar fence built by JB Contracting ATX" width="640" height="494" loading="lazy" decoding="async"><img src="new-deck-covered-hillcountry-640.webp" alt="Covered deck built by JB Contracting ATX" width="640" height="484" loading="lazy" decoding="async"><img src="new-pavilion-cedar-metal-roof-poolside-640.webp" alt="Poolside pavilion built by JB Contracting ATX" width="640" height="480" loading="lazy" decoding="async"></span>
-        <span class="hero-shots-label">See our recent work</span>
       </a>
+      <div class="hero-shots-links">
+        <a href="#work" class="hero-shots-label" onclick="if(window.jbTrack)jbTrack('hero_see_work_click');">See our recent work</a>
+        <a href="#about" class="hero-shots-label" onclick="if(window.jbTrack)jbTrack('hero_meet_john_click');">Meet John, the owner</a>
+      </div>
     </div>
     <aside class="hero-visual">
       <form class="hero-quote-form" id="hero-quote-form" onsubmit="return submitHeroQuote(event)" novalidate>
