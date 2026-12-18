@@ -102,6 +102,8 @@
     '.est-row input:checked~.est-row-val{color:var(--est-ink);font-weight:600}',
     '.est-note{font-size:14px;line-height:1.55;color:var(--est-soft);margin:0 0 22px;max-width:36em}',
     '.est-note a{color:var(--est-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}',
+    '.est-budget{font-size:15px;line-height:1.55;color:var(--est-ink);margin:0 0 22px;max-width:36em;padding:14px 16px;background:rgba(201,162,39,0.10);border-radius:10px}',
+    '.est-budget strong{font-weight:700}',
     '.est-ctas{display:flex;flex-wrap:wrap;gap:12px}',
     '.est-ctas .btn{white-space:nowrap}',
     '.est-plan{margin:0;background:var(--paper,#f7f6f3);border:1px solid var(--est-line);border-radius:16px;padding:20px 20px 14px;position:sticky;top:110px}',
@@ -126,7 +128,6 @@
   ].join('\n');
 
   function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
-  function pair(r) { return '<span>' + money(r[0]) + '</span> to <span>' + money(r[1]) + '</span>'; }
   function round100(n) { return Math.round(n / 100) * 100; }
   function range(p, m, size) {
     var a = (p.adjust && p.adjust(size)) || { lo: 1, hi: 1 };
@@ -208,10 +209,11 @@
         '<div class="est-main">' + tabs +
           '<div class="est-size"><div class="est-size-top"><label for="' + uid + '-s"></label><output for="' + uid + '-s"></output></div>' +
             '<input type="range" id="' + uid + '-s"><div class="est-ends" aria-hidden="true"><span></span><span></span></div></div>' +
-          '<p class="est-total" aria-hidden="true"></p><p class="est-total-sub" aria-hidden="true"></p><p class="est-adj" hidden></p>' +
+          '<p class="est-total" aria-hidden="true"><span></span> to <span></span></p><p class="est-total-sub" aria-hidden="true"></p><p class="est-adj" hidden></p>' +
           '<p class="est-sr" aria-live="polite"></p>' +
           '<fieldset class="est-rows"><legend class="est-sr">Material</legend></fieldset>' +
           '<p class="est-note"></p>' +
+          '<p class="est-budget"><strong>Over your budget?</strong> Call John anyway. He&rsquo;s helped plenty of families land on a version that fits, like a smaller size or a different material. And if the cheaper option is right for your yard, he&rsquo;ll tell you.</p>' +
           '<div class="est-ctas"><a class="btn btn-primary est-go" href="' + quoteHref + '">Get my free quote</a><a class="btn btn-outline-navy est-plan-link" href="/project-designer.html">Plan it in detail</a></div>' +
         '</div>' +
         '<figure class="est-plan"><div class="est-svg"></div><figcaption></figcaption></figure>' +
@@ -219,20 +221,26 @@
 
     var q = function (sel) { return root.querySelector(sel); };
     var slider = q('input[type=range]'), out = q('output'), lab = q('.est-size label');
-    var total = q('.est-total'), sub = q('.est-total-sub'), live = q('[aria-live]');
+    var total = q('.est-total'), tA = total.children[0], tB = total.children[1], sub = q('.est-total-sub'), live = q('[aria-live]');
     var adj = q('.est-adj'), rows = q('.est-rows'), note = q('.est-note'), svg = q('.est-svg'), cap = q('figcaption');
     var shown = null, anim = 0, rowEls = [], lastSvg = '';
+
+    function setPair(r) {
+      var a = money(r[0]), b = money(r[1]);
+      if (tA.textContent !== a) tA.textContent = a;
+      if (tB.textContent !== b) tB.textContent = b;
+    }
 
     function cur() { var p = PROJECTS[st.p]; return { p: p, size: st.size[st.p], m: p.materials.filter(function (m) { return m.id === st.mat[st.p]; })[0] }; }
 
     function drawTotal(target) {
       cancelAnimationFrame(anim);
-      if (reduce || !shown) { shown = target; total.innerHTML = pair(target); return; }
+      if (reduce || !shown) { shown = target; setPair(target); return; }
       var from = shown.slice(), t0 = performance.now();
       (function step(t) {
-        var k = Math.min(1, (t - t0) / 260), e = 1 - Math.pow(1 - k, 3);
+        var k = Math.min(1, (t - t0) / 200), e = 1 - Math.pow(1 - k, 3);
         shown = [from[0] + (target[0] - from[0]) * e, from[1] + (target[1] - from[1]) * e];
-        total.innerHTML = pair([round100(shown[0]), round100(shown[1])]);
+        setPair([round100(shown[0]), round100(shown[1])]);
         if (k < 1) anim = requestAnimationFrame(step); else shown = target;
       })(t0);
     }
@@ -272,7 +280,7 @@
         row.val.textContent = money(r[0]) + ' to ' + money(r[1]);
       });
       var r = range(p, c.m, size);
-      if (full === 'drag') { cancelAnimationFrame(anim); shown = r; total.innerHTML = pair(r); } else drawTotal(r);
+      if (full === 'drag') { cancelAnimationFrame(anim); shown = r; setPair(r); } else drawTotal(r);
       var shape = 'about ' + size + ' sq ft (' + dims(size).join(' x ') + ' ft)';
       out.innerHTML = '<b>' + size + '</b> ' + p.unit;
       slider.setAttribute('aria-valuetext', size + ' ' + p.unitLong);

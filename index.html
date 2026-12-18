@@ -314,6 +314,22 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
         "@type": "Answer",
         "text": "Call or text us anytime and John gets back to you the same day. You can request a quote through the Project Designer on our site, by texting photos of your space to (512) 587-3914, or by calling directly."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a deck cost in Austin in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Installed, a deck in the Austin area runs about $30 to $45 per square foot in pressure-treated pine, $50 to $75 in cedar, and $60 to $100 in composite or PVC. A 300 sq ft deck comes to about $9,000 to $13,500 in pine, $15,000 to $22,500 in cedar, or $18,000 to $30,000 in composite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the price is more than my budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call me anyway. I've helped plenty of families land on a version that fits, like a smaller size or a different material. And if the cheaper option is the right one for your yard, I'll tell you. (John Bernard, owner)"
+      }
     }
   ]
 }
@@ -2602,6 +2618,8 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
     margin-left: auto; margin-right: auto;
     opacity: 0.92;
   }
+  .final-cta p.final-cta-sign { margin: -14px auto 34px; font-family: 'Bitter', Georgia, serif; font-style: italic; font-size: 19px; opacity: 1; }
+  .final-cta-sign span { display: block; margin-top: 4px; font-family: 'Archivo', system-ui, sans-serif; font-style: normal; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; color: var(--fog); }
   .final-cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
   /* ===== FOOTER ===== */
@@ -2953,7 +2971,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
         <span class="hero-h1-pre">Austin Contractor</span>
         <span class="hero-h1-main">Decks, Roofing, Fences &amp; <em>Outdoor Living</em></span>
       </h1>
-      <p class="hero-sub"><strong>JB Contracting ATX</strong> is family-owned and builds across greater Austin. John walks your project himself and writes you a free, line-itemed quote.</p>
+      <p class="hero-sub">Hi, I&rsquo;m John. My wife Brooke and I run <strong>JB Contracting ATX</strong>, a family business building across greater Austin. I&rsquo;ll come walk your project myself and write you a free, line-itemed quote.</p>
       <div class="hero-phone-block">
         <span class="hero-phone-eyebrow">Call or text</span>
         <a href="tel:5125873914" class="hero-phone-link" aria-label="(512) 587-3914, call JB Contracting ATX">
@@ -2971,8 +2989,8 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
     </div>
     <aside class="hero-visual">
       <form class="hero-quote-form" id="hero-quote-form" onsubmit="return submitHeroQuote(event)" novalidate>
-        <h2 class="hero-form-title">Request a free estimate</h2>
-        <p class="hero-form-sub">Tell us about your project. John calls or texts back the same day.</p>
+        <h2 class="hero-form-title">Tell me about your project</h2>
+        <p class="hero-form-sub">Free estimate. I&rsquo;ll call or text you back the same day.</p>
 
         <!-- Web3Forms config -->
         <input type="hidden" name="access_key" value="61415131-1581-4830-b93f-e25d8a13724e">
@@ -3045,8 +3063,8 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
 
         <div class="hero-form-success" id="hero-form-success" hidden>
           <div class="hero-form-success-icon" aria-hidden="true">✓</div>
-          <h3>Got it, John has your details.</h3>
-          <p>You'll hear back today. If it's urgent, call <a href="tel:5125873914"><strong>(512) 587-3914</strong></a>.</p>
+          <h3>Thank you! I&rsquo;ve got your details.</h3>
+          <p>I&rsquo;ll call or text you today. If it can&rsquo;t wait, call me at <a href="tel:5125873914"><strong>(512) 587-3914</strong></a>. John</p>
         </div>
       </form>
     </aside>
@@ -3121,7 +3139,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   <div class="container reveal">
     <div class="section-header left">
       <h2>Recent jobs around Austin</h2>
-      <p>Decks, fences, pergolas, roofs and more, across Travis, Hays and Williamson counties.</p>
+      <p>Backyards we&rsquo;ve been lucky to build for families across Travis, Hays and Williamson counties.</p>
     </div>
     <div class="gallery-filter-bar">
       <label for="gallery-filter">Filter by:</label>
@@ -3679,7 +3697,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
 <section class="reviews" id="reviews">
   <div class="container reveal">
     <div class="section-header left">
-      <h2>What customers wrote on Google</h2>
+      <h2>What families wrote about us on Google</h2>
       <p>A 5.0 average across 25 reviews so far. <a href="https://share.google/FJ3Q5fyQ3lhUheeQw" target="_blank" rel="noopener" class="reviews-all">Read every one on Google</a></p>
       <p class="reviews-leave"><a href="https://search.google.com/local/writereview?placeid=ChIJrzk4pjHlsAERx4JqXwjqsIE" target="_blank" rel="noopener" onclick="if(window.jbTrack)jbTrack('review_link_click')" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">Worked with us? Leave a Google review</a></p>
     </div>
@@ -3789,7 +3807,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   <div class="container reveal">
     <div class="section-header">
       <h2>Questions people ask before hiring us</h2>
-      <p>If yours isn't here, just call or text. John answers the phone.</p>
+      <p>If yours isn&rsquo;t here, just call or text me. I answer my own phone. John</p>
     </div>
     <div class="faq-list">
         <details class="faq-item">
@@ -3828,6 +3846,18 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
             <p>Call or text us anytime and John gets back to you the same day. You can request a quote through the <a href="project-designer.html">Project Designer</a>, by texting photos of your space to (512) 587-3914, or by calling directly.</p>
           </div>
         </details>
+        <details class="faq-item">
+          <summary>How much does a deck cost in Austin in 2026?</summary>
+          <div class="faq-answer">
+            <p>Installed, a deck in the Austin area runs about $30 to $45 per square foot in pressure-treated pine, $50 to $75 in cedar, and $60 to $100 in composite or PVC. A 300 sq ft deck comes to about $9,000 to $13,500 in pine, $15,000 to $22,500 in cedar, or $18,000 to $30,000 in composite. Try your own size in the <a href="#estimate">estimator</a>, or read the <a href="blog-deck-cost-austin.html">deck cost guide</a>.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>What if the price is more than my budget?</summary>
+          <div class="faq-answer">
+            <p>Call me anyway. I&rsquo;ve helped plenty of families land on a version that fits, like a smaller size or a different material. And if the cheaper option is the right one for your yard, I&rsquo;ll tell you. John</p>
+          </div>
+        </details>
     </div>
     <p class="faq-footnote">Still deciding? <a href="austin-outdoor-living-cost-guide.html">Read the full Austin outdoor living cost guide</a></p>
   </div>
@@ -3839,7 +3869,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   <div class="container reveal">
     <div class="section-header left">
       <h2 id="est-title">What will it cost?</h2>
-      <p>Pick a project, drag the size, and see the installed price range from our 2026 cost guides. Tap a material to compare. When it looks about right, send it to John and he&rsquo;ll come measure.</p>
+      <p>Pick a project and drag the size to see the installed price range from our 2026 cost guides. Tap a material to compare. If it looks about right, send it my way and I&rsquo;ll come measure.</p>
     </div>
     <div data-jb-estimator data-projects="deck,fence,patio"></div>
   </div>
@@ -3848,8 +3878,9 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
 <!-- FINAL CTA -->
 <section class="final-cta" id="contact">
   <div class="container reveal">
-    <h2>Tell John what you&rsquo;re planning</h2>
-    <p>Call or text (512) 587-3914, or use the form at the top of the page. He&rsquo;ll come measure, and the written quote is free. Every job is backed by our written warranty.</p>
+    <h2>Tell me what you&rsquo;re planning</h2>
+    <p>Call or text me at (512) 587-3914, or use the form at the top of the page. I&rsquo;ll come measure, and the written quote is free. Every job is backed by our written warranty.</p>
+    <p class="final-cta-sign">Thanks for stopping by.<span>John &amp; Brooke Bernard</span></p>
     <div class="final-cta-buttons">
       <a href="project-designer.html" class="btn btn-primary btn-large">Design My Project</a>
       <a href="tel:5125873914" class="btn btn-outline btn-large">Call (512) 587-3914</a>
@@ -3861,7 +3892,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   <div class="footer-inner">
     <div class="footer-brand">
       <img src="jb-logo.png" alt="JB Contracting ATX" style="height: 78px; width: auto; margin-bottom: 18px; filter: brightness(0) invert(1);" width="300" height="189">
-      <p>Family-owned Austin contractor. Owner John Bernard walks every estimate himself.</p>
+      <p>A family business in Austin: John, Brooke and our crew. John walks every estimate himself.</p>
       <div class="social-row">
         <a href="https://www.facebook.com/profile.php?id=61581850651194" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -3927,7 +3958,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   </div>
   <div class="footer-bottom">
     <div>© 2026 JB Contracting ATX · Licensed & Insured · <a href="privacy.html" style="color: rgba(255,255,255,0.85); text-decoration: underline; text-underline-offset: 2px;">Privacy Policy</a></div>
-    <div>Built with care in Austin, Texas</div>
+    <div>Built with care by a family in Austin, Texas</div>
   </div>
 </footer>
 
@@ -4453,7 +4484,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     <form id="jb-popup-form" class="jb-popup-form" onsubmit="return submitPopupQuote(event)" novalidate>
       <span class="jb-popup-eyebrow">Now booking winter and spring builds</span>
       <h2 id="jb-popup-title">Got a project in mind?</h2>
-      <p class="jb-popup-sub">Tell us a little about it and we'll come walk the project, measure everything, and write up a line-itemed quote. Free, no obligation.</p>
+      <p class="jb-popup-sub">Tell me a little about it and I&rsquo;ll come walk the project, measure everything, and write up a line-itemed quote. Free, no obligation. John</p>
 
       <input type="hidden" name="access_key" value="61415131-1581-4830-b93f-e25d8a13724e">
       <input type="hidden" name="subject" value="New Popup Quote Request">
