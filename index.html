@@ -3674,6 +3674,42 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   </div>
 </section>
 
+<!-- WHERE WE BUILD: towns placed by their real latitude and longitude
+     (equirectangular, scaled for 30.3 N), rings at 10, 20 and 30 miles from
+     downtown Austin, I-35 traced through its towns. Pins ripple out from
+     Austin by distance when the section scrolls into view. -->
+<section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="container areas-grid reveal">
+    <div class="areas-copy">
+      <h2 id="areas-title">Austin and the towns around it</h2>
+      <p>Family-owned and based in Austin. We build across Travis, Hays and Williamson counties, and every pin on this map is a town we work in. Tap one to see what we do there.</p>
+      <p class="areas-ask">Don&rsquo;t see yours? <a href="tel:5125873914">Call or text (512) 587-3914</a> and ask.</p>
+    </div>
+    <div class="areas-map">
+      <svg class="am-svg" viewBox="0 0 600 695" aria-hidden="true" focusable="false">
+          <circle class="am-ring" cx="351.5" cy="394.5" r="129.1" style="--i:0"/><circle class="am-ring" cx="351.5" cy="394.5" r="258.2" style="--i:1"/><circle class="am-ring" cx="351.5" cy="394.5" r="387.4" style="--i:2"/>
+          <text class="am-ringlabel" x="351.5" y="258.4" text-anchor="middle">10 mi</text><text class="am-ringlabel" x="351.5" y="129.3" text-anchor="middle">20 mi</text><text class="am-ringlabel" x="351.5" y="0.1" text-anchor="middle">30 mi</text>
+          <path class="am-road" d="M413.8 0.0 L409.2 68.6 L397.7 178.2 L388.5 276.2 L375.4 338.6 L357.7 392.0 L340.8 436.6 L315.4 490.0 L288.5 561.3 L260.0 641.5 L240.0 694.9"/>
+          <text class="am-roadlabel" x="365.5" y="282.5">I-35</text>
+        </svg>
+      <span class="am-home" style="--x:58.58%;--y:56.76%"><span class="am-home-label">Austin</span></span>
+      <ul class="am-towns" aria-label="Towns we build in">
+          <li class="am-town am-right" style="--x:67.05%;--y:9.83%;--d:25.6"><a href="georgetown-contractor.html">Georgetown</a></li>
+          <li class="am-town am-left" style="--x:44.47%;--y:16.82%;--d:22.5"><a href="leander-contractor.html">Leander</a></li>
+          <li class="am-town am-left" style="--x:48.68%;--y:26.25%;--d:17.1"><a href="cedar-park-contractor.html">Cedar Park</a></li>
+          <li class="am-town am-right" style="--x:66.81%;--y:25.86%;--d:17.1"><a href="round-rock-contractor.html">Round Rock</a></li>
+          <li class="am-town am-right" style="--x:74.36%;--y:34.69%;--d:14.0"><a href="pflugerville-contractor.html">Pflugerville</a></li>
+          <li class="am-town am-left" style="--x:28.24%;--y:44.38%;--d:15.6"><a href="lakeway-contractor.html">Lakeway</a></li>
+          <li class="am-town am-right" style="--x:53.85%;--y:64.1%;--d:4.5"><a href="south-austin-contractor.html">South Austin</a></li>
+          <li class="am-town am-below" style="--x:14.53%;--y:66.63%;--d:21.1"><a href="dripping-springs-contractor.html">Dripping Springs</a></li>
+          <li class="am-town am-right" style="--x:47.04%;--y:72.9%;--d:10.2"><a href="manchaca-contractor.html">Manchaca</a></li>
+          <li class="am-town am-right" style="--x:46.12%;--y:80.09%;--d:13.8"><a href="buda-contractor.html">Buda</a></li>
+          <li class="am-town am-right" style="--x:41.38%;--y:92.41%;--d:20.8"><a href="kyle-contractor.html">Kyle</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="why" id="about">
   <span id="why" aria-hidden="true"></span>
   <img class="why-photo" src="about-john-brooke.jpg" alt="John Bernard, owner of JB Contracting ATX, with his wife Brooke" loading="lazy" decoding="async" width="1600" height="1069">
@@ -3762,42 +3798,6 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
           <div class="review-project">Roof</div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHERE WE BUILD: towns placed by their real latitude and longitude
-     (equirectangular, scaled for 30.3 N), rings at 10, 20 and 30 miles from
-     downtown Austin, I-35 traced through its towns. Pins ripple out from
-     Austin by distance when the section scrolls into view. -->
-<section class="areas" id="areas" aria-labelledby="areas-title">
-  <div class="container areas-grid reveal">
-    <div class="areas-copy">
-      <h2 id="areas-title">Austin and the towns around it</h2>
-      <p>Family-owned and based in Austin. We build across Travis, Hays and Williamson counties, and every pin on this map is a town we work in. Tap one to see what we do there.</p>
-      <p class="areas-ask">Don&rsquo;t see yours? <a href="tel:5125873914">Call or text (512) 587-3914</a> and ask.</p>
-    </div>
-    <div class="areas-map">
-      <svg class="am-svg" viewBox="0 0 600 695" aria-hidden="true" focusable="false">
-          <circle class="am-ring" cx="351.5" cy="394.5" r="129.1" style="--i:0"/><circle class="am-ring" cx="351.5" cy="394.5" r="258.2" style="--i:1"/><circle class="am-ring" cx="351.5" cy="394.5" r="387.4" style="--i:2"/>
-          <text class="am-ringlabel" x="351.5" y="258.4" text-anchor="middle">10 mi</text><text class="am-ringlabel" x="351.5" y="129.3" text-anchor="middle">20 mi</text><text class="am-ringlabel" x="351.5" y="0.1" text-anchor="middle">30 mi</text>
-          <path class="am-road" d="M413.8 0.0 L409.2 68.6 L397.7 178.2 L388.5 276.2 L375.4 338.6 L357.7 392.0 L340.8 436.6 L315.4 490.0 L288.5 561.3 L260.0 641.5 L240.0 694.9"/>
-          <text class="am-roadlabel" x="365.5" y="282.5">I-35</text>
-        </svg>
-      <span class="am-home" style="--x:58.58%;--y:56.76%"><span class="am-home-label">Austin</span></span>
-      <ul class="am-towns" aria-label="Towns we build in">
-          <li class="am-town am-right" style="--x:67.05%;--y:9.83%;--d:25.6"><a href="georgetown-contractor.html">Georgetown</a></li>
-          <li class="am-town am-left" style="--x:44.47%;--y:16.82%;--d:22.5"><a href="leander-contractor.html">Leander</a></li>
-          <li class="am-town am-left" style="--x:48.68%;--y:26.25%;--d:17.1"><a href="cedar-park-contractor.html">Cedar Park</a></li>
-          <li class="am-town am-right" style="--x:66.81%;--y:25.86%;--d:17.1"><a href="round-rock-contractor.html">Round Rock</a></li>
-          <li class="am-town am-right" style="--x:74.36%;--y:34.69%;--d:14.0"><a href="pflugerville-contractor.html">Pflugerville</a></li>
-          <li class="am-town am-left" style="--x:28.24%;--y:44.38%;--d:15.6"><a href="lakeway-contractor.html">Lakeway</a></li>
-          <li class="am-town am-right" style="--x:53.85%;--y:64.1%;--d:4.5"><a href="south-austin-contractor.html">South Austin</a></li>
-          <li class="am-town am-below" style="--x:14.53%;--y:66.63%;--d:21.1"><a href="dripping-springs-contractor.html">Dripping Springs</a></li>
-          <li class="am-town am-right" style="--x:47.04%;--y:72.9%;--d:10.2"><a href="manchaca-contractor.html">Manchaca</a></li>
-          <li class="am-town am-right" style="--x:46.12%;--y:80.09%;--d:13.8"><a href="buda-contractor.html">Buda</a></li>
-          <li class="am-town am-right" style="--x:41.38%;--y:92.41%;--d:20.8"><a href="kyle-contractor.html">Kyle</a></li>
-      </ul>
     </div>
   </div>
 </section>
