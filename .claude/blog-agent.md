@@ -348,3 +348,4 @@ Plain English for Brooke, no jargon, no em dashes:
 | 2026-11-30 | blog-fence-permit-austin.html | Do You Need a Permit for a Fence in Austin? (2026) |
 | 2026-12-07 | blog-backyard-budget-austin.html | What $10,000 to $30,000 Builds in an Austin Backyard |
 | 2026-12-14 | blog-how-long-decks-fences-pergolas-last.html | How Long Do Decks, Fences and Pergolas Last in Texas? |
+| 2026-12-21 | blog-sloped-backyard-ideas-austin.html | Sloped Backyard Ideas for Austin: Decks, Walls and Terraces |
