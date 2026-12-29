@@ -840,3 +840,6 @@ code, kbd, samp, pre { font-variant-numeric: slashed-zero; font-feature-settings
   .john-note img { width: 76px; height: 76px; }
   .blog-body .john-note .john-says { font-size: 17px; }
 }
+
+/* Job photo grid, shared by city pages */
+.recent-work{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:8px 0 28px}.recent-work figure{margin:0}.recent-work img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}.recent-work figcaption{font-size:14px;color:#5b6876;margin-top:6px;line-height:1.4}

@@ -161,7 +161,8 @@ and never put a price in a non-blog page title.
 
 NEVER write:
 - Financing, payment plans, or rates. None are offered yet.
-- Manufacturer certifications, BBB, awards, warranty terms or years in
+- Manufacturer certifications other than Hardie (Brooke confirmed on
+  29 Dec 2026 that John is Hardie certified), BBB, awards, warranty terms or years in
   business beyond the line above.
 - A review count. It changes; the site states it elsewhere.
 - That John trains people with no experience, or anything that reads as
@@ -362,3 +363,5 @@ Plain English for Brooke, no jargon, no em dashes:
 - Job photos go near the top of a service page, right after the list of what we build, never at the bottom.
 - Labels and tags in sentence case. No all caps, no colored stripe on boxes, no gradient backgrounds.
 - The `john-note` box (John's photo and quote) belongs on service pages. Only use words John has already approved on the homepage.
+- City pages: a `recent-work` grid of real job photos after the first section. Never say or imply a photo was taken in a town unless Brooke confirms it.
+- Avoid "honest", "honestly", "genuinely" and "dramatically". We cut about 120 of them. Customer reviews stay word for word.
