@@ -95,3 +95,16 @@ Rules:
 | [@build_in_public, "ChatGPT's Hidden Goldmine"](https://www.tiktok.com/@build_in_public/video/7719282497745358119) | Read the searches and sources behind a ChatGPT answer, then get listed on the sites it cites | Needs a computer (browser developer tools) |
 | [@build_in_public, "Nvidia Newsjacking"](https://www.tiktok.com/@build_in_public/video/7711822071885548833) | Tie something useful and linkable to a trending story | Use local news instead: hail, freezes, burn bans, permit changes. Pairs with SOS and HARO |
 | [@ericdoesecom, "How to unslop your AI generated website"](https://www.tiktok.com/@ericdoesecom/video/7709645924758326558) | Audit the design with the UI UX Pro Max skills (GitHub) and Luke Wroblewski's design connector (LukeW.com/MCP) | Not installed. Review the third-party code first |
+
+## Where to get listed
+
+Sites that came up repeatedly on 29 Dec 2026 for "best" siding, deck and
+retaining wall contractor searches in Austin:
+
+- [ ] Houzz profile, with job photos
+- [ ] HomeGuide profile
+- [ ] BBB listing (has an Austin retaining wall category)
+- [ ] Angi / HomeAdvisor: check lead fees before agreeing to anything paid
+- [ ] James Hardie contractor finder: only if John is in their program
+
+Use the same business name, phone and website on every listing.

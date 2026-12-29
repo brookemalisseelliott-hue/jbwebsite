@@ -830,3 +830,17 @@ code, kbd, samp, pre { font-variant-numeric: slashed-zero; font-feature-settings
 .est-block { margin: 40px 0 44px; padding: 28px 28px 30px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-warm-sm); }
 .est-block > h3 { margin: 0 0 20px; }
 @media (max-width: 560px) { .est-block { padding: 22px 18px 24px; margin-left: 0; margin-right: 0; } }
+
+/* Customer review box, used on service pages and guides */
+.jb-review {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 26px 24px;
+  margin: 32px 0;
+}
+.blog-body .jb-review p { margin: 0; }
+.blog-body .jb-review .jb-review-stars { color: #b8860b; font-size: 18px; letter-spacing: 2px; line-height: 1.2; }
+.jb-review blockquote { margin: 10px 0; padding: 0; border: 0; background: none; font-style: normal; font-size: 17px; line-height: 1.6; color: var(--navy); }
+.blog-body .jb-review .jb-review-by { font-size: 14px; color: #5b6876; }
+.jb-review .btn { margin-top: 16px; }
