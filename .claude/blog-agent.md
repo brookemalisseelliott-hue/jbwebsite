@@ -354,3 +354,11 @@ Plain English for Brooke, no jargon, no em dashes:
 | 2026-12-14 | blog-how-long-decks-fences-pergolas-last.html | How Long Do Decks, Fences and Pergolas Last in Texas? |
 | 2026-12-21 | blog-sloped-backyard-ideas-austin.html | Sloped Backyard Ideas for Austin: Decks, Walls and Terraces |
 | 2026-12-28 | blog-best-fence-for-dogs-austin.html | Best Fence for Dogs in Austin: Height, Gaps and Gates |
+
+## Keep it from looking generated (added 29 Dec 2026)
+
+- American spelling only: color, labor, story, gray, neighbor, aluminum, vapor, fiberglass.
+- Open with something John would actually say about the job. No "transform your space", "done right / done wrong", or "that's what we do" endings.
+- Job photos go near the top of a service page, right after the list of what we build, never at the bottom.
+- Labels and tags in sentence case. No all caps, no colored stripe on boxes, no gradient backgrounds.
+- The `john-note` box (John's photo and quote) belongs on service pages. Only use words John has already approved on the homepage.
