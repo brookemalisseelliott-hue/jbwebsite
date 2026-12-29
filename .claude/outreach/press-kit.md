@@ -90,3 +90,8 @@ Rules:
 | Video | Takeaway | Status |
 | --- | --- | --- |
 | [@build_in_public, "Get In Top Publications"](https://www.tiktok.com/@build_in_public/video/7720028752301886753) | Use SOS and HARO, both free, for press mentions and backlinks | Kit written; sign-ups still to do |
+| [@build_in_public, "SEO Christmas Gift"](https://www.tiktok.com/@build_in_public/video/7723008296440843553) | Filter Search Console for buying-intent searches ranking below position 4, then link related pages to the best match, or write one | Done on the 9 Nov 2026 export: 11 links added to the retaining wall and outdoor kitchen cost guides |
+| [@build_in_public, "Brilliant SEO Hack"](https://www.tiktok.com/@build_in_public/video/7711463934947036448) | Give an AI a 12-month Search Console export and ask which searches have no page | Best gap found: "cedar siding austin" (31 impressions, 2 clicks, position 26). Needs a cedar siding price from John, and a fresh 12-month export |
+| [@build_in_public, "ChatGPT's Hidden Goldmine"](https://www.tiktok.com/@build_in_public/video/7719282497745358119) | Read the searches and sources behind a ChatGPT answer, then get listed on the sites it cites | Needs a computer (browser developer tools) |
+| [@build_in_public, "Nvidia Newsjacking"](https://www.tiktok.com/@build_in_public/video/7711822071885548833) | Tie something useful and linkable to a trending story | Use local news instead: hail, freezes, burn bans, permit changes. Pairs with SOS and HARO |
+| [@ericdoesecom, "How to unslop your AI generated website"](https://www.tiktok.com/@ericdoesecom/video/7709645924758326558) | Audit the design with the UI UX Pro Max skills (GitHub) and Luke Wroblewski's design connector (LukeW.com/MCP) | Not installed. Review the third-party code first |
