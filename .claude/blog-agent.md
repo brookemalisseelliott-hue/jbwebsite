@@ -121,6 +121,10 @@ being quoted.
 - Concrete per sq ft: broom $8 to $15, stained $13 to $20, stamped $15 to
   $25, stamped and stained $18 to $30, exposed aggregate $12 to $20.
 - Retaining walls: $45 to $95 per face foot (segmental block $45 to $75).
+- Retaining wall repair (approved by John, 29 Dec 2026): reset loose blocks or
+  caps and seal small cracks $300 to $1,200; dig out and reset a leaning
+  section $65 to $95 per face foot; add or replace drainage $2,500 to $9,000;
+  tear out and rebuild in block $65 to $105 per face foot.
 - Screened porch: screening an existing cover $12,000 to $22,000; new
   structure and screen $22,000 to $38,000.
 
