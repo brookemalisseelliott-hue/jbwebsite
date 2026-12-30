@@ -2059,8 +2059,9 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
   }
   /* layoutGallery() picks these. Their size comes from the grid, not the photo. */
   .gallery-item.is-lead { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
-  .gallery-item.is-wide { grid-column: span 2; aspect-ratio: auto; }
+  .gallery-item.is-wide { grid-column: span 2; aspect-ratio: 8.3 / 3; }
   .gallery-item.is-lead img, .gallery-item.is-wide img { position: absolute; inset: 0; }
+  @media (max-width: 600px) { .gallery-item.is-lead { grid-row: auto; aspect-ratio: 4 / 3; } }
   .gallery-item.is-lead .label { opacity: 1; transform: none; font-size: 19px; padding: 60px 22px 18px; }
   .gallery-item {
     position: relative;
@@ -3020,6 +3021,7 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
         <option value="roof">Roofing</option>
         <option value="hardscape">Hardscape</option>
         <option value="repair">Siding &amp; Repairs</option>
+        <option value="interior">Interior Walls</option>
       </select>
       <span class="gallery-count" id="gallery-count"></span>
     </div>
@@ -3100,6 +3102,27 @@ if (/^#(designer|designer-card|moodboard|step-content|dream-form)$/.test(locatio
       <div class="gallery-item" data-category="roof">
         <img loading="lazy" decoding="async" src="new-roof-tear-off-yard-sign.jpg" alt="Roof replacement underway with a dump trailer in the driveway and a JB Contracting yard sign out front, Austin area" width="1600" height="1200">
         <div class="label">Roof Replacement with JB Yard Sign</div>
+      </div>
+      <!-- Interior wall job, photos from Brooke December 30, 2026 -->
+      <div class="gallery-item" data-category="interior">
+        <img loading="lazy" decoding="async" src="new-interior-wall-laser-layout.jpg" alt="Laser lines marking where a new interior wall will go in an open living room" width="1600" height="1200">
+        <div class="label">Interior Wall: Laser Layout</div>
+      </div>
+      <div class="gallery-item" data-category="interior">
+        <img loading="lazy" decoding="async" src="new-interior-wall-framing.jpg" alt="Carpenter framing a new wall to close off a room beside the front entry" width="1600" height="1200">
+        <div class="label">Interior Wall: Framing</div>
+      </div>
+      <div class="gallery-item" data-featured="true" data-category="interior">
+        <img loading="lazy" decoding="async" src="new-interior-wall-cutting-studs.jpg" alt="Carpenter cutting lumber with a circular saw next to a newly framed interior wall" width="1600" height="1200">
+        <div class="label">Framing a New Interior Wall</div>
+      </div>
+      <div class="gallery-item" data-category="interior">
+        <img loading="lazy" decoding="async" src="new-interior-wall-drywall-hung.jpg" alt="New interior walls partly covered in drywall with open wood framing and a ladder" width="1600" height="1200">
+        <div class="label">Interior Wall: Drywall Going Up</div>
+      </div>
+      <div class="gallery-item" data-category="interior">
+        <img loading="lazy" decoding="async" src="new-interior-wall-mudding-seams.jpg" alt="Drywall finisher smoothing joint compound over the seams of a new interior wall" width="1600" height="1200">
+        <div class="label">Interior Wall: Mudding the Seams</div>
       </div>
       <div class="gallery-item" data-category="repair">
         <img loading="lazy" decoding="async" src="new-siding-repair-in-progress.jpg" alt="Carpenter replacing rotted siding and sheathing on the back wall of an Austin, TX home" width="1600" height="1200">
