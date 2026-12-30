@@ -118,6 +118,10 @@ being quoted.
   repair $800 to $3,500.
 - Siding: Hardie installed $10 to $16 per sq ft; single elevation $6,000 to
   $14,000; siding repair $450 to $2,800 typical.
+- Cedar siding (NATIONAL published range, not a JB rate; Brooke approved general
+  ranges 30 Dec 2026, John has not set his own price): $6 to $16 installed, lap
+  $6 to $12, shingles $6 to $15, shakes $7 to $16, staining $2 to $5. Always
+  label it a national range.
 - Concrete per sq ft: broom $8 to $15, stained $13 to $20, stamped $15 to
   $25, stamped and stained $18 to $30, exposed aggregate $12 to $20.
 - Retaining walls: $45 to $95 per face foot (segmental block $45 to $75).
@@ -355,6 +359,7 @@ Plain English for Brooke, no jargon, no em dashes:
 | 2026-12-14 | blog-how-long-decks-fences-pergolas-last.html | How Long Do Decks, Fences and Pergolas Last in Texas? |
 | 2026-12-21 | blog-sloped-backyard-ideas-austin.html | Sloped Backyard Ideas for Austin: Decks, Walls and Terraces |
 | 2026-12-28 | blog-best-fence-for-dogs-austin.html | Best Fence for Dogs in Austin: Height, Gaps and Gates |
+| 2026-12-30 | blog-cedar-siding-cost-austin.html | Cedar Siding Cost in Austin: $6 to $16 per Sq Ft (2026) |
 
 ## Keep it from looking generated (added 29 Dec 2026)
 
