@@ -2762,6 +2762,75 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
 .final-cta{background:var(--navy-deep)!important}.final-cta::before{display:none}
 .hero-proof-nd,.hero-proof-nd img{border-radius:3px!important;box-shadow:none!important}
 .gallery-item .label{opacity:1!important;transform:none!important;font-size:14px;padding:26px 12px 10px}
+
+/* Second pass: the page is built around real jobs. Navy and bluebonnet blue
+   come from the logo and the seed packets, so the pine is the warm color. */
+.hero{overflow:visible;position:relative;z-index:2}.hero-inner{grid-template-columns:minmax(0,1fr) 58%}.job{position:relative;z-index:1}
+.hero-pic{min-height:640px;margin-bottom:-72px;z-index:2}
+.hero-pic .hero-photo{object-position:50% 50%}
+.hero-cap{position:absolute;left:0;bottom:0;margin:0;background:var(--navy-deep);color:#fff;font-size:14px;line-height:1.4;padding:10px 16px}
+.job{background:var(--navy-deep);color:#fff;padding:136px 0 88px}
+.job-in,.crew-in{max-width:1340px;margin:0 auto;padding:0 var(--gutter);box-sizing:content-box;max-width:min(1340px,calc(100vw - 2*var(--gutter)))}
+.job-in{display:grid;grid-template-columns:repeat(12,1fr);gap:56px 28px;align-items:start}
+.job figure,.crew figure{margin:0}.job img,.crew img{display:block;width:100%;height:auto}
+.job-head{grid-column:1/6;align-self:end}
+.job h2,.crew h2,.dog h2{font-size:clamp(32px,4.2vw,56px);line-height:1.06;margin:0 0 16px}
+.job h2{color:#fff}.job-head p{font-size:18px;line-height:1.6;color:#c9d3e6;margin:0;max-width:34ch}
+.job figcaption{font-size:16px;line-height:1.55;color:#dbe2ee;margin-top:14px;max-width:44ch}
+.j1{grid-column:6/13}.j2{grid-column:1/5}.j3{grid-column:5/13}.j4{grid-column:3/11}
+.j2 img{aspect-ratio:3/4;object-fit:cover}
+.job-more{grid-column:3/11;margin:-20px 0 0}
+.job-more a,.dog-copy a{display:inline-block;font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:4px;margin-right:22px}
+.ask{background:#e4e9f8;padding:88px var(--gutter)}
+.ask-inner{max-width:1200px;grid-template-columns:1.15fr 1fr;align-items:center}
+.ask-who img{aspect-ratio:1/1;object-fit:cover;object-position:46% 50%}
+.ask-who p{color:var(--navy);font-size:16px}
+.crew{background:#fff;padding:96px 0 104px}.crew h2,.dog h2{color:var(--navy)}
+.crew-row{display:grid;grid-template-columns:3fr 2fr;gap:36px 28px;margin-top:32px}
+.crew-row .c3{order:3}.crew-row .c4{order:4}
+.crew-row{align-items:start}.crew-row figure:nth-child(n+3){margin-top:4px}
+.crew-row .c1 img,.crew-row .c2 img{height:min(38vw,520px);object-fit:cover}
+.crew-row .c3,.crew-row .c4{display:block}
+.crew-row .c3 img,.crew-row .c4 img{height:min(32vw,440px);object-fit:cover}
+.crew figcaption{font-size:16px;line-height:1.5;color:var(--slate);margin-top:12px;max-width:52ch}
+.dog{display:grid;grid-template-columns:62% 1fr;background:#3f55a5;color:#fff;align-items:stretch}
+.dog{padding:0!important}.faq-list{border-radius:3px!important;box-shadow:none!important}
+.dog picture{display:block;line-height:0}.dog img{width:100%;height:100%;max-height:640px;object-fit:cover;object-position:20% 60%}
+.dog-copy{padding:56px clamp(28px,4vw,72px);align-self:center}
+.dog h2{color:#fff;font-size:clamp(30px,3.6vw,50px)}.dog-copy p{font-size:18px;line-height:1.6;margin:0 0 18px;max-width:38ch}
+body .nd-award{padding:80px var(--gutter) 0}
+body .nd-award-inner{max-width:1340px;grid-template-columns:240px 1fr}
+.reviews{background:#fff!important;padding:64px var(--gutter) 96px}
+.reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 64px}
+.review-card{background:none!important;border:0!important;border-top:2px solid var(--navy)!important;border-radius:0!important;padding:20px 0 0!important}
+.review-lead{grid-column:1/-1;border-top:0!important;padding:0 0 12px!important}
+.review-lead .review-text{font-family:'Bitter',Georgia,serif;font-size:clamp(23px,2.7vw,36px);line-height:1.36;color:#33478f;max-width:32em}
+.reviews-grid .review-card:last-child{grid-column:1/-1}
+.why{background:#e4e9f8;padding:0}
+.why>.container{max-width:none;padding:0}
+.why-grid{display:grid;grid-template-columns:42% 1fr;align-items:stretch}
+.why-pic{line-height:0}.why-pic img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.why-inner{padding:88px clamp(28px,6vw,96px);max-width:760px}
+body .kit-band{padding:0}body .kit-band .container{max-width:none;padding:0}
+body .kit-band-inner{border-radius:0!important;background:var(--navy-deep);padding:0 max(var(--gutter),calc((100vw - 1340px)/2));min-height:250px;gap:48px;align-items:center;overflow:hidden}
+.bonnets{flex:0 0 380px;width:380px;align-self:flex-end;display:block}
+body .kit-band h2{font-size:clamp(26px,2.8vw,36px)}
+.areas-plain{background:#fff;padding:80px var(--gutter) 24px}
+@media(max-width:920px){
+.gallery-grid .gallery-item{min-height:0;aspect-ratio:4/3;height:auto}
+.hero-inner,.ask-inner,.crew-row,.dog,.why-grid{grid-template-columns:1fr}
+.hero-pic{min-height:0;height:auto;margin:0}.hero-pic .hero-photo{position:static;height:auto;aspect-ratio:4/3}
+.job{padding:56px 0}.job-in{gap:32px 0}.job-in>*{grid-column:1/-1!important}.job-more{margin:0}
+.j2 img{aspect-ratio:4/5}
+.ask{padding:52px var(--gutter)}.crew{padding:60px 0}.crew-row{gap:28px;margin-top:20px}
+.crew-row .c1 img,.crew-row .c2 img,.crew-row .c3 img,.crew-row .c4 img{height:auto}
+.dog img{max-height:none;aspect-ratio:4/3}.dog-copy{padding:36px var(--gutter) 40px}
+body .nd-award{padding-top:52px}body .nd-award-inner{grid-template-columns:120px 1fr}
+.reviews{padding:44px var(--gutter) 60px}.reviews-grid{grid-template-columns:1fr;gap:28px}
+.why-pic img{aspect-ratio:1/1}.why-inner{padding:40px var(--gutter) 52px}
+body .kit-band-inner{flex-direction:column-reverse;align-items:flex-start;padding:44px var(--gutter) 0;gap:20px}
+body .kit-band .btn{order:-1}.bonnets{order:-2;flex:none;width:300px;max-width:100%;align-self:center}
+}
 </style>
 </head>
 <body>
@@ -2900,11 +2969,27 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
       </div>
     </div>
     <div class="hero-pic">
-      <picture>
-    <source type="image/webp" srcset="new-deck-pt-railing-oaks-640.webp 640w, new-deck-pt-railing-oaks-800.webp 800w, new-deck-pt-railing-oaks-1200.webp 1200w, new-deck-pt-railing-oaks-1600.webp 1600w" sizes="(max-width: 920px) 100vw, 55vw">
-    <img class="hero-photo" src="new-deck-pt-railing-oaks.jpg" alt="Custom pressure-treated deck with picket railing built by JB Contracting ATX in Austin, TX" fetchpriority="high" decoding="async" width="1600" height="1000">
-  </picture>
+      <picture><source type="image/webp" srcset="new-deck-pergola-wraparound-steps-640.webp 640w, new-deck-pergola-wraparound-steps-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 58vw"><img src="new-deck-pergola-wraparound-steps.jpg" alt="Pressure-treated pine deck with an attached pergola and wide wraparound steps behind a brick home in the Austin area" class="hero-photo" fetchpriority="high" decoding="async" width="1600" height="1200"></picture>
+      <p class="hero-cap">One of our December jobs. More of it below.</p>
     </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<!-- WHY -->
+<!-- ONE JOB: December 2026 deck and pergola, John's phone photos -->
+<section class="job" aria-labelledby="job-title">
+  <div class="job-in">
+    <div class="job-head">
+      <h2 id="job-title">Walk through one we just built</h2>
+      <p>A pine deck and pergola behind a brick house, December 2026. John took these on his phone.</p>
+    </div>
+    <figure class="j1"><picture><source type="image/webp" srcset="new-deck-pergola-long-side-640.webp 640w, new-deck-pergola-long-side-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 50vw"><img src="new-deck-pergola-long-side.jpg" alt="Pine pergola with knee-braced posts running the length of a new deck, with hog-wire railing, in the Austin area" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>The pergola runs the length of the deck. Those angled pieces on the posts are knee braces, and they keep it from swaying in the wind.</figcaption></figure>
+    <figure class="j2"><picture><source type="image/webp" srcset="new-deck-pergola-side-stairs-640.webp 640w" sizes="(max-width: 920px) 100vw, 50vw"><img src="new-deck-pergola-side-stairs.jpg" alt="Side stairs with framed hog-wire railings leading up to a pine deck under a pergola" loading="lazy" decoding="async" width="1014" height="1600"></picture><figcaption>A second set of stairs on the side, so nobody has to walk all the way around.</figcaption></figure>
+    <figure class="j3"><picture><source type="image/webp" srcset="new-deck-pergola-hog-wire-railing-640.webp 640w, new-deck-pergola-hog-wire-railing-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 50vw"><img src="new-deck-pergola-hog-wire-railing.jpg" alt="Hog-wire railing panels framed in pine around a deck under a pergola" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>Hog wire framed in pine. You can still see the yard when you sit down.</figcaption></figure>
+    <figure class="j4"><picture><source type="image/webp" srcset="new-deck-pergola-shade-seating-640.webp 640w, new-deck-pergola-shade-seating-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 50vw"><img src="new-deck-pergola-shade-seating.jpg" alt="Patio table in the shade under a new pine pergola, looking out over the yard" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>And the reason for all of it: a shady spot for the table.</figcaption></figure>
+    <p class="job-more"><a href="decks-austin.html">See how we build decks</a> <a href="pergolas-austin.html">See our pergolas</a></p>
   </div>
 </section>
 
@@ -2998,6 +3083,29 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
 </section>
 
 
+<!-- CREW: real jobs in progress -->
+<section class="crew" aria-labelledby="crew-title">
+  <div class="crew-in">
+    <h2 id="crew-title">What a work day looks like</h2>
+    <div class="crew-row">
+      <figure class="c1"><picture><source type="image/webp" srcset="new-roof-crew-full-replacement-640.webp 640w, new-roof-crew-full-replacement-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 60vw"><img src="new-roof-crew-full-replacement.jpg" alt="Roofing crew tearing off and replacing the shingle roof on a stone ranch home near Austin, TX" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>Old roof coming off a stone ranch house. Tarps go down first so the yard doesn&rsquo;t eat the nails.</figcaption></figure>
+      <figure class="c2"><picture><source type="image/webp" srcset="new-siding-repair-in-progress-640.webp 640w, new-siding-repair-in-progress-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 40vw"><img src="new-siding-repair-in-progress.jpg" alt="Carpenter replacing rotted siding and sheathing on the back wall of an Austin, TX home" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>Rotted siding cut out, new boards on the sawhorses.</figcaption></figure>
+      <figure class="c3"><picture><source type="image/webp" srcset="new-hardscape-raised-concrete-patio-pour-640.webp 640w, new-hardscape-raised-concrete-patio-pour-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 40vw"><img src="new-hardscape-raised-concrete-patio-pour.jpg" alt="Concrete finisher edging a freshly poured raised concrete patio behind a home in greater Austin, TX" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>Edging a raised patio by hand while the concrete&rsquo;s still wet.</figcaption></figure>
+      <figure class="c4"><picture><source type="image/webp" srcset="new-roof-ridge-vent-shingle-install-640.webp 640w, new-roof-ridge-vent-shingle-install-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 60vw"><img src="new-roof-ridge-vent-shingle-install.jpg" alt="Roofers installing ridge vent on a new architectural shingle roof with skylights near Austin, TX" loading="lazy" decoding="async" width="1600" height="1200"></picture><figcaption>Ridge vent going on, so hot attic air has somewhere to go.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DOG WINDOW -->
+<section class="dog" aria-labelledby="dog-title">
+  <picture><source type="image/webp" srcset="new-fence-cedar-double-gate-dog-window-640.webp 640w, new-fence-cedar-double-gate-dog-window-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 62vw"><img src="new-fence-cedar-double-gate-dog-window.jpg" alt="New cedar privacy fence with a double drive gate, black hardware and a pet window in greater Austin, TX" loading="lazy" decoding="async" width="1600" height="1117"></picture>
+  <div class="dog-copy">
+    <h2 id="dog-title">Yes, that&rsquo;s a window for the dog</h2>
+    <p>Cedar fence, double gate wide enough to drive through, and a little round window down low. If you&rsquo;ve got an idea that sounds a bit odd, tell me. I like those.</p>
+    <p><a href="blog-best-fence-for-dogs-austin.html">Best fences for dogs</a> <a href="fences-austin.html">Our cedar fences</a></p>
+  </div>
+</section>
+
 <!-- NEXTDOOR AWARD -->
 <section class="nd-award" aria-label="Nextdoor Neighborhood Fave 2025 and 2026">
   <div class="nd-award-inner">
@@ -3026,6 +3134,79 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
   }
 </style>
 
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container reveal">
+    <div class="section-header left">
+      <h2>What families wrote about us on Google</h2>
+      <p>A 5.0 average across 25 reviews so far. <a href="https://share.google/FJ3Q5fyQ3lhUheeQw" target="_blank" rel="noopener" class="reviews-all">Read every one on Google</a></p>
+      <p class="reviews-leave"><a href="https://search.google.com/local/writereview?placeid=ChIJrzk4pjHlsAERx4JqXwjqsIE" target="_blank" rel="noopener" onclick="if(window.jbTrack)jbTrack('review_link_click')" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">Worked with us? Leave a Google review</a></p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card review-lead">
+        <p class="review-text">I highly recommend this company! If I could give more stars I would. I was looking for somebody to repair my mom's patio cover and John was the only person who understood my request, he quoted me a fair price and did excellent work.</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Theresa Barrios</div>
+            <div class="review-meta">5 reviews</div>
+          </div>
+          <div class="review-project">Patio Cover</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">Hired JB Contracting ATX prior to selling our home, for a full interior/exterior paint job, full fence replacement and roof replacement. Whole job start to finish went smoothly, crews were fantastic and professional, and John was in communication start to finish.</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Terry McClure</div>
+            <div class="review-meta">3 reviews</div>
+          </div>
+          <div class="review-project">Full Property</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">I needed new siding on a gable end of my house. I selected JB Contracting ATX because they looked like a professional outfit and their quote was very competitive. First off, John is a super nice guy and very pleasant to work with!</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Brian Mc.</div>
+            <div class="review-meta">Local Guide · 13 reviews</div>
+          </div>
+          <div class="review-project">Siding</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">JB contracting is 5/5! They are fair, reliable, and honest. We had a fence that needed to get fixed. They gave us an honest assessment and a great price. And they fixed us for it in a timely manner.</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Reid Comstock</div>
+            <div class="review-meta">4 reviews</div>
+          </div>
+          <div class="review-project">Fence</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">John did a great job replacing my wood privacy fence. Communicated, provided an estimate, got the job done in a timely manner keeping both my tenant and neighbor happy.</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Tanya Demings</div>
+            <div class="review-meta">Local Guide · 11 reviews</div>
+          </div>
+          <div class="review-project">Privacy Fence</div>
+        </div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">I recently had my roof replaced by JB Contracting ATX, and I couldn't be happier with the entire experience. From the very first consultation to the final inspection, John made the process completely stress-free.</p>
+        <div class="review-author-row">
+          <div>
+            <div class="review-author">Mary Bernard Pacheco</div>
+            <div class="review-meta">Local Guide · 50 reviews</div>
+          </div>
+          <div class="review-project">Roof</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- GALLERY -->
 <section id="work">
   <div class="container reveal">
@@ -3048,11 +3229,11 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
     </div>
     <div class="gallery-grid" id="gallery-grid">
       <!-- Deck and pergola job, December 2026 (John's phone photos) -->
-      <div class="gallery-item" data-featured="true" data-category="deck">
+      <div class="gallery-item" data-category="deck">
         <img loading="lazy" decoding="async" src="new-deck-pergola-wraparound-steps.jpg" alt="Pressure-treated pine deck with an attached pergola and wide wraparound steps behind a brick home in the Austin area" width="1600" height="1200">
         <div class="label">Deck and Pergola with Wraparound Steps</div>
       </div>
-      <div class="gallery-item" data-featured="true" data-category="pergola">
+      <div class="gallery-item" data-category="pergola">
         <img loading="lazy" decoding="async" src="new-deck-pergola-long-side.jpg" alt="Pine pergola with knee-braced posts running the length of a new deck, with hog-wire railing, in the Austin area" width="1600" height="1200">
         <div class="label">Pergola the Length of the House</div>
       </div>
@@ -3088,7 +3269,7 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
         <img loading="lazy" decoding="async" src="new-fence-restain-before-after.jpg" alt="Before and after of a weathered cedar privacy fence cleaned and restained a warm cedar tone in Austin, TX" width="1600" height="1200">
         <div class="label">Fence Restain: Before &amp; After</div>
       </div>
-      <div class="gallery-item" data-featured="true" data-category="fence">
+      <div class="gallery-item" data-category="fence">
         <img loading="lazy" decoding="async" src="new-fence-cedar-double-gate-dog-window.jpg" alt="New cedar privacy fence with a double drive gate, black hardware and a pet window in greater Austin, TX" width="1600" height="1117">
         <div class="label">Cedar Fence with Double Gate &amp; Dog Window</div>
       </div>
@@ -3104,7 +3285,7 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
         <img loading="lazy" decoding="async" src="new-hardscape-limestone-planter-bed.jpg" alt="Cream limestone raised planter bed built along the front of a white board-and-batten home in Austin, TX" width="1600" height="1200">
         <div class="label">Limestone Raised Planter Bed</div>
       </div>
-      <div class="gallery-item" data-featured="true" data-category="roof">
+      <div class="gallery-item" data-category="roof">
         <img loading="lazy" decoding="async" src="new-roof-crew-full-replacement.jpg" alt="Roofing crew tearing off and replacing the shingle roof on a stone ranch home near Austin, TX" width="1600" height="1200">
         <div class="label">Full Roof Replacement in Progress</div>
       </div>
@@ -3440,14 +3621,29 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
   </div>
 </section>
 
-<!-- ABOUT -->
+<section class="why" id="about">
+  <span id="why" aria-hidden="true"></span>
+  
+  <div class="container reveal">
+    <div class="why-grid"><div class="why-pic"><picture><source type="image/webp" srcset="about-john-640.webp 640w, about-john-1200.webp 1200w" sizes="(max-width: 920px) 100vw, 40vw"><img src="about-john.jpg" alt="John Bernard, owner of JB Contracting ATX" loading="lazy" decoding="async" width="1200" height="1286"></picture></div>
+    <div class="why-inner">
+      <h2>I'm John. We build work I'd be <em>proud to put my name on</em></h2>
+      <p class="why-text">JB Contracting ATX is me, my wife Brooke, and our crew. We build decks, roofs, fences, pergolas, siding, and hardscape across greater Austin.</p>
 
-<!-- WHY -->
+      <p class="why-text">Over a decade building across Central Texas. Since 2024, under my own name. Long enough to know what this soil does to a footing that was not dug deep enough, and what a Hill Country wind finds in a cover that was not braced right.</p>
+      <p class="why-text">We keep it small on purpose. When you call, you talk to me. When the crew shows up at your house, they're the same people we work with project after project.</p>
+      <div class="why-signoff">John Bernard, Owner</div>
+      <p style="margin-top:14px"><a href="about.html" class="why-more" style="font-weight:700;color:inherit;text-decoration:underline">More about JB Contracting ATX</a></p>
+    </div>
+  </div>
+  </div>
+</section>
+
 <!-- FREE STYLE GUIDE -->
 <section class="kit-band" aria-label="Free backyard style guide">
   <div class="container">
     <div class="kit-band-inner">
-      <div class="kit-band-flower" aria-hidden="true">&#10047;</div>
+      <svg class="bonnets" viewBox="0 0 420 230" aria-hidden="true"><path d="M40 232Q40 172 36 112" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M40 223L16 213" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="8" cy="213" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 16 213)"/><ellipse cx="8" cy="213" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 16 213)"/><ellipse cx="8" cy="213" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 16 213)"/><ellipse cx="8" cy="213" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 16 213)"/><ellipse cx="8" cy="213" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 16 213)"/><path d="M40 206L64 196" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="72" cy="196" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 64 196)"/><ellipse cx="72" cy="196" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 64 196)"/><ellipse cx="72" cy="196" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 64 196)"/><ellipse cx="72" cy="196" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 64 196)"/><ellipse cx="72" cy="196" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 64 196)"/><ellipse cx="33.6" cy="114.0" rx="3.3" ry="2.8" fill="#f4f3ea" transform="rotate(-28 33.6 112.0)"/><ellipse cx="36.5" cy="112.0" rx="2.9" ry="2.5" fill="#f4f3ea" transform="rotate(0 36.5 112.0)"/><ellipse cx="39.4" cy="114.0" rx="3.2" ry="2.8" fill="#f4f3ea" transform="rotate(28 39.4 112.0)"/><ellipse cx="32.1" cy="120.7" rx="3.6" ry="3.1" fill="#f4f3ea" transform="rotate(-28 32.1 118.7)"/><ellipse cx="36.9" cy="118.7" rx="3.3" ry="2.9" fill="#f4f3ea" transform="rotate(0 36.9 118.7)"/><ellipse cx="41.6" cy="120.7" rx="3.7" ry="3.2" fill="#f4f3ea" transform="rotate(28 41.6 118.7)"/><ellipse cx="31.3" cy="127.4" rx="3.8" ry="3.2" fill="#6d86dd" transform="rotate(-28 31.3 125.4)"/><ellipse cx="37.2" cy="125.4" rx="3.8" ry="3.2" fill="#5b74cf" transform="rotate(0 37.2 125.4)"/><ellipse cx="43.1" cy="127.4" rx="4.2" ry="3.6" fill="#6d86dd" transform="rotate(28 43.1 125.4)"/><ellipse cx="30.7" cy="134.2" rx="4.9" ry="4.2" fill="#6d86dd" transform="rotate(-28 30.7 132.2)"/><ellipse cx="37.6" cy="132.2" rx="5.0" ry="4.3" fill="#6d86dd" transform="rotate(0 37.6 132.2)"/><ellipse cx="44.5" cy="134.2" rx="4.7" ry="4.0" fill="#7f96e6" transform="rotate(28 44.5 132.2)"/><ellipse cx="30.1" cy="140.9" rx="5.1" ry="4.4" fill="#6d86dd" transform="rotate(-28 30.1 138.9)"/><ellipse cx="37.9" cy="138.9" rx="4.6" ry="3.9" fill="#5b74cf" transform="rotate(0 37.9 138.9)"/><circle cx="37.9" cy="137.9" r="2.0" fill="#fff"/><ellipse cx="45.7" cy="140.9" rx="4.6" ry="3.9" fill="#6d86dd" transform="rotate(28 45.7 138.9)"/><ellipse cx="29.5" cy="147.6" rx="5.3" ry="4.5" fill="#6d86dd" transform="rotate(-28 29.5 145.6)"/><ellipse cx="38.2" cy="145.6" rx="5.5" ry="4.8" fill="#6d86dd" transform="rotate(0 38.2 145.6)"/><circle cx="38.2" cy="144.6" r="2.1" fill="#fff"/><ellipse cx="46.8" cy="147.6" rx="5.3" ry="4.5" fill="#7f96e6" transform="rotate(28 46.8 145.6)"/><ellipse cx="29.0" cy="154.3" rx="5.6" ry="4.8" fill="#7f96e6" transform="rotate(-28 29.0 152.3)"/><ellipse cx="38.4" cy="152.3" rx="6.0" ry="5.2" fill="#7f96e6" transform="rotate(0 38.4 152.3)"/><circle cx="38.4" cy="151.3" r="2.2" fill="#fff"/><ellipse cx="47.9" cy="154.3" rx="5.8" ry="5.0" fill="#6d86dd" transform="rotate(28 47.9 152.3)"/><ellipse cx="28.5" cy="161.0" rx="6.7" ry="5.8" fill="#7f96e6" transform="rotate(-28 28.5 159.0)"/><ellipse cx="38.7" cy="159.0" rx="5.9" ry="5.0" fill="#7f96e6" transform="rotate(0 38.7 159.0)"/><circle cx="38.7" cy="158.0" r="2.3" fill="#fff"/><ellipse cx="48.9" cy="161.0" rx="6.4" ry="5.5" fill="#6d86dd" transform="rotate(28 48.9 159.0)"/><ellipse cx="28.0" cy="167.8" rx="6.8" ry="5.8" fill="#7f96e6" transform="rotate(-28 28.0 165.8)"/><ellipse cx="38.9" cy="165.8" rx="6.8" ry="5.9" fill="#5b74cf" transform="rotate(0 38.9 165.8)"/><circle cx="38.9" cy="164.8" r="2.4" fill="#fff"/><ellipse cx="49.8" cy="167.8" rx="6.7" ry="5.8" fill="#5b74cf" transform="rotate(28 49.8 165.8)"/><ellipse cx="27.6" cy="174.5" rx="7.8" ry="6.7" fill="#6d86dd" transform="rotate(-28 27.6 172.5)"/><ellipse cx="39.1" cy="172.5" rx="7.8" ry="6.7" fill="#7f96e6" transform="rotate(0 39.1 172.5)"/><circle cx="39.1" cy="171.5" r="2.5" fill="#fff"/><ellipse cx="50.7" cy="174.5" rx="7.4" ry="6.4" fill="#6d86dd" transform="rotate(28 50.7 172.5)"/><ellipse cx="27.1" cy="181.2" rx="7.8" ry="6.7" fill="#7f96e6" transform="rotate(-28 27.1 179.2)"/><ellipse cx="39.3" cy="179.2" rx="8.2" ry="7.0" fill="#5b74cf" transform="rotate(0 39.3 179.2)"/><circle cx="39.3" cy="178.2" r="2.6" fill="#fff"/><ellipse cx="51.6" cy="181.2" rx="8.0" ry="6.9" fill="#5b74cf" transform="rotate(28 51.6 179.2)"/><path d="M100 232Q100 143 91 54" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M100 214L124 204" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="132" cy="204" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 124 204)"/><ellipse cx="132" cy="204" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 124 204)"/><ellipse cx="132" cy="204" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 124 204)"/><ellipse cx="132" cy="204" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 124 204)"/><ellipse cx="132" cy="204" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 124 204)"/><path d="M100 189L76 179" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="68" cy="179" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 76 179)"/><ellipse cx="68" cy="179" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 76 179)"/><ellipse cx="68" cy="179" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 76 179)"/><ellipse cx="68" cy="179" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 76 179)"/><ellipse cx="68" cy="179" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 76 179)"/><ellipse cx="88.6" cy="56.0" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(-28 88.6 54.0)"/><ellipse cx="91.5" cy="54.0" rx="3.0" ry="2.6" fill="#f4f3ea" transform="rotate(0 91.5 54.0)"/><ellipse cx="94.3" cy="56.0" rx="3.2" ry="2.7" fill="#f4f3ea" transform="rotate(28 94.3 54.0)"/><ellipse cx="87.6" cy="66.0" rx="3.3" ry="2.9" fill="#f4f3ea" transform="rotate(-28 87.6 64.0)"/><ellipse cx="92.4" cy="64.0" rx="3.8" ry="3.3" fill="#f4f3ea" transform="rotate(0 92.4 64.0)"/><ellipse cx="97.1" cy="66.0" rx="3.9" ry="3.3" fill="#f4f3ea" transform="rotate(28 97.1 64.0)"/><ellipse cx="87.4" cy="75.9" rx="4.4" ry="3.7" fill="#7f96e6" transform="rotate(-28 87.4 73.9)"/><ellipse cx="93.3" cy="73.9" rx="4.0" ry="3.4" fill="#5b74cf" transform="rotate(0 93.3 73.9)"/><ellipse cx="99.2" cy="75.9" rx="4.2" ry="3.6" fill="#5b74cf" transform="rotate(28 99.2 73.9)"/><ellipse cx="87.2" cy="85.9" rx="4.9" ry="4.2" fill="#7f96e6" transform="rotate(-28 87.2 83.9)"/><ellipse cx="94.1" cy="83.9" rx="4.9" ry="4.2" fill="#6d86dd" transform="rotate(0 94.1 83.9)"/><ellipse cx="101.0" cy="85.9" rx="4.6" ry="3.9" fill="#5b74cf" transform="rotate(28 101.0 83.9)"/><ellipse cx="87.1" cy="95.9" rx="4.6" ry="4.0" fill="#7f96e6" transform="rotate(-28 87.1 93.9)"/><ellipse cx="94.9" cy="93.9" rx="5.2" ry="4.5" fill="#7f96e6" transform="rotate(0 94.9 93.9)"/><circle cx="94.9" cy="92.9" r="2.0" fill="#fff"/><ellipse cx="102.7" cy="95.9" rx="5.1" ry="4.4" fill="#7f96e6" transform="rotate(28 102.7 93.9)"/><ellipse cx="86.9" cy="105.8" rx="5.9" ry="5.0" fill="#7f96e6" transform="rotate(-28 86.9 103.8)"/><ellipse cx="95.6" cy="103.8" rx="5.7" ry="4.9" fill="#5b74cf" transform="rotate(0 95.6 103.8)"/><circle cx="95.6" cy="102.8" r="2.1" fill="#fff"/><ellipse cx="104.2" cy="105.8" rx="5.3" ry="4.6" fill="#7f96e6" transform="rotate(28 104.2 103.8)"/><ellipse cx="86.8" cy="115.8" rx="5.8" ry="5.0" fill="#5b74cf" transform="rotate(-28 86.8 113.8)"/><ellipse cx="96.2" cy="113.8" rx="5.5" ry="4.7" fill="#7f96e6" transform="rotate(0 96.2 113.8)"/><circle cx="96.2" cy="112.8" r="2.2" fill="#fff"/><ellipse cx="105.7" cy="115.8" rx="5.6" ry="4.8" fill="#6d86dd" transform="rotate(28 105.7 113.8)"/><ellipse cx="86.7" cy="125.8" rx="5.9" ry="5.1" fill="#5b74cf" transform="rotate(-28 86.7 123.8)"/><ellipse cx="96.8" cy="123.8" rx="6.3" ry="5.4" fill="#6d86dd" transform="rotate(0 96.8 123.8)"/><circle cx="96.8" cy="122.8" r="2.3" fill="#fff"/><ellipse cx="107.0" cy="125.8" rx="5.9" ry="5.1" fill="#5b74cf" transform="rotate(28 107.0 123.8)"/><ellipse cx="86.5" cy="135.7" rx="6.7" ry="5.8" fill="#5b74cf" transform="rotate(-28 86.5 133.7)"/><ellipse cx="97.4" cy="133.7" rx="7.4" ry="6.4" fill="#5b74cf" transform="rotate(0 97.4 133.7)"/><circle cx="97.4" cy="132.7" r="2.4" fill="#fff"/><ellipse cx="108.3" cy="135.7" rx="7.4" ry="6.3" fill="#5b74cf" transform="rotate(28 108.3 133.7)"/><ellipse cx="86.3" cy="145.7" rx="7.6" ry="6.6" fill="#5b74cf" transform="rotate(-28 86.3 143.7)"/><ellipse cx="97.9" cy="143.7" rx="7.6" ry="6.5" fill="#5b74cf" transform="rotate(0 97.9 143.7)"/><circle cx="97.9" cy="142.7" r="2.5" fill="#fff"/><ellipse cx="109.5" cy="145.7" rx="8.0" ry="6.9" fill="#5b74cf" transform="rotate(28 109.5 143.7)"/><ellipse cx="86.1" cy="155.7" rx="7.1" ry="6.1" fill="#6d86dd" transform="rotate(-28 86.1 153.7)"/><ellipse cx="98.3" cy="153.7" rx="7.4" ry="6.3" fill="#6d86dd" transform="rotate(0 98.3 153.7)"/><circle cx="98.3" cy="152.7" r="2.6" fill="#fff"/><ellipse cx="110.6" cy="155.7" rx="7.0" ry="6.1" fill="#6d86dd" transform="rotate(28 110.6 153.7)"/><path d="M160 232Q160 162 167 92" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M160 220L136 210" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="128" cy="210" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 136 210)"/><ellipse cx="128" cy="210" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 136 210)"/><ellipse cx="128" cy="210" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 136 210)"/><ellipse cx="128" cy="210" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 136 210)"/><ellipse cx="128" cy="210" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 136 210)"/><path d="M160 200L184 190" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="192" cy="190" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 184 190)"/><ellipse cx="192" cy="190" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 184 190)"/><ellipse cx="192" cy="190" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 184 190)"/><ellipse cx="192" cy="190" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 184 190)"/><ellipse cx="192" cy="190" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 184 190)"/><ellipse cx="163.7" cy="94.0" rx="3.1" ry="2.6" fill="#f4f3ea" transform="rotate(-28 163.7 92.0)"/><ellipse cx="166.6" cy="92.0" rx="3.0" ry="2.6" fill="#f4f3ea" transform="rotate(0 166.6 92.0)"/><ellipse cx="169.5" cy="94.0" rx="3.2" ry="2.8" fill="#f4f3ea" transform="rotate(28 169.5 92.0)"/><ellipse cx="161.2" cy="101.8" rx="3.7" ry="3.2" fill="#f4f3ea" transform="rotate(-28 161.2 99.8)"/><ellipse cx="165.9" cy="99.8" rx="3.5" ry="3.0" fill="#f4f3ea" transform="rotate(0 165.9 99.8)"/><ellipse cx="170.6" cy="101.8" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(28 170.6 99.8)"/><ellipse cx="159.3" cy="109.7" rx="4.5" ry="3.9" fill="#7f96e6" transform="rotate(-28 159.3 107.7)"/><ellipse cx="165.2" cy="107.7" rx="4.3" ry="3.7" fill="#7f96e6" transform="rotate(0 165.2 107.7)"/><ellipse cx="171.1" cy="109.7" rx="4.1" ry="3.5" fill="#6d86dd" transform="rotate(28 171.1 107.7)"/><ellipse cx="157.7" cy="117.5" rx="4.9" ry="4.2" fill="#7f96e6" transform="rotate(-28 157.7 115.5)"/><ellipse cx="164.6" cy="115.5" rx="4.5" ry="3.9" fill="#5b74cf" transform="rotate(0 164.6 115.5)"/><ellipse cx="171.5" cy="117.5" rx="4.2" ry="3.6" fill="#5b74cf" transform="rotate(28 171.5 115.5)"/><ellipse cx="156.2" cy="125.4" rx="4.9" ry="4.2" fill="#7f96e6" transform="rotate(-28 156.2 123.4)"/><ellipse cx="164.0" cy="123.4" rx="4.6" ry="4.0" fill="#6d86dd" transform="rotate(0 164.0 123.4)"/><circle cx="164.0" cy="122.4" r="2.0" fill="#fff"/><ellipse cx="171.8" cy="125.4" rx="5.0" ry="4.3" fill="#6d86dd" transform="rotate(28 171.8 123.4)"/><ellipse cx="154.8" cy="133.2" rx="5.3" ry="4.6" fill="#6d86dd" transform="rotate(-28 154.8 131.2)"/><ellipse cx="163.4" cy="131.2" rx="5.1" ry="4.4" fill="#6d86dd" transform="rotate(0 163.4 131.2)"/><circle cx="163.4" cy="130.2" r="2.1" fill="#fff"/><ellipse cx="172.1" cy="133.2" rx="5.1" ry="4.4" fill="#7f96e6" transform="rotate(28 172.1 131.2)"/><ellipse cx="153.5" cy="141.0" rx="6.5" ry="5.6" fill="#6d86dd" transform="rotate(-28 153.5 139.0)"/><ellipse cx="162.9" cy="139.0" rx="5.4" ry="4.6" fill="#7f96e6" transform="rotate(0 162.9 139.0)"/><circle cx="162.9" cy="138.0" r="2.2" fill="#fff"/><ellipse cx="172.3" cy="141.0" rx="6.1" ry="5.2" fill="#6d86dd" transform="rotate(28 172.3 139.0)"/><ellipse cx="152.3" cy="148.9" rx="6.6" ry="5.7" fill="#6d86dd" transform="rotate(-28 152.3 146.9)"/><ellipse cx="162.4" cy="146.9" rx="6.6" ry="5.6" fill="#5b74cf" transform="rotate(0 162.4 146.9)"/><circle cx="162.4" cy="145.9" r="2.3" fill="#fff"/><ellipse cx="172.6" cy="148.9" rx="5.9" ry="5.1" fill="#5b74cf" transform="rotate(28 172.6 146.9)"/><ellipse cx="151.1" cy="156.7" rx="7.6" ry="6.5" fill="#5b74cf" transform="rotate(-28 151.1 154.7)"/><ellipse cx="162.0" cy="154.7" rx="6.9" ry="5.9" fill="#5b74cf" transform="rotate(0 162.0 154.7)"/><circle cx="162.0" cy="153.7" r="2.4" fill="#fff"/><ellipse cx="172.9" cy="156.7" rx="6.3" ry="5.4" fill="#5b74cf" transform="rotate(28 172.9 154.7)"/><ellipse cx="150.1" cy="164.6" rx="7.7" ry="6.6" fill="#6d86dd" transform="rotate(-28 150.1 162.6)"/><ellipse cx="161.6" cy="162.6" rx="7.0" ry="6.0" fill="#7f96e6" transform="rotate(0 161.6 162.6)"/><circle cx="161.6" cy="161.6" r="2.5" fill="#fff"/><ellipse cx="173.2" cy="164.6" rx="6.8" ry="5.9" fill="#7f96e6" transform="rotate(28 173.2 162.6)"/><ellipse cx="149.0" cy="172.4" rx="7.3" ry="6.3" fill="#6d86dd" transform="rotate(-28 149.0 170.4)"/><ellipse cx="161.3" cy="170.4" rx="7.6" ry="6.5" fill="#7f96e6" transform="rotate(0 161.3 170.4)"/><circle cx="161.3" cy="169.4" r="2.6" fill="#fff"/><ellipse cx="173.5" cy="172.4" rx="7.9" ry="6.8" fill="#7f96e6" transform="rotate(28 173.5 170.4)"/><path d="M218 232Q218 130 209 27" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M218 209L242 199" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="250" cy="199" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 242 199)"/><ellipse cx="250" cy="199" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 242 199)"/><ellipse cx="250" cy="199" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 242 199)"/><ellipse cx="250" cy="199" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 242 199)"/><ellipse cx="250" cy="199" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 242 199)"/><path d="M218 180L194 170" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="186" cy="170" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 194 170)"/><ellipse cx="186" cy="170" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 194 170)"/><ellipse cx="186" cy="170" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 194 170)"/><ellipse cx="186" cy="170" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 194 170)"/><ellipse cx="186" cy="170" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 194 170)"/><ellipse cx="205.7" cy="29.0" rx="3.3" ry="2.9" fill="#f4f3ea" transform="rotate(-28 205.7 27.0)"/><ellipse cx="208.5" cy="27.0" rx="3.0" ry="2.6" fill="#f4f3ea" transform="rotate(0 208.5 27.0)"/><ellipse cx="211.4" cy="29.0" rx="3.1" ry="2.7" fill="#f4f3ea" transform="rotate(28 211.4 27.0)"/><ellipse cx="204.8" cy="40.5" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(-28 204.8 38.5)"/><ellipse cx="209.6" cy="38.5" rx="3.9" ry="3.3" fill="#f4f3ea" transform="rotate(0 209.6 38.5)"/><ellipse cx="214.3" cy="40.5" rx="3.7" ry="3.2" fill="#f4f3ea" transform="rotate(28 214.3 38.5)"/><ellipse cx="204.6" cy="52.0" rx="4.0" ry="3.4" fill="#7f96e6" transform="rotate(-28 204.6 50.0)"/><ellipse cx="210.5" cy="50.0" rx="4.2" ry="3.6" fill="#6d86dd" transform="rotate(0 210.5 50.0)"/><ellipse cx="216.5" cy="52.0" rx="4.4" ry="3.8" fill="#6d86dd" transform="rotate(28 216.5 50.0)"/><ellipse cx="204.5" cy="63.4" rx="4.8" ry="4.1" fill="#5b74cf" transform="rotate(-28 204.5 61.4)"/><ellipse cx="211.5" cy="61.4" rx="4.3" ry="3.7" fill="#6d86dd" transform="rotate(0 211.5 61.4)"/><ellipse cx="218.4" cy="63.4" rx="4.4" ry="3.8" fill="#5b74cf" transform="rotate(28 218.4 61.4)"/><ellipse cx="204.5" cy="74.9" rx="5.5" ry="4.8" fill="#6d86dd" transform="rotate(-28 204.5 72.9)"/><ellipse cx="212.3" cy="72.9" rx="5.0" ry="4.3" fill="#5b74cf" transform="rotate(0 212.3 72.9)"/><circle cx="212.3" cy="71.9" r="2.0" fill="#fff"/><ellipse cx="220.1" cy="74.9" rx="5.2" ry="4.5" fill="#6d86dd" transform="rotate(28 220.1 72.9)"/><ellipse cx="204.5" cy="86.4" rx="5.4" ry="4.7" fill="#5b74cf" transform="rotate(-28 204.5 84.4)"/><ellipse cx="213.1" cy="84.4" rx="6.0" ry="5.2" fill="#7f96e6" transform="rotate(0 213.1 84.4)"/><circle cx="213.1" cy="83.4" r="2.1" fill="#fff"/><ellipse cx="221.7" cy="86.4" rx="5.0" ry="4.3" fill="#5b74cf" transform="rotate(28 221.7 84.4)"/><ellipse cx="204.4" cy="97.9" rx="5.6" ry="4.8" fill="#6d86dd" transform="rotate(-28 204.4 95.9)"/><ellipse cx="213.8" cy="95.9" rx="5.8" ry="5.0" fill="#6d86dd" transform="rotate(0 213.8 95.9)"/><circle cx="213.8" cy="94.9" r="2.2" fill="#fff"/><ellipse cx="223.3" cy="97.9" rx="6.1" ry="5.3" fill="#5b74cf" transform="rotate(28 223.3 95.9)"/><ellipse cx="204.3" cy="109.4" rx="6.9" ry="5.9" fill="#7f96e6" transform="rotate(-28 204.3 107.4)"/><ellipse cx="214.5" cy="107.4" rx="6.9" ry="6.0" fill="#5b74cf" transform="rotate(0 214.5 107.4)"/><circle cx="214.5" cy="106.4" r="2.3" fill="#fff"/><ellipse cx="224.7" cy="109.4" rx="6.8" ry="5.9" fill="#5b74cf" transform="rotate(28 224.7 107.4)"/><ellipse cx="204.2" cy="120.8" rx="7.3" ry="6.3" fill="#6d86dd" transform="rotate(-28 204.2 118.8)"/><ellipse cx="215.1" cy="118.8" rx="7.4" ry="6.4" fill="#6d86dd" transform="rotate(0 215.1 118.8)"/><circle cx="215.1" cy="117.8" r="2.4" fill="#fff"/><ellipse cx="226.0" cy="120.8" rx="7.2" ry="6.2" fill="#7f96e6" transform="rotate(28 226.0 118.8)"/><ellipse cx="204.1" cy="132.3" rx="7.9" ry="6.8" fill="#5b74cf" transform="rotate(-28 204.1 130.3)"/><ellipse cx="215.7" cy="130.3" rx="7.8" ry="6.7" fill="#5b74cf" transform="rotate(0 215.7 130.3)"/><circle cx="215.7" cy="129.3" r="2.5" fill="#fff"/><ellipse cx="227.2" cy="132.3" rx="6.7" ry="5.8" fill="#5b74cf" transform="rotate(28 227.2 130.3)"/><ellipse cx="203.9" cy="143.8" rx="7.6" ry="6.6" fill="#7f96e6" transform="rotate(-28 203.9 141.8)"/><ellipse cx="216.2" cy="141.8" rx="8.2" ry="7.0" fill="#5b74cf" transform="rotate(0 216.2 141.8)"/><circle cx="216.2" cy="140.8" r="2.6" fill="#fff"/><ellipse cx="228.4" cy="143.8" rx="8.2" ry="7.0" fill="#6d86dd" transform="rotate(28 228.4 141.8)"/><path d="M280 232Q280 153 273 74" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M280 217L256 207" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="248" cy="207" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 256 207)"/><ellipse cx="248" cy="207" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 256 207)"/><ellipse cx="248" cy="207" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 256 207)"/><ellipse cx="248" cy="207" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 256 207)"/><ellipse cx="248" cy="207" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 256 207)"/><path d="M280 195L256 185" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="248" cy="185" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 256 185)"/><ellipse cx="248" cy="185" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 256 185)"/><ellipse cx="248" cy="185" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 256 185)"/><ellipse cx="248" cy="185" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 256 185)"/><ellipse cx="248" cy="185" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 256 185)"/><ellipse cx="270.5" cy="76.0" rx="3.0" ry="2.6" fill="#f4f3ea" transform="rotate(-28 270.5 74.0)"/><ellipse cx="273.4" cy="74.0" rx="3.5" ry="3.0" fill="#f4f3ea" transform="rotate(0 273.4 74.0)"/><ellipse cx="276.3" cy="76.0" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(28 276.3 74.0)"/><ellipse cx="269.4" cy="84.8" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(-28 269.4 82.8)"/><ellipse cx="274.1" cy="82.8" rx="3.9" ry="3.4" fill="#f4f3ea" transform="rotate(0 274.1 82.8)"/><ellipse cx="278.9" cy="84.8" rx="4.0" ry="3.4" fill="#f4f3ea" transform="rotate(28 278.9 82.8)"/><ellipse cx="268.9" cy="93.7" rx="4.5" ry="3.9" fill="#7f96e6" transform="rotate(-28 268.9 91.7)"/><ellipse cx="274.8" cy="91.7" rx="4.2" ry="3.6" fill="#6d86dd" transform="rotate(0 274.8 91.7)"/><ellipse cx="280.7" cy="93.7" rx="3.7" ry="3.2" fill="#6d86dd" transform="rotate(28 280.7 91.7)"/><ellipse cx="268.5" cy="102.5" rx="4.7" ry="4.1" fill="#7f96e6" transform="rotate(-28 268.5 100.5)"/><ellipse cx="275.4" cy="100.5" rx="4.8" ry="4.1" fill="#7f96e6" transform="rotate(0 275.4 100.5)"/><ellipse cx="282.3" cy="102.5" rx="4.5" ry="3.9" fill="#6d86dd" transform="rotate(28 282.3 100.5)"/><ellipse cx="268.2" cy="111.4" rx="5.4" ry="4.6" fill="#6d86dd" transform="rotate(-28 268.2 109.4)"/><ellipse cx="276.0" cy="109.4" rx="4.6" ry="3.9" fill="#6d86dd" transform="rotate(0 276.0 109.4)"/><circle cx="276.0" cy="108.4" r="2.0" fill="#fff"/><ellipse cx="283.8" cy="111.4" rx="4.8" ry="4.2" fill="#6d86dd" transform="rotate(28 283.8 109.4)"/><ellipse cx="267.9" cy="120.2" rx="5.8" ry="5.0" fill="#6d86dd" transform="rotate(-28 267.9 118.2)"/><ellipse cx="276.6" cy="118.2" rx="5.2" ry="4.5" fill="#5b74cf" transform="rotate(0 276.6 118.2)"/><circle cx="276.6" cy="117.2" r="2.1" fill="#fff"/><ellipse cx="285.2" cy="120.2" rx="5.9" ry="5.0" fill="#5b74cf" transform="rotate(28 285.2 118.2)"/><ellipse cx="267.7" cy="129.1" rx="6.4" ry="5.5" fill="#6d86dd" transform="rotate(-28 267.7 127.1)"/><ellipse cx="277.1" cy="127.1" rx="6.4" ry="5.5" fill="#5b74cf" transform="rotate(0 277.1 127.1)"/><circle cx="277.1" cy="126.1" r="2.2" fill="#fff"/><ellipse cx="286.5" cy="129.1" rx="6.1" ry="5.2" fill="#7f96e6" transform="rotate(28 286.5 127.1)"/><ellipse cx="267.4" cy="137.9" rx="6.3" ry="5.4" fill="#7f96e6" transform="rotate(-28 267.4 135.9)"/><ellipse cx="277.6" cy="135.9" rx="5.9" ry="5.1" fill="#7f96e6" transform="rotate(0 277.6 135.9)"/><circle cx="277.6" cy="134.9" r="2.3" fill="#fff"/><ellipse cx="287.7" cy="137.9" rx="6.5" ry="5.5" fill="#6d86dd" transform="rotate(28 287.7 135.9)"/><ellipse cx="267.1" cy="146.8" rx="7.4" ry="6.4" fill="#6d86dd" transform="rotate(-28 267.1 144.8)"/><ellipse cx="278.0" cy="144.8" rx="7.0" ry="6.0" fill="#6d86dd" transform="rotate(0 278.0 144.8)"/><circle cx="278.0" cy="143.8" r="2.4" fill="#fff"/><ellipse cx="288.9" cy="146.8" rx="6.4" ry="5.5" fill="#6d86dd" transform="rotate(28 288.9 144.8)"/><ellipse cx="266.8" cy="155.6" rx="7.5" ry="6.5" fill="#5b74cf" transform="rotate(-28 266.8 153.6)"/><ellipse cx="278.4" cy="153.6" rx="7.4" ry="6.4" fill="#6d86dd" transform="rotate(0 278.4 153.6)"/><circle cx="278.4" cy="152.6" r="2.5" fill="#fff"/><ellipse cx="290.0" cy="155.6" rx="7.6" ry="6.5" fill="#5b74cf" transform="rotate(28 290.0 153.6)"/><ellipse cx="266.5" cy="164.5" rx="7.9" ry="6.8" fill="#7f96e6" transform="rotate(-28 266.5 162.5)"/><ellipse cx="278.7" cy="162.5" rx="8.4" ry="7.2" fill="#6d86dd" transform="rotate(0 278.7 162.5)"/><circle cx="278.7" cy="161.5" r="2.6" fill="#fff"/><ellipse cx="291.0" cy="164.5" rx="7.4" ry="6.4" fill="#6d86dd" transform="rotate(28 291.0 162.5)"/><path d="M338 232Q338 137 334 42" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M338 212L314 202" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="306" cy="202" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(100 314 202)"/><ellipse cx="306" cy="202" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(140 314 202)"/><ellipse cx="306" cy="202" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(180 314 202)"/><ellipse cx="306" cy="202" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(220 314 202)"/><ellipse cx="306" cy="202" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(260 314 202)"/><path d="M338 185L362 175" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="370" cy="175" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 362 175)"/><ellipse cx="370" cy="175" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 362 175)"/><ellipse cx="370" cy="175" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 362 175)"/><ellipse cx="370" cy="175" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 362 175)"/><ellipse cx="370" cy="175" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 362 175)"/><ellipse cx="330.7" cy="44.0" rx="3.2" ry="2.8" fill="#f4f3ea" transform="rotate(-28 330.7 42.0)"/><ellipse cx="333.5" cy="42.0" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(0 333.5 42.0)"/><ellipse cx="336.4" cy="44.0" rx="3.5" ry="3.0" fill="#f4f3ea" transform="rotate(28 336.4 42.0)"/><ellipse cx="329.3" cy="54.6" rx="3.6" ry="3.1" fill="#f4f3ea" transform="rotate(-28 329.3 52.6)"/><ellipse cx="334.0" cy="52.6" rx="3.7" ry="3.2" fill="#f4f3ea" transform="rotate(0 334.0 52.6)"/><ellipse cx="338.8" cy="54.6" rx="3.7" ry="3.2" fill="#f4f3ea" transform="rotate(28 338.8 52.6)"/><ellipse cx="328.6" cy="65.3" rx="3.9" ry="3.3" fill="#7f96e6" transform="rotate(-28 328.6 63.3)"/><ellipse cx="334.5" cy="63.3" rx="4.1" ry="3.5" fill="#5b74cf" transform="rotate(0 334.5 63.3)"/><ellipse cx="340.4" cy="65.3" rx="4.4" ry="3.8" fill="#7f96e6" transform="rotate(28 340.4 63.3)"/><ellipse cx="328.0" cy="75.9" rx="5.0" ry="4.3" fill="#7f96e6" transform="rotate(-28 328.0 73.9)"/><ellipse cx="334.9" cy="73.9" rx="4.6" ry="4.0" fill="#7f96e6" transform="rotate(0 334.9 73.9)"/><ellipse cx="341.8" cy="75.9" rx="5.0" ry="4.3" fill="#5b74cf" transform="rotate(28 341.8 73.9)"/><ellipse cx="327.5" cy="86.6" rx="5.4" ry="4.6" fill="#6d86dd" transform="rotate(-28 327.5 84.6)"/><ellipse cx="335.3" cy="84.6" rx="5.0" ry="4.3" fill="#6d86dd" transform="rotate(0 335.3 84.6)"/><circle cx="335.3" cy="83.6" r="2.0" fill="#fff"/><ellipse cx="343.1" cy="86.6" rx="5.0" ry="4.3" fill="#5b74cf" transform="rotate(28 343.1 84.6)"/><ellipse cx="327.0" cy="97.2" rx="5.7" ry="4.9" fill="#6d86dd" transform="rotate(-28 327.0 95.2)"/><ellipse cx="335.7" cy="95.2" rx="5.0" ry="4.3" fill="#5b74cf" transform="rotate(0 335.7 95.2)"/><circle cx="335.7" cy="94.2" r="2.1" fill="#fff"/><ellipse cx="344.3" cy="97.2" rx="5.3" ry="4.5" fill="#7f96e6" transform="rotate(28 344.3 95.2)"/><ellipse cx="326.6" cy="107.8" rx="6.4" ry="5.5" fill="#6d86dd" transform="rotate(-28 326.6 105.8)"/><ellipse cx="336.0" cy="105.8" rx="6.5" ry="5.6" fill="#6d86dd" transform="rotate(0 336.0 105.8)"/><circle cx="336.0" cy="104.8" r="2.2" fill="#fff"/><ellipse cx="345.5" cy="107.8" rx="6.2" ry="5.3" fill="#7f96e6" transform="rotate(28 345.5 105.8)"/><ellipse cx="326.2" cy="118.5" rx="6.1" ry="5.2" fill="#6d86dd" transform="rotate(-28 326.2 116.5)"/><ellipse cx="336.4" cy="116.5" rx="7.0" ry="6.0" fill="#6d86dd" transform="rotate(0 336.4 116.5)"/><circle cx="336.4" cy="115.5" r="2.3" fill="#fff"/><ellipse cx="346.5" cy="118.5" rx="6.7" ry="5.8" fill="#6d86dd" transform="rotate(28 346.5 116.5)"/><ellipse cx="325.8" cy="129.1" rx="6.7" ry="5.8" fill="#6d86dd" transform="rotate(-28 325.8 127.1)"/><ellipse cx="336.6" cy="127.1" rx="6.4" ry="5.5" fill="#5b74cf" transform="rotate(0 336.6 127.1)"/><circle cx="336.6" cy="126.1" r="2.4" fill="#fff"/><ellipse cx="347.5" cy="129.1" rx="7.3" ry="6.3" fill="#7f96e6" transform="rotate(28 347.5 127.1)"/><ellipse cx="325.3" cy="139.8" rx="7.6" ry="6.6" fill="#6d86dd" transform="rotate(-28 325.3 137.8)"/><ellipse cx="336.9" cy="137.8" rx="7.2" ry="6.2" fill="#7f96e6" transform="rotate(0 336.9 137.8)"/><circle cx="336.9" cy="136.8" r="2.5" fill="#fff"/><ellipse cx="348.5" cy="139.8" rx="6.9" ry="5.9" fill="#5b74cf" transform="rotate(28 348.5 137.8)"/><ellipse cx="324.9" cy="150.4" rx="7.2" ry="6.2" fill="#5b74cf" transform="rotate(-28 324.9 148.4)"/><ellipse cx="337.1" cy="148.4" rx="7.1" ry="6.1" fill="#5b74cf" transform="rotate(0 337.1 148.4)"/><circle cx="337.1" cy="147.4" r="2.6" fill="#fff"/><ellipse cx="349.4" cy="150.4" rx="7.7" ry="6.7" fill="#7f96e6" transform="rotate(28 349.4 148.4)"/><path d="M388 232Q388 170 392 107" stroke="#5f8f6b" stroke-width="3" fill="none"/><path d="M388 222L412 212" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="420" cy="212" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 412 212)"/><ellipse cx="420" cy="212" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 412 212)"/><ellipse cx="420" cy="212" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 412 212)"/><ellipse cx="420" cy="212" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 412 212)"/><ellipse cx="420" cy="212" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 412 212)"/><path d="M388 204L412 194" stroke="#5f8f6b" stroke-width="2"/><ellipse cx="420" cy="194" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-80 412 194)"/><ellipse cx="420" cy="194" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(-40 412 194)"/><ellipse cx="420" cy="194" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(0 412 194)"/><ellipse cx="420" cy="194" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(40 412 194)"/><ellipse cx="420" cy="194" rx="11" ry="3.6" fill="#5f8f6b" transform="rotate(80 412 194)"/><ellipse cx="389.2" cy="109.0" rx="3.2" ry="2.8" fill="#f4f3ea" transform="rotate(-28 389.2 107.0)"/><ellipse cx="392.1" cy="107.0" rx="3.1" ry="2.6" fill="#f4f3ea" transform="rotate(0 392.1 107.0)"/><ellipse cx="394.9" cy="109.0" rx="3.5" ry="3.0" fill="#f4f3ea" transform="rotate(28 394.9 107.0)"/><ellipse cx="386.9" cy="116.0" rx="3.4" ry="2.9" fill="#f4f3ea" transform="rotate(-28 386.9 114.0)"/><ellipse cx="391.6" cy="114.0" rx="4.0" ry="3.4" fill="#f4f3ea" transform="rotate(0 391.6 114.0)"/><ellipse cx="396.4" cy="116.0" rx="3.5" ry="3.0" fill="#f4f3ea" transform="rotate(28 396.4 114.0)"/><ellipse cx="385.3" cy="123.0" rx="3.8" ry="3.2" fill="#6d86dd" transform="rotate(-28 385.3 121.0)"/><ellipse cx="391.2" cy="121.0" rx="3.7" ry="3.2" fill="#5b74cf" transform="rotate(0 391.2 121.0)"/><ellipse cx="397.1" cy="123.0" rx="3.9" ry="3.4" fill="#6d86dd" transform="rotate(28 397.1 121.0)"/><ellipse cx="383.9" cy="130.0" rx="4.9" ry="4.2" fill="#6d86dd" transform="rotate(-28 383.9 128.0)"/><ellipse cx="390.8" cy="128.0" rx="4.9" ry="4.2" fill="#7f96e6" transform="rotate(0 390.8 128.0)"/><ellipse cx="397.7" cy="130.0" rx="4.5" ry="3.9" fill="#5b74cf" transform="rotate(28 397.7 128.0)"/><ellipse cx="382.6" cy="137.0" rx="5.5" ry="4.7" fill="#7f96e6" transform="rotate(-28 382.6 135.0)"/><ellipse cx="390.4" cy="135.0" rx="5.0" ry="4.3" fill="#7f96e6" transform="rotate(0 390.4 135.0)"/><circle cx="390.4" cy="134.0" r="2.0" fill="#fff"/><ellipse cx="398.3" cy="137.0" rx="4.6" ry="4.0" fill="#5b74cf" transform="rotate(28 398.3 135.0)"/><ellipse cx="381.5" cy="144.0" rx="5.8" ry="5.0" fill="#6d86dd" transform="rotate(-28 381.5 142.0)"/><ellipse cx="390.1" cy="142.0" rx="5.4" ry="4.7" fill="#6d86dd" transform="rotate(0 390.1 142.0)"/><circle cx="390.1" cy="141.0" r="2.1" fill="#fff"/><ellipse cx="398.7" cy="144.0" rx="5.2" ry="4.5" fill="#6d86dd" transform="rotate(28 398.7 142.0)"/><ellipse cx="380.4" cy="151.0" rx="6.1" ry="5.3" fill="#6d86dd" transform="rotate(-28 380.4 149.0)"/><ellipse cx="389.8" cy="149.0" rx="5.5" ry="4.7" fill="#5b74cf" transform="rotate(0 389.8 149.0)"/><circle cx="389.8" cy="148.0" r="2.2" fill="#fff"/><ellipse cx="399.2" cy="151.0" rx="5.4" ry="4.7" fill="#6d86dd" transform="rotate(28 399.2 149.0)"/><ellipse cx="379.3" cy="158.0" rx="6.4" ry="5.5" fill="#6d86dd" transform="rotate(-28 379.3 156.0)"/><ellipse cx="389.5" cy="156.0" rx="7.1" ry="6.1" fill="#5b74cf" transform="rotate(0 389.5 156.0)"/><circle cx="389.5" cy="155.0" r="2.3" fill="#fff"/><ellipse cx="399.7" cy="158.0" rx="7.0" ry="6.0" fill="#5b74cf" transform="rotate(28 399.7 156.0)"/><ellipse cx="378.4" cy="165.0" rx="7.0" ry="6.1" fill="#5b74cf" transform="rotate(-28 378.4 163.0)"/><ellipse cx="389.2" cy="163.0" rx="6.9" ry="5.9" fill="#6d86dd" transform="rotate(0 389.2 163.0)"/><circle cx="389.2" cy="162.0" r="2.4" fill="#fff"/><ellipse cx="400.1" cy="165.0" rx="7.5" ry="6.4" fill="#6d86dd" transform="rotate(28 400.1 163.0)"/><ellipse cx="377.4" cy="172.0" rx="7.0" ry="6.0" fill="#6d86dd" transform="rotate(-28 377.4 170.0)"/><ellipse cx="389.0" cy="170.0" rx="6.9" ry="5.9" fill="#6d86dd" transform="rotate(0 389.0 170.0)"/><circle cx="389.0" cy="169.0" r="2.5" fill="#fff"/><ellipse cx="400.6" cy="172.0" rx="7.5" ry="6.5" fill="#5b74cf" transform="rotate(28 400.6 170.0)"/><ellipse cx="376.5" cy="179.0" rx="8.2" ry="7.1" fill="#7f96e6" transform="rotate(-28 376.5 177.0)"/><ellipse cx="388.8" cy="177.0" rx="7.7" ry="6.6" fill="#5b74cf" transform="rotate(0 388.8 177.0)"/><circle cx="388.8" cy="176.0" r="2.6" fill="#fff"/><ellipse cx="401.0" cy="179.0" rx="7.3" ry="6.3" fill="#7f96e6" transform="rotate(28 401.0 177.0)"/></svg>
       <div class="kit-band-copy">
         <h2>Free backyard style guide, <em>plus bluebonnet seeds</em></h2>
         <p>Styles, color palettes, and every fence, deck and patio option drawn out. Get it free, and we'll mail you a packet of Texas bluebonnet seeds for next fall.</p>
@@ -3481,95 +3677,6 @@ body .nd-award-inner{grid-template-columns:130px 1fr;gap:18px;text-align:left}bo
     <h2 id="areas-title">Austin and the towns around it</h2>
     <p>We&rsquo;re based in Austin and build across Travis, Hays and Williamson counties: <a href="georgetown-contractor.html">Georgetown</a>, <a href="leander-contractor.html">Leander</a>, <a href="cedar-park-contractor.html">Cedar Park</a>, <a href="round-rock-contractor.html">Round Rock</a>, <a href="pflugerville-contractor.html">Pflugerville</a>, <a href="lakeway-contractor.html">Lakeway</a>, <a href="south-austin-contractor.html">South Austin</a>, <a href="dripping-springs-contractor.html">Dripping Springs</a>, <a href="manchaca-contractor.html">Manchaca</a>, <a href="buda-contractor.html">Buda</a> and <a href="kyle-contractor.html">Kyle</a>.</p>
     <p>Don&rsquo;t see yours? <a href="tel:5125873914">Call or text (512) 587-3914</a> and ask.</p>
-  </div>
-</section>
-
-<section class="why" id="about">
-  <span id="why" aria-hidden="true"></span>
-  
-  <div class="container reveal">
-    <div class="why-inner">
-      <h2>I'm John. We build work I'd be <em>proud to put my name on</em></h2>
-      <p class="why-text">JB Contracting ATX is me, my wife Brooke, and our crew. We build decks, roofs, fences, pergolas, siding, and hardscape across greater Austin.</p>
-
-      <p class="why-text">Over a decade building across Central Texas. Since 2024, under my own name. Long enough to know what this soil does to a footing that was not dug deep enough, and what a Hill Country wind finds in a cover that was not braced right.</p>
-      <p class="why-text">We keep it small on purpose. When you call, you talk to me. When the crew shows up at your house, they're the same people we work with project after project.</p>
-      <div class="why-signoff">John Bernard, Owner</div>
-      <p style="margin-top:14px"><a href="about.html" class="why-more" style="font-weight:700;color:inherit;text-decoration:underline">More about JB Contracting ATX</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="reviews" id="reviews">
-  <div class="container reveal">
-    <div class="section-header left">
-      <h2>What families wrote about us on Google</h2>
-      <p>A 5.0 average across 25 reviews so far. <a href="https://share.google/FJ3Q5fyQ3lhUheeQw" target="_blank" rel="noopener" class="reviews-all">Read every one on Google</a></p>
-      <p class="reviews-leave"><a href="https://search.google.com/local/writereview?placeid=ChIJrzk4pjHlsAERx4JqXwjqsIE" target="_blank" rel="noopener" onclick="if(window.jbTrack)jbTrack('review_link_click')" style="color:inherit; text-decoration:underline; text-underline-offset:3px;">Worked with us? Leave a Google review</a></p>
-    </div>
-    <div class="reviews-grid">
-      <div class="review-card">
-        <p class="review-text">Hired JB Contracting ATX prior to selling our home, for a full interior/exterior paint job, full fence replacement and roof replacement. Whole job start to finish went smoothly, crews were fantastic and professional, and John was in communication start to finish.</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Terry McClure</div>
-            <div class="review-meta">3 reviews</div>
-          </div>
-          <div class="review-project">Full Property</div>
-        </div>
-      </div>
-      <div class="review-card">
-        <p class="review-text">I needed new siding on a gable end of my house. I selected JB Contracting ATX because they looked like a professional outfit and their quote was very competitive. First off, John is a super nice guy and very pleasant to work with!</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Brian Mc.</div>
-            <div class="review-meta">Local Guide · 13 reviews</div>
-          </div>
-          <div class="review-project">Siding</div>
-        </div>
-      </div>
-      <div class="review-card">
-        <p class="review-text">JB contracting is 5/5! They are fair, reliable, and honest. We had a fence that needed to get fixed. They gave us an honest assessment and a great price. And they fixed us for it in a timely manner.</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Reid Comstock</div>
-            <div class="review-meta">4 reviews</div>
-          </div>
-          <div class="review-project">Fence</div>
-        </div>
-      </div>
-      <div class="review-card">
-        <p class="review-text">John did a great job replacing my wood privacy fence. Communicated, provided an estimate, got the job done in a timely manner keeping both my tenant and neighbor happy.</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Tanya Demings</div>
-            <div class="review-meta">Local Guide · 11 reviews</div>
-          </div>
-          <div class="review-project">Privacy Fence</div>
-        </div>
-      </div>
-      <div class="review-card">
-        <p class="review-text">I highly recommend this company! If I could give more stars I would. I was looking for somebody to repair my mom's patio cover and John was the only person who understood my request, he quoted me a fair price and did excellent work.</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Theresa Barrios</div>
-            <div class="review-meta">5 reviews</div>
-          </div>
-          <div class="review-project">Patio Cover</div>
-        </div>
-      </div>
-      <div class="review-card">
-        <p class="review-text">I recently had my roof replaced by JB Contracting ATX, and I couldn't be happier with the entire experience. From the very first consultation to the final inspection, John made the process completely stress-free.</p>
-        <div class="review-author-row">
-          <div>
-            <div class="review-author">Mary Bernard Pacheco</div>
-            <div class="review-meta">Local Guide · 50 reviews</div>
-          </div>
-          <div class="review-project">Roof</div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
